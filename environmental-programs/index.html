@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Environmental Programs | ASCENDtials</title>
+  <meta name="description" content="Hands-on, immersive environmental programs: highway cleanups, beach cleanups and the ASCENDtials Garden Project.">
+  <!-- @include head -->
+</head>
+<body>
+  <!-- @include header -->
+
+  <main id="main">
+    <!-- Source: https://ascendtials.org/environmental-programs/ (copied Dec 3, 2026).
+         The live "Our activities" section is empty; the cards below link to the prototype's program pages using their menu names. -->
+    <section class="page-hero" aria-labelledby="page-title">
+      <div class="container page-hero__grid">
+        <div>
+          <p class="eyebrow">Programs</p>
+          <h1 id="page-title">Environmental Programs</h1>
+          <p class="lede">We depend on our environment for the food we eat, the air we breathe, and the water we drink. Our hands-on, immersive environmental programs aim to educate participants of all ages on aligning ourselves with nature, so that we might prevent and protect it against ourselves, in many cases. Incorporating nature into our lives helps preserve and care for our selves.</p>
+          <p>Volunteer with us and help us take care of our planet, today and always. As above, so below. Join our program as a volunteer or help us behind the scenes. Learn more on our <a href="/volunteer">volunteer</a> page.</p>
+          <p class="cluster"><a class="button" href="https://docs.google.com/forms/d/17c8H8CbNvp-WGts2aWfHzStFLMSIsYmhLexDmChb3H0/viewform">Join us now</a></p>
+        </div>
+        <div class="photo page-hero__media">
+          <!-- @photo beach-shoreline eager sizes="(min-width: 56em) 40vw, 100vw" -->
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="activities-title">
+      <div class="container">
+        <div class="section-head"><h2 id="activities-title">Our activities</h2></div>
+        <!-- TODO(content): needs short descriptions of each activity from ASCENDtials staff (the live section is empty) -->
+        <ul class="card-grid">
+          <li>
+            <article class="card">
+              <div class="card__media photo"><!-- @photo highway-sign sizes="(min-width: 52em) 30vw, 100vw" --></div>
+              <div class="card__body"><h3 class="card__title"><a href="/highway-cleanups">Highway cleanups</a></h3></div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <div class="card__media photo"><!-- @photo beach-cleanup-bags sizes="(min-width: 52em) 30vw, 100vw" --></div>
+              <div class="card__body"><h3 class="card__title"><a href="/beach-cleanups">Beach cleanups</a></h3></div>
+            </article>
+          </li>
+          <li>
+            <article class="card">
+              <div class="card__media photo"><!-- @photo garden-sunflowers sizes="(min-width: 52em) 30vw, 100vw" --></div>
+              <div class="card__body"><h3 class="card__title"><a href="/garden-program">Garden Program</a></h3></div>
+            </article>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="events-title">
+      <div class="container">
+        <div class="section-head"><h2 id="events-title">Upcoming cleanups</h2></div>
+        <div data-upcoming-events data-program="cleanups" data-limit="4" aria-busy="true" aria-live="polite">
+          <noscript><p class="events-empty">See the <a href="/event-calendar">Event Calendar</a> for upcoming cleanups.</p></noscript>
+        </div>
+        <p class="events-footer"><a class="button" href="/event-calendar">Full Event Calendar</a></p>
+        <div class="notice">
+          <p><strong>Course:</strong> <a href="/curriculum-courses/nature-based-consciousness-ecological-literacy">Nature-Based Consciousness &amp; Ecological Literacy</a></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- @include footer -->
+</body>
+</html>

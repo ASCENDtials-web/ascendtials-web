@@ -1,0 +1,300 @@
+{
+  "id": "operational-ecosystem-foundations",
+  "title": "Operational Ecosystem Foundations",
+  "pdf": "/courses/operational-ecosystem-foundations/operational-ecosystem-foundations.pdf",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Module 1 — Welcome to the Ascendtials Ecosystem",
+      "slides": [
+        {
+          "id": "s01",
+          "type": "image",
+          "title": "What Makes Ascendtials Unique",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-01.webp",
+          "alt": "What Makes Ascendtials Unique"
+        },
+        {
+          "id": "s02",
+          "type": "image",
+          "title": "How Our Programs, Events & Storytelling Work Together",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-02.webp",
+          "alt": "How Our Programs, Events & Storytelling Work Together"
+        },
+        {
+          "id": "s03",
+          "type": "image",
+          "title": "Why Interconnectedness Matters",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-03.webp",
+          "alt": "Why Interconnectedness Matters"
+        },
+        {
+          "id": "s04",
+          "type": "image",
+          "title": "Overview of the Six-Lane Operational System",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-04.webp",
+          "alt": "Overview of the Six-Lane Operational System"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Module 2 — The Six-Lane System Explained",
+      "slides": [
+        {
+          "id": "s05",
+          "type": "image",
+          "title": "Lane 1: Program Team Lead",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-05.webp",
+          "alt": "Lane 1: Program Team Lead"
+        },
+        {
+          "id": "s06",
+          "type": "image",
+          "title": "Lane 2: Event Coordinator",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-06.webp",
+          "alt": "Lane 2: Event Coordinator"
+        },
+        {
+          "id": "s07",
+          "type": "image",
+          "title": "Lane 3: Publishing Lead",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-07.webp",
+          "alt": "Lane 3: Publishing Lead"
+        },
+        {
+          "id": "s08",
+          "type": "image",
+          "title": "Lane 4: PR Assistant",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-08.webp",
+          "alt": "Lane 4: PR Assistant"
+        },
+        {
+          "id": "s09",
+          "type": "image",
+          "title": "Lane 5: Business Development",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-09.webp",
+          "alt": "Lane 5: Business Development"
+        },
+        {
+          "id": "s10",
+          "type": "image",
+          "title": "Lane 6: Fundraising",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-10.webp",
+          "alt": "Lane 6: Fundraising"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Module 3 — The Master Event Calendar",
+      "slides": [
+        {
+          "id": "s11",
+          "type": "image",
+          "title": "What the Master Event Calendar Is",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-11.webp",
+          "alt": "What the Master Event Calendar Is"
+        },
+        {
+          "id": "s12",
+          "type": "image",
+          "title": "How It Powers the Entire Organization",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-12.webp",
+          "alt": "How It Powers the Entire Organization"
+        },
+        {
+          "id": "s13",
+          "type": "image",
+          "title": "How the Monthly Event Link File Is Generated",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-13.webp",
+          "alt": "How the Monthly Event Link File Is Generated"
+        },
+        {
+          "id": "s14",
+          "type": "image",
+          "title": "Why Validation Is Essential",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-14.webp",
+          "alt": "Why Validation Is Essential"
+        },
+        {
+          "id": "s15",
+          "type": "image",
+          "title": "How Cleanup Events Fit Into the System",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-15.webp",
+          "alt": "How Cleanup Events Fit Into the System"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Module 4 — Event Data Flow: From Idea to Public Launch",
+      "slides": [
+        {
+          "id": "s16",
+          "type": "image",
+          "title": "How Event Details Move Through the Lanes",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-16.webp",
+          "alt": "How Event Details Move Through the Lanes"
+        },
+        {
+          "id": "s17",
+          "type": "image",
+          "title": "How Business Development & Fundraising Plug In",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-17.webp",
+          "alt": "How Business Development & Fundraising Plug In"
+        },
+        {
+          "id": "s18",
+          "type": "image",
+          "title": "How Eventbrite, TinyURLs & QR Codes Are Created",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-18.webp",
+          "alt": "How Eventbrite, TinyURLs & QR Codes Are Created"
+        },
+        {
+          "id": "s19",
+          "type": "image",
+          "title": "How Website Pages Are Updated",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-19.webp",
+          "alt": "How Website Pages Are Updated"
+        },
+        {
+          "id": "s20",
+          "type": "image",
+          "title": "How the Program Team Lead Validates Everything",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-20.webp",
+          "alt": "How the Program Team Lead Validates Everything"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Module 5 — Public-Facing Accuracy & Community Trust",
+      "slides": [
+        {
+          "id": "s21",
+          "type": "image",
+          "title": "Why Accuracy Matters",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-21.webp",
+          "alt": "Why Accuracy Matters"
+        },
+        {
+          "id": "s22",
+          "type": "image",
+          "title": "How Errors Affect Donors, Partners & Community",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-22.webp",
+          "alt": "How Errors Affect Donors, Partners & Community"
+        },
+        {
+          "id": "s23",
+          "type": "image",
+          "title": "How Publishing & PR Ensure Alignment",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-23.webp",
+          "alt": "How Publishing & PR Ensure Alignment"
+        },
+        {
+          "id": "s24",
+          "type": "image",
+          "title": "How BD & Fundraising Rely on Validated Data",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-24.webp",
+          "alt": "How BD & Fundraising Rely on Validated Data"
+        }
+      ]
+    },
+    {
+      "id": "m6",
+      "title": "Module 6 — Environmental Cleanup Events",
+      "slides": [
+        {
+          "id": "s25",
+          "type": "image",
+          "title": "How Cleanup Events Move Through the System",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-25.webp",
+          "alt": "How Cleanup Events Move Through the System"
+        },
+        {
+          "id": "s26",
+          "type": "image",
+          "title": "Special Responsibilities for Events, PR & Programs",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-26.webp",
+          "alt": "Special Responsibilities for Events, PR & Programs"
+        },
+        {
+          "id": "s27",
+          "type": "image",
+          "title": "How Cleanup Events Support Funding & Partnerships",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-27.webp",
+          "alt": "How Cleanup Events Support Funding & Partnerships"
+        },
+        {
+          "id": "s28",
+          "type": "image",
+          "title": "How Data Is Captured & Reported",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-28.webp",
+          "alt": "How Data Is Captured & Reported"
+        }
+      ]
+    },
+    {
+      "id": "m7",
+      "title": "Module 7 — Collaboration & Communication",
+      "slides": [
+        {
+          "id": "s29",
+          "type": "image",
+          "title": "How to Communicate Across Lanes",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-29.webp",
+          "alt": "How to Communicate Across Lanes"
+        },
+        {
+          "id": "s30",
+          "type": "image",
+          "title": "How to Escalate Issues",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-30.webp",
+          "alt": "How to Escalate Issues"
+        },
+        {
+          "id": "s31",
+          "type": "image",
+          "title": "How to Request Updates or Corrections",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-31.webp",
+          "alt": "How to Request Updates or Corrections"
+        },
+        {
+          "id": "s32",
+          "type": "image",
+          "title": "How to Use Slack, Asana & Google Drive Effectively",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-32.webp",
+          "alt": "How to Use Slack, Asana & Google Drive Effectively"
+        }
+      ]
+    },
+    {
+      "id": "m8",
+      "title": "Module 8 — Final Assessment & Certification",
+      "slides": [
+        {
+          "id": "s33",
+          "type": "image",
+          "title": "Final Review",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-33.webp",
+          "alt": "Final Review"
+        },
+        {
+          "id": "s34",
+          "type": "image",
+          "title": "Final Quiz",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-34.webp",
+          "alt": "Final Quiz"
+        },
+        {
+          "id": "s35",
+          "type": "image",
+          "title": "Certification",
+          "src": "/courses/operational-ecosystem-foundations/slides/slide-35.webp",
+          "alt": "Certification"
+        }
+      ]
+    }
+  ]
+}

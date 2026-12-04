@@ -1,0 +1,83 @@
+{
+  "id": "nature-based-consciousness-ecological-literacy",
+  "title": "Nature-Based Consciousness & Ecological Literacy",
+  "pdf": "/courses/nature-based-consciousness-ecological-literacy/nature-based-consciousness-ecological-literacy.pdf",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Lessons",
+      "slides": [
+        {
+          "id": "s01",
+          "type": "image",
+          "title": "Course Overview",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-01.webp",
+          "alt": "Course Overview"
+        },
+        {
+          "id": "s02",
+          "type": "image",
+          "title": "What Is Nature-Based Consciousness?",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-02.webp",
+          "alt": "What Is Nature-Based Consciousness?"
+        },
+        {
+          "id": "s03",
+          "type": "image",
+          "title": "Maat as Ecological Law",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-03.webp",
+          "alt": "Maat as Ecological Law"
+        },
+        {
+          "id": "s04",
+          "type": "image",
+          "title": "Earth Literacy",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-04.webp",
+          "alt": "Earth Literacy"
+        },
+        {
+          "id": "s05",
+          "type": "image",
+          "title": "Water, Air & Fire Literacy",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-05.webp",
+          "alt": "Water, Air & Fire Literacy"
+        },
+        {
+          "id": "s06",
+          "type": "image",
+          "title": "Modern Systems vs. Natural Systems",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-06.webp",
+          "alt": "Modern Systems vs. Natural Systems"
+        },
+        {
+          "id": "s07",
+          "type": "image",
+          "title": "Conscious Participation in Nature",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-07.webp",
+          "alt": "Conscious Participation in Nature"
+        },
+        {
+          "id": "s08",
+          "type": "image",
+          "title": "Gardening as Consciousness Practice",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-08.webp",
+          "alt": "Gardening as Consciousness Practice"
+        },
+        {
+          "id": "s09",
+          "type": "image",
+          "title": "Tree Planting & Community Stewardship",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-09.webp",
+          "alt": "Tree Planting & Community Stewardship"
+        },
+        {
+          "id": "s10",
+          "type": "image",
+          "title": "Designing Your Ecological Practice Plan",
+          "src": "/courses/nature-based-consciousness-ecological-literacy/slides/slide-10.webp",
+          "alt": "Designing Your Ecological Practice Plan"
+        }
+      ]
+    }
+  ]
+}

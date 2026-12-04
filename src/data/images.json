@@ -1,0 +1,71 @@
+{
+  "_source": "Real ASCENDtials event photos in /public/images. Alt text describes only what is visible. Use in a page with <!-- @photo name --> (add `eager` for the hero image and sizes=\"...\" for layout hints).",
+  "volunteers-park-tent": {
+    "width": 1500, "height": 2000,
+    "alt": "Eight volunteers stand in a row on a park lawn in front of a light blue canopy tent printed with \"ASCENDKemet Collective Certified Farmers' Markets.\" Boxes of produce sit on the grass to the left."
+  },
+  "farmers-market-team": {
+    "width": 2000, "height": 1500,
+    "alt": "About fifteen volunteers gather on grass under a light blue ASCENDKemet Collective Certified Farmers' Markets tent and a yellow canopy, with filled produce bags lined up in front of them."
+  },
+  "volunteers-city-heights-tent": {
+    "width": 1500, "height": 2000,
+    "alt": "A group of volunteers, several making peace signs, stand under a light blue ASCENDKemet Collective canopy tent on a sidewalk on a sunny day."
+  },
+  "community-group-tent": {
+    "width": 2000, "height": 1500,
+    "alt": "About ten people stand together on a paved lot under a light blue ASCENDKemet Collective canopy tent and a yellow canopy, with palm trees and colorful pennant flags behind them."
+  },
+  "food-distribution-volunteers": {
+    "width": 1500, "height": 2000,
+    "alt": "Volunteers in hats and gloves pack grocery bags at long tables in a hall. Loaves of packaged bread are stacked in the foreground."
+  },
+  "produce-cucumbers": {
+    "width": 1500, "height": 2000,
+    "alt": "A cardboard box of fresh cucumbers on a wooden table, surrounded by stacked boxes and bags of groceries."
+  },
+  "market-produce-vendor": {
+    "width": 1500, "height": 2000,
+    "alt": "Produce stalls under gray canopy tents line a sunny street, with tables of fruit and vegetables and a shopper walking past. Palm trees stand in the background."
+  },
+  "market-vendor-street": {
+    "width": 1500, "height": 2000,
+    "alt": "Food vendor tents with menu boards line one side of a closed downtown street, with palm trees, apartment buildings and a few shoppers in the distance."
+  },
+  "market-drummers": {
+    "width": 1500, "height": 2000,
+    "alt": "Two musicians sit on a lawn beneath a tree surrounded by djembe and conga drums, with market tents in the background."
+  },
+  "vendor-jewelry": {
+    "width": 1500, "height": 2000,
+    "alt": "A vendor in a black head wrap arranges trays of polished stones and jewelry on a table covered with a striped cloth, under a market tent downtown."
+  },
+  "garden-sunflowers": {
+    "width": 1500, "height": 2000,
+    "alt": "Raised garden beds and wire fencing in a community garden, with yellow sunflowers in bloom and a metal arch trellis under a clear blue sky."
+  },
+  "vendor-baskets": {
+    "width": 1500, "height": 2000,
+    "alt": "Woven baskets with pointed lids in red, orange, yellow and black patterns piled on a vendor table, with a necklace display behind them."
+  },
+  "vendor-tents-kente": {
+    "width": 1500, "height": 2000,
+    "alt": "Vendor tables covered with orange kente-pattern cloths under a white canopy tent on a downtown street, with two vendors arranging goods."
+  },
+  "vendor-artist-prints": {
+    "width": 1500, "height": 2000,
+    "alt": "An artist in a black hat and patterned shirt holds up a print of a painted portrait at his vendor table, with more prints laid out in front of him."
+  },
+  "highway-sign": {
+    "width": 1500, "height": 2000,
+    "alt": "A roadside sign reading \"ASCENDtials\" above an Adopt-a-Highway figure, on a dirt shoulder beside a highway lined with palm trees. A filled white trash bag sits at the base of the sign."
+  },
+  "beach-shoreline": {
+    "width": 2000, "height": 1500,
+    "alt": "An empty sandy beach with seaweed along the waterline and waves breaking under a cloudy sky."
+  },
+  "beach-cleanup-bags": {
+    "width": 1500, "height": 2000,
+    "alt": "Two filled white trash bags and a litter grabber rest on the sand beside a low block wall at a beach parking lot."
+  }
+}

@@ -1,0 +1,374 @@
+ LIFTERLMS COURSE: “Ascendtials Operational Ecosystem Foundations”
+
+Understanding How Programs, Events, Publishing, PR, Business Development & Fundraising Work Together
+
+---
+
+Course Description (for your dashboard)
+
+Operational Ecosystem Foundations is Ascendtials’ core onboarding course that teaches every teammate how our interconnected system works across Programs, Events, Publishing, PR, Business Development, and Fundraising.  
+
+This course explains how each role contributes to the Master Event Calendar, Eventbrite listings, tinyURLs, QR codes, website updates, public messaging, partnerships, donor engagement, and grant alignment.  
+
+Learners will understand how information flows through the organization, how data is validated, and how each team supports the others to maintain accuracy, clarity, and community trust.  
+
+By the end of this course, teammates will know exactly how their lane fits into the larger Ascendtials ecosystem — and how to collaborate effectively to support our mission of cultural education, ecological literacy, and community empowerment.
+
+Estimated Time: 1.5–2 hours  
+Format: Self‑paced modules with diagrams, examples, and short quizzes  
+Audience: All teammates (Programs, Events, Publishing, PR, Business Development, Fundraising, Leadership)  
+Outcome: Operational Ecosystem Foundations Certified  
+
+---
+
+⭐ Course Learning Outcomes
+By the end of this course, learners will be able to:
+
+- Understand the six‑lane operational system  
+- Explain how event and program data flows across teams  
+- Identify who validates what information  
+- Use the Master Event Calendar correctly  
+- Understand how Eventbrite, tinyURLs, and QR codes are maintained  
+- Recognize how their role supports revenue, storytelling, and community engagement  
+- Collaborate effectively with other lanes  
+
+---
+
+Course Modules
+
+---
+
+MODULE 1 — Welcome to the Ascendtials Ecosystem
+Lessons:
+- What makes Ascendtials unique  
+- How our programs, events, and storytelling work together  
+- Why interconnectedness matters  
+- Overview of the six‑lane operational system  
+
+Quiz:  
+Identify which lane handles which responsibility.
+
+---
+
+MODULE 2 — The Six‑Lane System Explained
+Lessons:
+- Lane 1: Program Team Lead (Data Owner & Validator)  
+- Lane 2: Event Coordinator (Execution & Logistics)  
+- Lane 3: Publishing Lead (Public‑Facing Accuracy)  
+- Lane 4: PR Assistant (Community Messaging & Outreach)  
+- Lane 5: Business Development (Partnerships & Revenue)  
+- Lane 6: Fundraising (Donors & Grants)  
+
+Activity:  
+Match each lane to its responsibilities.
+
+---
+
+MODULE 3 — The Master Event Calendar
+Lessons:
+- What the Master Event Calendar is  
+- How it powers the entire organization  
+- How the Monthly Event Link File is generated  
+- Why validation is essential  
+- How cleanup events fit into the system  
+
+Quiz:  
+Which teams use the Monthly Event Link File and why?
+
+---
+
+MODULE 4 — Event Data Flow: From Idea to Public Launch
+Lessons:
+- How event details move from Programs → Events → Publishing → PR  
+- How Business Development and Fundraising plug in  
+- How Eventbrite, tinyURLs, and QR codes are created  
+- How website pages are updated  
+- How the Program Team Lead validates everything  
+
+Diagram:  
+A visual flowchart showing the six‑lane system.
+
+Activity:  
+Walk through a sample event from start to finish.
+
+---
+
+MODULE 5 — Public‑Facing Accuracy & Community Trust
+Lessons:
+- Why accuracy matters  
+- How errors affect donors, partners, and community trust  
+- How Publishing and PR ensure alignment  
+- How Business Development and Fundraising rely on validated data  
+
+Quiz:  
+Identify which lane must be consulted before public messaging goes out.
+
+---
+
+MODULE 6 — Environmental Cleanup Events
+Lessons:
+- How cleanup events move through the six‑lane system  
+- Special responsibilities for Events, PR, and Programs  
+- How cleanup events support fundraising and partnerships  
+- How data is captured and reported  
+
+Activity:  
+Review a cleanup event and identify each lane’s role.
+
+---
+
+MODULE 7 — Collaboration & Communication
+Lessons:
+- How to communicate across lanes  
+- How to escalate issues  
+- How to request updates or corrections  
+- How to use Slack, Asana, and Google Drive effectively  
+
+Quiz:  
+Scenario‑based questions about cross‑team communication.
+
+---
+
+MODULE 8 — Final Assessment & Certification
+Final Quiz:  
+20 questions covering the full ecosystem.
+
+Certificate:  
+Operational Ecosystem Foundations Certified
+
+---
+Why This Course Works
+This course:
+
+- Shows every teammate the big picture  
+- Reduces errors and miscommunication  
+- Creates shared language and expectations  
+- Makes onboarding smoother  
+- Reinforces your systems‑based leadership style  
+- Ensures every lane knows how to support the others  
+
+It becomes the central training that ties all our SOPs together.
+
+---
+
+MODULE 1 — Welcome to the Ascendtials Ecosystem
+Lesson 1: What Makes Ascendtials Unique
+Ascendtials is a systems‑based organization rooted in cultural education, ecological literacy, Kemetic principles, and community empowerment. Unlike traditional nonprofits, our work is intentionally interconnected — every program, event, publication, partnership, and fundraising effort reinforces the others. We operate as a living ecosystem, not isolated departments.
+Lesson 2: How Our Programs, Events & Storytelling Work Together
+Programs generate curriculum, healing experiences, and community engagement. Events bring those programs to life in public spaces. Publishing and PR amplify our stories, values, and impact. Business Development and Fundraising sustain the work financially.
+Each lane feeds the others, creating a cycle of visibility, participation, and support.
+Lesson 3: Why Interconnectedness Matters
+When information flows correctly, we avoid errors, build trust, and maintain alignment across all public‑facing channels. Interconnectedness ensures:
+Consistent messaging
+Accurate event listings
+Stronger partnerships
+Better donor confidence
+Clear internal communication
+Lesson 4: Overview of the Six‑Lane Operational System
+The Ascendtials ecosystem is built on six lanes:
+Programs
+Events
+Publishing
+PR
+Business Development
+Fundraising
+Each lane has a distinct role but relies on validated information from Programs.
+MODULE 2 — The Six‑Lane System Explained
+Lesson 1: Lane 1 — Program Team Lead (Data Owner & Validator)
+Programs create the curriculum, event details, descriptions, themes, and learning outcomes. The Program Lead validates all information before it moves to any other lane. No public‑facing content is created without Program validation.
+Lesson 2: Lane 2 — Event Coordinator (Execution & Logistics)
+Events take validated program information and turn it into operational reality. This includes:
+Scheduling
+Vendor coordination
+Site logistics
+Permitting
+Staff assignments
+Market operations
+Lesson 3: Lane 3 — Publishing Lead (Public‑Facing Accuracy)
+Publishing ensures all validated information is correctly displayed on:
+Website pages
+Eventbrite
+TinyURLs
+QR codes
+Monthly Event Link File
+Publishing is responsible for accuracy and consistency.
+Lesson 4: Lane 4 — PR Assistant (Community Messaging & Outreach)
+PR communicates events and programs to the public through:
+Social media
+Newsletters
+Press releases
+Community outreach
+PR uses only validated and published information.
+Lesson 5: Lane 5 — Business Development (Partnerships & Revenue)
+BD uses validated program and event information to:
+Build partnerships
+Negotiate collaborations
+Create sponsorship opportunities
+Support vendor recruitment
+Lesson 6: Lane 6 — Fundraising (Donors & Grants)
+Fundraising uses validated data to:
+Write grants
+Engage donors
+Report outcomes
+Build fundraising campaigns
+Support fellowships and youth programs
+MODULE 3 — The Master Event Calendar
+Lesson 1: What the Master Event Calendar Is
+The Master Event Calendar is the single source of truth for all Ascendtials events. It contains:
+Dates
+Times
+Locations
+Program descriptions
+Event types
+Links
+QR codes
+Lesson 2: How It Powers the Entire Organization
+Every lane uses the Master Event Calendar to:
+Publish events
+Promote events
+Build partnerships
+Write grants
+Coordinate staff
+Track deliverables
+Lesson 3: How the Monthly Event Link File Is Generated
+Publishing pulls validated events from the Master Calendar and creates:
+Monthly Event Link File
+TinyURLs
+QR codes
+Eventbrite listings
+Lesson 4: Why Validation Is Essential
+If the Program Lead does not validate the information:
+Publishing cannot post
+PR cannot promote
+BD cannot pitch
+Fundraising cannot write grants
+Events cannot operate
+Lesson 5: How Cleanup Events Fit Into the System
+Cleanup events follow the same validation and publishing process. They also require:
+Environmental data tracking
+Community engagement reporting
+Partnership alignment
+MODULE 4 — Event Data Flow: From Idea to Public Launch
+Lesson 1: How Event Details Move Through the Lanes
+Flow:
+Programs create and validate
+Events operationalize
+Publishing posts
+PR promotes
+BD builds partnerships
+Fundraising writes grants and donor materials
+Lesson 2: How Business Development & Fundraising Plug In
+BD uses validated event details to:
+Pitch partners
+Recruit vendors
+Secure sponsorships
+Fundraising uses validated event details to:
+Write grants
+Report outcomes
+Engage donors
+Lesson 3: How Eventbrite, tinyURLs & QR Codes Are Created
+Publishing creates:
+Eventbrite listings
+TinyURLs
+QR codes
+Website pages
+All based on validated program information.
+Lesson 4: How Website Pages Are Updated
+Publishing updates:
+Program pages
+Event pages
+Fellowship pages
+Youth workforce pages
+Lesson 5: How the Program Team Lead Validates Everything
+The Program Lead ensures:
+Accuracy
+Alignment
+Clarity
+Consistency
+Mission fit
+Nothing moves forward without validation.
+MODULE 5 — Public‑Facing Accuracy & Community Trust
+Lesson 1: Why Accuracy Matters
+Accurate information builds:
+Community trust
+Donor confidence
+Partner reliability
+Organizational credibility
+Lesson 2: How Errors Affect Donors, Partners & Community
+Errors can cause:
+Confusion
+Loss of trust
+Missed opportunities
+Grant misalignment
+Poor attendance
+Lesson 3: How Publishing & PR Ensure Alignment
+Publishing ensures accuracy. PR ensures messaging. Together they maintain public trust.
+Lesson 4: How BD & Fundraising Rely on Validated Data
+BD needs accurate information to pitch partners. Fundraising needs accurate information to write grants.
+MODULE 6 — Environmental Cleanup Events
+Lesson 1: How Cleanup Events Move Through the System
+Cleanup events follow the same six‑lane flow:
+Programs validate
+Events coordinate
+Publishing posts
+PR promotes
+BD builds partnerships
+Fundraising reports impact
+Lesson 2: Special Responsibilities for Events, PR & Programs
+Events: logistics, supplies, safety PR: community outreach Programs: curriculum alignment
+Lesson 3: How Cleanup Events Support Fundraising & Partnerships
+Cleanup events generate:
+Environmental data
+Community engagement metrics
+Partnership opportunities
+Grant alignment
+Lesson 4: How Data Is Captured & Reported
+Data includes:
+Attendance
+Trash collected
+Volunteer hours
+Environmental impact
+Community engagement
+MODULE 7 — Collaboration & Communication
+Lesson 1: How to Communicate Across Lanes
+Use:
+Slack
+Asana
+Google Drive
+Master Event Calendar
+Lesson 2: How to Escalate Issues
+Escalate to:
+Program Lead (validation issues)
+Events Lead (logistics issues)
+Publishing Lead (accuracy issues)
+PR Lead (messaging issues)
+Lesson 3: How to Request Updates or Corrections
+Always request corrections through:
+Program Lead → Publishing → PR
+Lesson 4: How to Use Slack, Asana & Google Drive Effectively
+Slack: communication Asana: tasks Drive: documents Calendar: events
+MODULE 8 — Final Assessment & Certification
+Lesson 1: Final Review
+Review:
+Six lanes
+Data flow
+Validation
+Publishing
+PR
+BD
+Fundraising
+Cleanup events
+Collaboration
+Lesson 2: Final Quiz
+20 questions covering:
+Roles
+Responsibilities
+Data flow
+Validation
+Public accuracy
+Partnerships
+Fundraising
+Lesson 3: Certification
+Upon passing: Operational Ecosystem Foundations Certified
+
+

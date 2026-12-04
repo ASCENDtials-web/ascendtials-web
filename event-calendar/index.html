@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Event Calendar | ASCENDtials</title>
+  <meta name="description" content="ASCENDtials hosts community events, workshops, and gatherings that support our mission of environmental stewardship, cultural awareness, and community wellness.">
+  <!-- @include head -->
+</head>
+<body>
+  <!-- @include header -->
+
+  <main id="main">
+    <!-- Source: https://ascendtials.org/event-landing-page/ (intro copy, Dec 3, 2026).
+         Events: src/data/events.json, copied from the official December 2026 flyers. -->
+    <section class="page-hero page-hero--plain" aria-labelledby="page-title">
+      <div class="container prose">
+        <p class="eyebrow">ASCENDtials</p>
+        <h1 id="page-title">Events</h1>
+        <p class="lede">ASCENDtials hosts community events, workshops, and gatherings that support our mission of environmental stewardship, cultural awareness, and community wellness.</p>
+        <p>Events are scheduled activities open to participants, volunteers, and community members.</p>
+        <p class="cluster">
+          <a class="button" href="https://docs.google.com/forms/d/17c8H8CbNvp-WGts2aWfHzStFLMSIsYmhLexDmChb3H0/viewform" target="_blank" rel="noopener">Join our program<span class="visually-hidden"> (opens a form in a new tab)</span></a>
+          <a class="button button--outline" href="https://tinyurl.com/universal-intake-form" target="_blank" rel="noopener">Volunteer<span class="visually-hidden"> sign-up form (opens in a new tab)</span></a>
+          <a class="button button--outline" href="/flyers/calendar-december-2026.png" download>Download this month's calendar</a>
+        </p>
+      </div>
+    </section>
+
+    <section class="section section--white" aria-labelledby="calendar-title">
+      <div class="container">
+        <h2 id="calendar-title" class="visually-hidden">Event Calendar</h2>
+        <p class="notice">All times are Pacific Time. Past events are hidden automatically.</p>
+        <div class="calendar" data-calendar>
+          <noscript>
+            <p>The interactive calendar needs JavaScript. The December 2026 calendar flyer below lists every event.</p>
+          </noscript>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="flyers-title">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="flyers-title">Flyers</h2>
+          <p>Official flyers for this month's events. Select a flyer to view it larger, or download it.</p>
+        </div>
+        <!-- @flyers calendar-december-2026, marina-market-december, garden-workshop, beach-cleanup-blacks-beach, beach-cleanup-silver-strand, highway-cleanup-coronado, highway-cleanup-mission-bay -->
+      </div>
+    </section>
+  </main>
+
+  <!-- @include footer -->
+</body>
+</html>

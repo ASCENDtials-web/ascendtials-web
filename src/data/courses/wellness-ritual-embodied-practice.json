@@ -1,0 +1,55 @@
+{
+  "id": "wellness-ritual-embodied-practice",
+  "title": "Wellness, Ritual & Embodied Practice",
+  "pdf": "/courses/wellness-ritual-embodied-practice/wellness-ritual-embodied-practice.pdf",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Lessons",
+      "slides": [
+        {
+          "id": "s01",
+          "type": "image",
+          "title": "Course Overview",
+          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-01.webp",
+          "alt": "Course Overview"
+        },
+        {
+          "id": "s02",
+          "type": "image",
+          "title": "What Is Embodied Practice?",
+          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-02.webp",
+          "alt": "What Is Embodied Practice?"
+        },
+        {
+          "id": "s03",
+          "type": "image",
+          "title": "Ritual as Alignment",
+          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-03.webp",
+          "alt": "Ritual as Alignment"
+        },
+        {
+          "id": "s04",
+          "type": "image",
+          "title": "Breath as a Tool for Balance",
+          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-04.webp",
+          "alt": "Breath as a Tool for Balance"
+        },
+        {
+          "id": "s05",
+          "type": "image",
+          "title": "Movement as Medicine",
+          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-05.webp",
+          "alt": "Movement as Medicine"
+        },
+        {
+          "id": "s06",
+          "type": "image",
+          "title": "Designing Your Daily Wellness Ritual",
+          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-06.webp",
+          "alt": "Designing Your Daily Wellness Ritual"
+        }
+      ]
+    }
+  ]
+}

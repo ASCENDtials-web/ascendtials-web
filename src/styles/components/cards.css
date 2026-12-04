@@ -1,0 +1,130 @@
+/* Page sections and cards: hero, split layout, program cards, event cards, flyer banner. */
+
+/* Hero */
+.hero { padding-block: var(--space-xl) var(--space-2xl); }
+.hero__grid { display: grid; gap: var(--space-xl); align-items: center; }
+.hero__title { margin-block: var(--space-2xs) var(--space-m); }
+.hero__title span { display: block; }
+.hero__title span:nth-child(2) { color: var(--color-forest); }
+.hero__lede { font-size: var(--step-1); line-height: 1.5; }
+.hero__actions { margin-top: var(--space-l); }
+.hero__media {
+  aspect-ratio: 4 / 3;
+  box-shadow: 1rem 1rem 0 var(--color-gold);
+  margin-right: 1rem;
+}
+.hero__media img { object-position: 50% 62%; }
+
+@media (min-width: 60em) {
+  .hero { padding-block: var(--space-2xl); }
+  .hero__grid { grid-template-columns: 1.1fr 0.9fr; gap: var(--space-2xl); }
+  .hero__media { aspect-ratio: 4 / 5; }
+  .hero__media img { object-position: 50% 70%; }
+}
+
+/* Split: text + photo */
+.split { display: grid; gap: var(--space-xl); align-items: center; }
+.split__media { aspect-ratio: 4 / 3; }
+@media (min-width: 52em) {
+  .split { grid-template-columns: 1fr 1fr; gap: var(--space-2xl); }
+  .split--reverse .split__media { order: -1; }
+  .split__media { aspect-ratio: 4 / 5; }
+}
+
+/* Program cards */
+.card-grid {
+  display: grid;
+  gap: var(--space-m);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  list-style: none;
+  padding: 0;
+}
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--shadow-s);
+}
+.card__media { aspect-ratio: 4 / 3; border-radius: 0; }
+.card__body { display: flex; flex: 1; flex-direction: column; gap: var(--space-xs); padding: var(--space-m); }
+.card__title { font-size: var(--step-2); }
+.card__body p { font-size: var(--step--1); line-height: 1.55; }
+.card__body .text-link { margin-top: auto; padding-top: var(--space-2xs); }
+
+/* Event cards */
+.event-list {
+  display: grid;
+  gap: var(--space-m);
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  list-style: none;
+  padding: 0;
+}
+.event-card {
+  --program-color: var(--color-forest);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2xs);
+  height: 100%;
+  padding: var(--space-m);
+  border-left: 6px solid var(--program-color);
+  border-radius: var(--radius-m);
+  background: var(--surface);
+  box-shadow: var(--shadow-s);
+}
+.event-card[data-program="markets"] { --program-color: var(--color-orange); }
+.event-card[data-program="cleanups"] { --program-color: var(--color-blue); }
+.event-card[data-program="garden"] { --program-color: var(--color-leaf); }
+.event-card[data-program="wellness"] { --program-color: var(--color-coral); }
+.event-card[data-program="youth"] { --program-color: var(--color-gold); }
+.event-card.is-postponed { opacity: 0.85; }
+.event-card.is-postponed .event-card__title { text-decoration: line-through; text-decoration-thickness: 1px; }
+
+.event-card__date {
+  color: var(--accent);
+  font-size: var(--step--1);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.event-card__title { font-size: var(--step-1); font-family: var(--font-sans); font-weight: 700; line-height: 1.3; }
+.event-card__meta { display: grid; gap: var(--space-3xs); font-size: var(--step--1); }
+.event-card__meta div { display: grid; grid-template-columns: 4.5rem 1fr; gap: var(--space-2xs); }
+.event-card__meta dt { font-weight: 700; color: var(--heading); }
+.event-card__notes { font-size: var(--step--1); font-weight: 650; color: var(--color-forest); }
+.event-card__actions { margin-top: auto; padding-top: var(--space-2xs); font-size: var(--step--1); }
+
+.events-empty { padding: var(--space-m); border-radius: var(--radius-m); background: var(--surface); }
+.events-footer { margin-top: var(--space-l); }
+
+/* Seasonal flyer banner */
+.flyer-banner {
+  display: grid;
+  gap: var(--space-l);
+  align-items: center;
+  padding: var(--space-l);
+  border-radius: var(--radius-l);
+  background: var(--surface);
+  box-shadow: var(--shadow-s);
+}
+.flyer-banner__thumb {
+  display: block;
+  width: min(100%, 15rem);
+  margin-inline: auto;
+  border-radius: var(--radius-m);
+  overflow: hidden;
+  box-shadow: var(--shadow-m);
+}
+.flyer-banner__title {
+  color: #0b4a96; /* Flyer heading blue (8.4:1 on white) */
+  font-size: var(--step-3);
+  text-transform: uppercase;
+}
+.flyer-banner__sub { text-transform: uppercase; letter-spacing: 0.08em; font-size: var(--step--1); font-weight: 650; }
+@media (min-width: 44em) {
+  .flyer-banner { grid-template-columns: 15rem 1fr; padding: var(--space-l) var(--space-xl); }
+}
+
+.heading-caps { text-transform: uppercase; letter-spacing: 0.02em; }

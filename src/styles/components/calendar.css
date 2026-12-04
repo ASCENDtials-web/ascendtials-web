@@ -1,0 +1,139 @@
+/* Event calendar: toolbar, month grid, day-grouped list */
+
+.cal-toolbar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: end;
+  justify-content: space-between;
+  gap: var(--space-s);
+  margin-bottom: var(--space-m);
+}
+.cal-views {
+  display: inline-flex;
+  padding: 0.25rem;
+  border: 1px solid var(--color-line);
+  border-radius: var(--radius-pill);
+  background: var(--surface);
+}
+.cal-view-btn {
+  min-height: 2.5rem;
+  padding: 0.35rem 1.1rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: transparent;
+  font-weight: 650;
+}
+.cal-view-btn[aria-pressed="true"] { background: var(--color-forest); color: var(--color-white); }
+
+.cal-filter { display: grid; gap: var(--space-3xs); font-size: var(--step--1); font-weight: 700; color: var(--heading); }
+.cal-filter select {
+  min-height: 2.75rem;
+  min-width: 14rem;
+  padding: 0.4rem 2rem 0.4rem 0.75rem;
+  border: 2px solid var(--color-line);
+  border-radius: var(--radius-s);
+  background: var(--surface);
+  font-weight: 400;
+}
+
+.cal-month-nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-s);
+  margin-bottom: var(--space-s);
+}
+.cal-month-title { font-size: var(--step-2); text-align: center; }
+.cal-step {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 2px solid var(--color-forest);
+  border-radius: 50%;
+  background: var(--surface);
+  color: var(--color-forest);
+  font-size: 1.6rem;
+  line-height: 1;
+}
+.cal-step:disabled { border-color: var(--color-line); color: var(--color-muted); cursor: not-allowed; opacity: 0.6; }
+
+/* Month grid */
+.cal-grid-wrap { margin-bottom: var(--space-xl); overflow-x: auto; }
+.cal-grid {
+  width: 100%;
+  min-width: 44rem;
+  border-collapse: separate;
+  border-spacing: 0;
+  table-layout: fixed;
+  overflow: hidden;
+  border: 2px solid var(--color-forest);
+  border-radius: var(--radius-m);
+  background: var(--color-forest);
+}
+.cal-grid th {
+  padding: 0.5rem 0.25rem;
+  background: var(--color-forest);
+  color: var(--color-white);
+  font-size: var(--step--1);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.cal-grid abbr { text-decoration: none; }
+.cal-grid td {
+  height: 7.5rem;
+  padding: 0.35rem;
+  vertical-align: top;
+  background: var(--color-cream);
+  border-top: 1px solid var(--color-forest);
+  border-left: 1px solid var(--color-forest);
+}
+.cal-grid td:first-child { border-left: 0; }
+.cal-grid td.is-outside { background: #f4ead3; }
+.cal-grid td.is-past .cal-date { color: var(--color-muted); }
+.cal-grid td.is-today { box-shadow: inset 0 0 0 3px var(--color-coral-700); }
+.cal-date { font-weight: 700; color: var(--heading); }
+.cal-chips { display: grid; gap: 0.25rem; margin-top: 0.25rem; padding: 0; list-style: none; }
+.cal-chip {
+  --program-color: var(--color-forest);
+  display: block;
+  padding: 0.2rem 0.35rem;
+  border-left: 4px solid var(--program-color);
+  border-radius: 0.3rem;
+  background: var(--surface);
+  color: var(--color-ink);
+  font-size: 0.8rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+.cal-chip:hover { background: var(--color-cream-50); text-decoration: underline; }
+.cal-chip[data-program="markets"] { --program-color: var(--color-orange); }
+.cal-chip[data-program="cleanups"] { --program-color: var(--color-blue); }
+.cal-chip[data-program="garden"] { --program-color: var(--color-leaf); }
+.cal-chip[data-program="wellness"] { --program-color: var(--color-coral); }
+.cal-chip[data-program="youth"] { --program-color: var(--color-gold); }
+.cal-chip__time { display: block; font-weight: 700; }
+.cal-chip__flag {
+  display: inline-block;
+  margin-top: 0.15rem;
+  padding: 0 0.35rem;
+  border-radius: var(--radius-pill);
+  background: var(--color-coral-700);
+  color: var(--color-white);
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* List */
+.cal-list { display: grid; gap: var(--space-l); }
+.cal-list__heading {
+  margin-bottom: var(--space-s);
+  padding-bottom: var(--space-2xs);
+  border-bottom: 2px solid var(--color-line);
+  font-size: var(--step-1);
+}
+.event-card:target, .event-card:focus { outline: 3px solid var(--focus); outline-offset: 3px; }
+
+.button--small { min-height: 2.5rem; padding: 0.4em 1em; font-size: var(--step--1); }
+.event-card__social { font-size: var(--step--1); color: var(--color-muted); }

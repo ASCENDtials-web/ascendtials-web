@@ -1,0 +1,19 @@
+node_modules/
+dist/
+.vercel/
+.env*
+.DS_Store
+
+# Generated at build time by scripts/build-images.js
+public/images/*.webp
+public/flyers/*.webp
+public/courses/*/slides/*-640.webp
+public/courses/*/slides/*-1024.webp
+
+# Original asset bundle (already copied into public/ and src/data/)
+ascendtials-assets/
+
+# Editor / local tool settings
+.idea/
+.claude/
+.vercel

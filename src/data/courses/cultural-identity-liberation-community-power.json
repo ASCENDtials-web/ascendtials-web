@@ -1,0 +1,48 @@
+{
+  "id": "cultural-identity-liberation-community-power",
+  "title": "Cultural Identity, Liberation & Community Power",
+  "pdf": "/courses/cultural-identity-liberation-community-power/cultural-identity-liberation-community-power.pdf",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Lessons",
+      "slides": [
+        {
+          "id": "s01",
+          "type": "image",
+          "title": "Course Overview",
+          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-01.webp",
+          "alt": "Course Overview"
+        },
+        {
+          "id": "s02",
+          "type": "image",
+          "title": "What Is Cultural Identity?",
+          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-02.webp",
+          "alt": "What Is Cultural Identity?"
+        },
+        {
+          "id": "s03",
+          "type": "image",
+          "title": "Ancestral Memory & Cultural Continuity",
+          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-03.webp",
+          "alt": "Ancestral Memory & Cultural Continuity"
+        },
+        {
+          "id": "s04",
+          "type": "image",
+          "title": "What Is Liberation?",
+          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-04.webp",
+          "alt": "What Is Liberation?"
+        },
+        {
+          "id": "s05",
+          "type": "image",
+          "title": "Building Community Power",
+          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-05.webp",
+          "alt": "Building Community Power"
+        }
+      ]
+    }
+  ]
+}

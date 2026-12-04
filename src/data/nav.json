@@ -1,0 +1,96 @@
+{
+  "_source": "Mirrors the main menu of https://ascendtials.org (read Dec 3, 2026). Live items that link to '#' with no page were left out: Community Wellness Activities, the Binational Food Justice & Community Wellness group, Youth Wellness & Engagement, Youth Creative Lab, Cultural Media & Storytelling, and the Yacht Club sub-items (Publishing House, Print Shop, Crepelicious Café anchors).",
+  "primary": [
+    { "label": "Home", "href": "/" },
+    {
+      "label": "About",
+      "children": [
+        { "label": "About Us", "href": "/about-us" },
+        { "label": "Our Team", "href": "/our-team" },
+        { "label": "Contact Us", "href": "/contact-us" }
+      ]
+    },
+    {
+      "label": "Programs",
+      "href": "/programs",
+      "overviewLabel": "All Programs",
+      "mega": true,
+      "children": [
+        { "label": "Event Calendar", "href": "/event-calendar" },
+        { "label": "Special Programs: Court-Ordered Service", "href": "/court-ordered-service" },
+        {
+          "label": "Education & Training",
+          "children": [
+            { "label": "Program Participants", "href": "/program-participants" },
+            { "label": "Literacy Workshops", "href": "/literacy-workshops" },
+            { "label": "Kemetic Yoga", "href": "/kemetic-yoga" },
+            { "label": "Curriculum and Courses", "href": "/curriculum-courses" },
+            { "label": "Internships & Fellowships", "href": "/internship-fellowship" },
+            { "label": "Service Learning", "href": "/service-learning" },
+            { "label": "Vendor Learning Academy", "href": "/vendor-course" }
+          ]
+        },
+        {
+          "label": "Community Programs",
+          "children": [
+            { "label": "Farmers Markets", "href": "/farmers-market" },
+            { "label": "Food Distributions", "href": "/food-distribution" }
+          ]
+        },
+        {
+          "label": "Environmental Programs",
+          "href": "/environmental-programs",
+          "children": [
+            { "label": "Highway cleanups", "href": "/highway-cleanups" },
+            { "label": "Beach cleanups", "href": "/beach-cleanups" },
+            { "label": "Garden Program", "href": "/garden-program" }
+          ]
+        },
+        {
+          "label": "Youth Programs",
+          "href": "/youth-programs",
+          "children": [
+            { "label": "Mini Earthkeepers", "href": "/youth-programs" },
+            { "label": "Youth Workforce Program", "href": "/workforce-program" },
+            { "label": "Summer Night Sky Camp", "href": "/night-sky-camp" },
+            { "label": "Fall Equinox Night Sky Camp", "href": "/fall-equinox-camp" },
+            { "label": "Divine Femininity Youth Retreat", "href": "/divine-femininity-retreat" }
+          ]
+        }
+      ]
+    },
+    {
+      "label": "Creative Economy",
+      "children": [
+        { "label": "Creative Studio & Cultural Media Lab", "href": "/workforce-program" },
+        { "label": "Yacht Club", "href": "/yacht-club" }
+      ]
+    },
+    {
+      "label": "Social Enterprises",
+      "children": [
+        { "label": "Yacht Club", "href": "/yacht-club" },
+        { "label": "Crepelicious Café", "href": "https://crepelicioussd.us/", "external": true }
+      ]
+    },
+    {
+      "label": "Clubs",
+      "children": [
+        { "label": "MDBA Portal", "href": "/mdba-portal" },
+        { "label": "Clubs & Community Groups", "href": "/clubs" },
+        { "label": "Join Our Community", "href": "/memberships" }
+      ]
+    },
+    {
+      "label": "Join Us",
+      "children": [
+        { "label": "Apply to Workforce Development Program", "href": "/workforce-program" },
+        { "label": "Volunteer", "href": "/volunteer" },
+        { "label": "Become a Vendor", "href": "/vendor-portal" },
+        { "label": "Partner With Us", "href": "/partner-with-us" },
+        { "label": "Become a Sponsor", "href": "/sponsor" }
+      ]
+    }
+  ],
+  "cta": { "label": "Support Us", "href": "/donation" }
+}

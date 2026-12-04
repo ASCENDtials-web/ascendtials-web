@@ -1,0 +1,139 @@
+{
+  "id": "vendor-onboarding",
+  "title": "ASCENDtials Vendor Onboarding",
+  "pdf": "/courses/vendor-onboarding/vendor-onboarding.pdf",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Lessons",
+      "slides": [
+        {
+          "id": "s01",
+          "type": "image",
+          "title": "Welcome to ASCENDtials",
+          "src": "/courses/vendor-onboarding/slides/slide-01.webp",
+          "alt": "Welcome to ASCENDtials"
+        },
+        {
+          "id": "s02",
+          "type": "image",
+          "title": "Our Markets & Community Programs",
+          "src": "/courses/vendor-onboarding/slides/slide-02.webp",
+          "alt": "Our Markets & Community Programs"
+        },
+        {
+          "id": "s03",
+          "type": "image",
+          "title": "Vendor Expectations",
+          "src": "/courses/vendor-onboarding/slides/slide-03.webp",
+          "alt": "Vendor Expectations"
+        },
+        {
+          "id": "s04",
+          "type": "image",
+          "title": "Communication Channels",
+          "src": "/courses/vendor-onboarding/slides/slide-04.webp",
+          "alt": "Communication Channels"
+        },
+        {
+          "id": "s05",
+          "type": "image",
+          "title": "Required Documents",
+          "src": "/courses/vendor-onboarding/slides/slide-05.webp",
+          "alt": "Required Documents"
+        },
+        {
+          "id": "s06",
+          "type": "image",
+          "title": "Compliance Rules",
+          "src": "/courses/vendor-onboarding/slides/slide-06.webp",
+          "alt": "Compliance Rules"
+        },
+        {
+          "id": "s07",
+          "type": "image",
+          "title": "Uploading Documents",
+          "src": "/courses/vendor-onboarding/slides/slide-07.webp",
+          "alt": "Uploading Documents"
+        },
+        {
+          "id": "s08",
+          "type": "image",
+          "title": "Your Vendor Story",
+          "src": "/courses/vendor-onboarding/slides/slide-08.webp",
+          "alt": "Your Vendor Story"
+        },
+        {
+          "id": "s09",
+          "type": "image",
+          "title": "Branding Basics",
+          "src": "/courses/vendor-onboarding/slides/slide-09.webp",
+          "alt": "Branding Basics"
+        },
+        {
+          "id": "s10",
+          "type": "image",
+          "title": "Booth Presentation",
+          "src": "/courses/vendor-onboarding/slides/slide-10.webp",
+          "alt": "Booth Presentation"
+        },
+        {
+          "id": "s11",
+          "type": "image",
+          "title": "Social Media Alignment",
+          "src": "/courses/vendor-onboarding/slides/slide-11.webp",
+          "alt": "Social Media Alignment"
+        },
+        {
+          "id": "s12",
+          "type": "image",
+          "title": "Before Market Day",
+          "src": "/courses/vendor-onboarding/slides/slide-12.webp",
+          "alt": "Before Market Day"
+        },
+        {
+          "id": "s13",
+          "type": "image",
+          "title": "During Market Day",
+          "src": "/courses/vendor-onboarding/slides/slide-13.webp",
+          "alt": "During Market Day"
+        },
+        {
+          "id": "s14",
+          "type": "image",
+          "title": "Payments & Fees",
+          "src": "/courses/vendor-onboarding/slides/slide-14.webp",
+          "alt": "Payments & Fees"
+        },
+        {
+          "id": "s15",
+          "type": "image",
+          "title": "Breakdown & Cleanup",
+          "src": "/courses/vendor-onboarding/slides/slide-15.webp",
+          "alt": "Breakdown & Cleanup"
+        },
+        {
+          "id": "s16",
+          "type": "image",
+          "title": "Reserving Market Days",
+          "src": "/courses/vendor-onboarding/slides/slide-16.webp",
+          "alt": "Reserving Market Days"
+        },
+        {
+          "id": "s17",
+          "type": "image",
+          "title": "Market Day Checklist",
+          "src": "/courses/vendor-onboarding/slides/slide-17.webp",
+          "alt": "Market Day Checklist"
+        },
+        {
+          "id": "s18",
+          "type": "image",
+          "title": "Final Certification Quiz",
+          "src": "/courses/vendor-onboarding/slides/slide-18.webp",
+          "alt": "Final Certification Quiz"
+        }
+      ]
+    }
+  ]
+}

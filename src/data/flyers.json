@@ -1,0 +1,66 @@
+{
+  "_source": "Official ASCENDtials flyers in /public/flyers, shown as-is. Alt text transcribes each flyer's key facts exactly as printed (including printed errors; see README open questions). Use in a page with <!-- @flyers id-1,id-2 -->.",
+  "calendar-december-2026": {
+    "file": "calendar-december-2026.png",
+    "title": "December 2026 calendar",
+    "width": 1080,
+    "height": 1350,
+    "alt": "ASCENDtials December 2026 calendar. Fridays Dec 4, 11 and 18: Marina District Farmers' Market, 5–7 PM. Saturdays Dec 5, 12, 19 and 26: City Heights Farmer's Market, 10 AM–2 PM. Sun Dec 6: Climate Cares Black's Beach Cleanup, 10:15–11:30 AM. Sat Dec 12: Fall Equinox Night Sky Camp, stamped Postponed. Sun Dec 13: Climate Cares Silver Strand Beach Cleanup, 10:15–11:30 AM. Sun Dec 20: Climate Cares Highway Cleanup @Coronado Highway 75 N & S, 12:15–2 PM. Tue Dec 22: Garden Cleanup/Workshop @ Sweetwater Community Garden, 10:00 AM–12:00 PM. Sun Dec 27: Climate Cares Highway Cleanup @Mission Bay, 12:15–2 PM, and Garden Workshop, 10 AM–12 PM. Wed Dec 30: Kemetic Yoga, 5:30 PM. Partner logos run along the bottom."
+  },
+  "marina-market-december": {
+    "file": "flyer-marina-market-december.png",
+    "title": "Marina District Farmers' Market, December",
+    "width": 1237,
+    "height": 1600,
+    "alt": "Flyer: ASCENDKemet Collective Certified presents Marina District Farmers' Market. Fridays, 3–7 PM, @101 J Street, San Diego, CA 92101. Friday Dec. 4th, 11th, & 18th. EBT/SNAP Accepted! 619-894-6972, Instagram @the_ascendtials and @acsendtials_marinamarket, www.ascendtials.org. Photos show shoppers at a produce stand and a pink food trailer. County of San Diego, Crepelicious, WIC and SNAP logos along the bottom."
+  },
+  "marina-vendor-spotlight": {
+    "file": "flyer-marina-vendor-spotlight.png",
+    "title": "Marina District Farmers' Market vendor spotlight",
+    "width": 1237,
+    "height": 1600,
+    "alt": "Flyer: Marina District Farmers' Market Vendor Spotlight. Shabby Books (@shabby.books): used books, handmade bookmarks, and artwork. Pablo (@pabloacevedo290): artwork and paintings. Crepelicious SD (@crepelixious): a delicious treat. Nyumba Ya Upendo: incense, wire wrapped stone, crystal jewelry, trinkets and more. Faheema: come visit farmer Faheema. Asian Twist: a bite to eat. For more info: https://mdbasd.org/, 619-894-6972, @the_ascendtials."
+  },
+  "garden-workshop": {
+    "file": "flyer-garden-workshop.png",
+    "title": "Garden Workshop",
+    "width": 1237,
+    "height": 1600,
+    "alt": "Flyer: ASCENDtials Garden Workshop. 4th Sunday of each month, 10:00–12:00 AM (PDT), @Sweetwater Community Garden, 5354 Sweetwater Rd, Bonita, CA, 91902. Check out our garden booklet, The Earthkeeper's Guide: purchase by scanning the QR code and pick them up at our next workshop. https://tinyurl.com/garden-workshop."
+  },
+  "beach-cleanup-blacks-beach": {
+    "file": "flyer-beach-cleanup-blacks-beach.png",
+    "title": "Climate Cares Beach Cleanup, Black's Beach",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Flyer: ASCENDtials Climate Cares Beach Cleanup. 1st Sunday each month, 10:15–11:30 AM (PDT), The Gliderport @2800 Torrey Pines Scenic Drive, San Diego, CA 92037. Round up your crew and help keep our local shoreline clean! tinyurl.com/blacks-beach-cleanup. A plastic bottle lies on the sand. I Love a Clean San Diego logo."
+  },
+  "beach-cleanup-silver-strand": {
+    "file": "flyer-beach-cleanup-silver-strand.png",
+    "title": "Climate Cares Beach Cleanup, Silver Strand",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Flyer: ASCENDtials Climate Cares Beach Cleanup. Round up your crew and help keep our local shoreline clean! 2nd Sunday each month, 10:15–11:30 AM (PDT), @Silver Strand State Beach, 5000 CA-75, Coronado, CA 92118. tinyurl.com/silver-strand-cleanup. County of San Diego Parks and Recreation logo."
+  },
+  "highway-cleanup-coronado": {
+    "file": "flyer-highway-cleanup-coronado.png",
+    "title": "Climate Cares Highway Cleanup, Coronado",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Flyer: ASCENDtials Climate Cares Highway Cleanup. Keep our roads clean! Third Sundays, 12:15–2:00 PM (PDT), @Coronado Route 75 North & South, 1701 Strand Way, Coronado, CA 92118. tinyurl.com/coronado-route-cleanup. Adopt-A-Highway and Caltrans logos."
+  },
+  "highway-cleanup-mission-bay": {
+    "file": "flyer-highway-cleanup-mission-bay.png",
+    "title": "Climate Cares Highway Cleanup, Mission Bay",
+    "width": 1080,
+    "height": 1350,
+    "alt": "Flyer: ASCENDtials Climate Cares Highway Cleanup. Keep our roads clean! Fourth Sundays, 12:15–2:00 PM (PDT), @Mission Bay Beach Club, 2688 E Mission Bay Dr., San Diego, CA 921099 (ZIP as printed). tinyurl.com/mission-bay-beach-cleanup. Adopt-A-Highway and Caltrans logos."
+  },
+  "peace-and-hope": {
+    "file": "flyer-peace-and-hope.png",
+    "title": "Peace and Hope Moving Forward",
+    "width": 1080,
+    "height": 1350,
+    "alt": "ASCENDtials flyer: \"Peace and Hope Moving Forward. Looking forward to what the end of the year can bring.\" Blue lettering over a snowy winter background with the ASCENDtials logo."
+  }
+}

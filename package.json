@@ -1,0 +1,28 @@
+{
+  "name": "ascendtials-web",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Static prototype of ascendtials.org (plain HTML/CSS/JS, built with Vite).",
+  "scripts": {
+    "images": "node scripts/build-images.js",
+    "predev": "node scripts/build-images.js",
+    "dev": "vite",
+    "prebuild": "node scripts/build-images.js",
+    "build": "vite build",
+    "preview": "vite preview",
+    "check-links": "node scripts/check-links.js",
+    "check-links:external": "node scripts/check-links.js --external"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "sharp": "^0.35.6",
+    "vite": "^8.4.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/source-sans-3": "^5.3.1",
+    "@fontsource/cormorant-garamond": "^5.3.0"
+  }
+}

@@ -1,0 +1,85 @@
+/*
+ * Design tokens.
+ * Brand hex values were sampled with an eyedropper from the Canva logo sheet
+ * (logos-reference/logo-sheet-REFERENCE.png). Re-sample from the final
+ * exported files in /public/logos if they differ.
+ * Contrast notes give the WCAG ratio against the background named.
+ */
+:root {
+  /* Brand: sampled from logos */
+  --color-coral: #ff5758;        /* East Village / Oak Park ring. Decorative only (3.1:1 on white) */
+  --color-forest: #266f40;       /* City Heights ring. Text/buttons OK (6.1:1 on white) */
+  --color-blue: #2a6dc4;         /* Marina Downtown ring. Text/buttons OK (5.1:1 on white) */
+  --color-gold: #fdd04a;         /* Vendor Learning Academy fill. Use dark text on it */
+  --color-cream: #fff2d6;        /* East Village fill, calendar cells */
+  --color-charcoal-logo: #514f4d;/* MDBA ring */
+
+  /* Brand: from flyers (approximate, per brief) */
+  --color-orange: #f0914f;       /* Decorative / dark text on it (6.0:1 with ink) */
+  --color-sky: #5dade2;          /* Decorative only */
+  --color-leaf: #2e7d32;
+  --color-earth: #a0705a;        /* Decorative only (4.2:1 on white) */
+
+  /* Accessible derived shades */
+  --color-coral-700: #b3352f;    /* Coral for text/buttons (6.1:1 on white, 5.5:1 on cream) */
+  --color-forest-800: #1f4d2e;   /* Dark band background (9.7:1 with white) */
+  --color-earth-700: #7a5240;    /* Earth for text (6.8:1 on white) */
+  --color-cream-50: #fffaef;
+
+  /* Neutrals */
+  --color-ink: #2b2b2b;
+  --color-charcoal: #4a4a4a;     /* Body text (8.9:1 on white, 8.0:1 on cream) */
+  --color-muted: #5f5f5f;
+  --color-line: #e7dcc4;
+  --color-white: #ffffff;
+
+  /* Semantic */
+  --bg: var(--color-cream-50);
+  --surface: var(--color-white);
+  --text: var(--color-charcoal);
+  --heading: var(--color-ink);
+  --link: var(--color-forest);
+  --link-hover: var(--color-coral-700);
+  --focus: var(--color-blue);
+  --accent: var(--color-coral-700);
+
+  /* Type */
+  --font-serif: "Cormorant Garamond", "Iowan Old Style", Georgia, serif;
+  --font-sans: "Source Sans 3 Variable", "Source Sans 3", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  --step--1: clamp(0.875rem, 0.85rem + 0.1vw, 0.95rem);
+  --step-0: clamp(1.0625rem, 1rem + 0.25vw, 1.1875rem);
+  --step-1: clamp(1.25rem, 1.15rem + 0.45vw, 1.5rem);
+  --step-2: clamp(1.6rem, 1.4rem + 0.9vw, 2.15rem);
+  --step-3: clamp(2rem, 1.65rem + 1.6vw, 3rem);
+  --step-4: clamp(2.5rem, 1.9rem + 2.8vw, 4.25rem);
+
+  --leading-tight: 1.1;
+  --leading: 1.6;
+
+  /* Space */
+  --space-3xs: 0.25rem;
+  --space-2xs: 0.5rem;
+  --space-xs: 0.75rem;
+  --space-s: 1rem;
+  --space-m: 1.5rem;
+  --space-l: 2rem;
+  --space-xl: 3rem;
+  --space-2xl: clamp(3rem, 2rem + 4vw, 5.5rem);
+
+  /* Shape and depth */
+  --radius-s: 0.5rem;
+  --radius-m: 1rem;
+  --radius-l: 1.5rem;
+  --radius-pill: 999px;
+  --shadow-s: 0 1px 2px rgb(43 43 43 / 0.08), 0 2px 6px rgb(43 43 43 / 0.06);
+  --shadow-m: 0 6px 24px rgb(43 43 43 / 0.12);
+
+  /* Layout */
+  --container: 72rem;
+  --gutter: clamp(1rem, 0.5rem + 2.5vw, 2rem);
+  --header-h: 4.5rem;
+
+  --ease: cubic-bezier(0.2, 0.7, 0.2, 1);
+  --duration: 200ms;
+}

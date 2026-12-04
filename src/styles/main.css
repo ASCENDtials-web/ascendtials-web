@@ -1,0 +1,14 @@
+/* Entry stylesheet linked from every page. Vite bundles and minifies it. */
+@import "@fontsource/cormorant-garamond/latin-600.css";
+@import "@fontsource/cormorant-garamond/latin-700.css";
+@import "@fontsource-variable/source-sans-3/wght.css";
+
+@import "./tokens.css";
+@import "./base.css";
+@import "./components/header.css";
+@import "./components/footer.css";
+@import "./components/cards.css";
+@import "./components/page.css";
+@import "./components/flyers.css";
+@import "./components/calendar.css";
+@import "./components/course.css";
