@@ -1,139 +1,295 @@
 {
   "id": "vendor-onboarding",
-  "title": "ASCENDtials Vendor Onboarding",
-  "pdf": "/courses/vendor-onboarding/vendor-onboarding.pdf",
+  "title": "Vendor Onboarding & Market Readiness Certification",
+  "description": "A 40-minute, self-paced course for new and returning vendors, with short quizzes.",
+  "audience": "New and returning vendors",
+  "track": "Vendors",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "estimatedTime": "40 minutes",
+  "certificate": "ASCENDtials Vendor Certification",
+  "passingScore": 80,
+  "status": "Ready (draft quizzes)",
+  "sourceDocument": "Vendor_Onboarding_Course_LifterLMS_Ready.pdf",
+  "slidesPdf": "/courses/vendor-onboarding/vendor-onboarding.pdf",
+  "overview": "ASCENDtials Vendor Onboarding Course (40 Minutes)Total Time: 40 minutes\nModules: 5\nAudience: New and returning vendors\nFormat: Self‑paced with short quizzes",
   "modules": [
     {
       "id": "m1",
-      "title": "Lessons",
-      "slides": [
+      "title": "Welcome, Orientation & Vendor Expectations (8 minutes)",
+      "lessons": [
         {
-          "id": "s01",
-          "type": "image",
-          "title": "Welcome to ASCENDtials",
-          "src": "/courses/vendor-onboarding/slides/slide-01.webp",
-          "alt": "Welcome to ASCENDtials"
+          "id": "m1l1",
+          "title": "Welcome to ASCENDtials (2 min)",
+          "body": "ASCENDtials is a nonprofit dedicated to environmental justice, cultural education, and\ncommunity wellness. Our markets and food programs support local families, youth, and small\nbusinesses. As a vendor, you become part of a community ecosystem that values sustainability,\ncultural expression, and economic empowerment.",
+          "slide": "/courses/vendor-onboarding/slides/slide-01.webp"
         },
         {
-          "id": "s02",
-          "type": "image",
-          "title": "Our Markets & Community Programs",
-          "src": "/courses/vendor-onboarding/slides/slide-02.webp",
-          "alt": "Our Markets & Community Programs"
+          "id": "m1l2",
+          "title": "Our Markets & Community Programs (2 min)",
+          "body": "ASCENDtials operates community markets, food distribution programs, youth education, and\nwellness activities. Vendors support these programs by:\nProviding culturally relevant goods\nSupporting local economic resilience\nParticipating in community‑centered events\nLearn more in the Market\nOverview.",
+          "slide": "/courses/vendor-onboarding/slides/slide-02.webp"
         },
         {
-          "id": "s03",
-          "type": "image",
-          "title": "Vendor Expectations",
-          "src": "/courses/vendor-onboarding/slides/slide-03.webp",
-          "alt": "Vendor Expectations"
+          "id": "m1l3",
+          "title": "Vendor Expectations (2 min)",
+          "body": "Vendors are expected to:\nArrive on time and follow setup procedures\nMaintain professionalism and respect for staff and community\nFollow all safety and compliance rules\nCommunicate promptly with market staff\nSee Vendor Expectations.",
+          "slide": "/courses/vendor-onboarding/slides/slide-03.webp"
         },
         {
-          "id": "s04",
-          "type": "image",
-          "title": "Communication Channels",
-          "src": "/courses/vendor-onboarding/slides/slide-04.webp",
-          "alt": "Communication Channels"
-        },
-        {
-          "id": "s05",
-          "type": "image",
-          "title": "Required Documents",
-          "src": "/courses/vendor-onboarding/slides/slide-05.webp",
-          "alt": "Required Documents"
-        },
-        {
-          "id": "s06",
-          "type": "image",
-          "title": "Compliance Rules",
-          "src": "/courses/vendor-onboarding/slides/slide-06.webp",
-          "alt": "Compliance Rules"
-        },
-        {
-          "id": "s07",
-          "type": "image",
-          "title": "Uploading Documents",
-          "src": "/courses/vendor-onboarding/slides/slide-07.webp",
-          "alt": "Uploading Documents"
-        },
-        {
-          "id": "s08",
-          "type": "image",
-          "title": "Your Vendor Story",
-          "src": "/courses/vendor-onboarding/slides/slide-08.webp",
-          "alt": "Your Vendor Story"
-        },
-        {
-          "id": "s09",
-          "type": "image",
-          "title": "Branding Basics",
-          "src": "/courses/vendor-onboarding/slides/slide-09.webp",
-          "alt": "Branding Basics"
-        },
-        {
-          "id": "s10",
-          "type": "image",
-          "title": "Booth Presentation",
-          "src": "/courses/vendor-onboarding/slides/slide-10.webp",
-          "alt": "Booth Presentation"
-        },
-        {
-          "id": "s11",
-          "type": "image",
-          "title": "Social Media Alignment",
-          "src": "/courses/vendor-onboarding/slides/slide-11.webp",
-          "alt": "Social Media Alignment"
-        },
-        {
-          "id": "s12",
-          "type": "image",
-          "title": "Before Market Day",
-          "src": "/courses/vendor-onboarding/slides/slide-12.webp",
-          "alt": "Before Market Day"
-        },
-        {
-          "id": "s13",
-          "type": "image",
-          "title": "During Market Day",
-          "src": "/courses/vendor-onboarding/slides/slide-13.webp",
-          "alt": "During Market Day"
-        },
-        {
-          "id": "s14",
-          "type": "image",
-          "title": "Payments & Fees",
-          "src": "/courses/vendor-onboarding/slides/slide-14.webp",
-          "alt": "Payments & Fees"
-        },
-        {
-          "id": "s15",
-          "type": "image",
-          "title": "Breakdown & Cleanup",
-          "src": "/courses/vendor-onboarding/slides/slide-15.webp",
-          "alt": "Breakdown & Cleanup"
-        },
-        {
-          "id": "s16",
-          "type": "image",
-          "title": "Reserving Market Days",
-          "src": "/courses/vendor-onboarding/slides/slide-16.webp",
-          "alt": "Reserving Market Days"
-        },
-        {
-          "id": "s17",
-          "type": "image",
-          "title": "Market Day Checklist",
-          "src": "/courses/vendor-onboarding/slides/slide-17.webp",
-          "alt": "Market Day Checklist"
-        },
-        {
-          "id": "s18",
-          "type": "image",
-          "title": "Final Certification Quiz",
-          "src": "/courses/vendor-onboarding/slides/slide-18.webp",
-          "alt": "Final Certification Quiz"
+          "id": "m1l4",
+          "title": "Communication Channels (2 min)",
+          "body": "We communicate through:\nEmail announcements\nText alerts\nMarket manager updates\nVendor portal messages\nReview the Communication Workflow.",
+          "slide": "/courses/vendor-onboarding/slides/slide-04.webp"
         }
       ]
+    },
+    {
+      "id": "m2",
+      "title": "Vendor Requirements, Permits & Compliance (8 minutes)",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Required Documents (3 min)",
+          "body": "Depending on your product type, you may need:\nSeller’s Permit\nFood Handler’s Card\nCottage Food Permit\n\nLiability insurance\nYouth vendor permission (if applicable)\nSee the Permit Checklist.",
+          "slide": "/courses/vendor-onboarding/slides/slide-05.webp"
+        },
+        {
+          "id": "m2l2",
+          "title": "Compliance Rules (3 min)",
+          "body": "Compliance ensures safety and protects the community. Requirements include:\nProper food storage and temperature control\nAccurate labeling\nSafe booth setup\nNo expired permits\nReview the Compliance Overview.",
+          "slide": "/courses/vendor-onboarding/slides/slide-06.webp"
+        },
+        {
+          "id": "m2l3",
+          "title": "Uploading Documents (2 min)",
+          "body": "All documents must be uploaded to the vendor portal.\nInstructions:\nLog in\nNavigate to “Vendor Documents”\nUpload PDFs or photos\nSee Upload Instructions.",
+          "slide": "/courses/vendor-onboarding/slides/slide-07.webp"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Branding, Storytelling & Vendor Presentation (8 minutes)",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Your Vendor Story (2 min)",
+          "body": "Your story helps customers connect with you.\nA strong vendor story includes:\nWho you are\nWhat you sell\nWhy you started\nWhat makes your products unique\n\nUse the Vendor Story Template.",
+          "slide": "/courses/vendor-onboarding/slides/slide-08.webp"
+        },
+        {
+          "id": "m3l2",
+          "title": "Branding Basics (2 min)",
+          "body": "A simple brand kit includes:\nLogo\nColor palette\nFonts\nProduct photos\nSee the Brand Kit Guide.",
+          "slide": "/courses/vendor-onboarding/slides/slide-09.webp"
+        },
+        {
+          "id": "m3l3",
+          "title": "Booth Presentation (3 min)",
+          "body": "Your booth should be:\nClean and organized\nClearly priced\nEasy to navigate\nWelcoming and aligned with your brand\nReview the Booth Setup Guide.",
+          "slide": "/courses/vendor-onboarding/slides/slide-10.webp"
+        },
+        {
+          "id": "m3l4",
+          "title": "Social Media Alignment (1 min)",
+          "body": "Tag ASCENDtials and use market hashtags to increase visibility.\nSee the Social Media Guide.",
+          "slide": "/courses/vendor-onboarding/slides/slide-11.webp"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Market Operations, Logistics & Payments (8 minutes)",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Before Market Day (2 min)",
+          "body": "Prepare by:\nConfirming your attendance\n\nPacking your booth materials\nArriving on time\nChecking in with staff\nUse the Pre‑Market Checklist.",
+          "slide": "/courses/vendor-onboarding/slides/slide-12.webp"
+        },
+        {
+          "id": "m4l2",
+          "title": "During Market Day (3 min)",
+          "body": "Key responsibilities:\nMaintain a clean booth\nEngage customers respectfully\nFollow safety rules\nStay for the full market duration\nSee the Market Day Guide.",
+          "slide": "/courses/vendor-onboarding/slides/slide-13.webp"
+        },
+        {
+          "id": "m4l3",
+          "title": "Payments & Fees (2 min)",
+          "body": "Vendor fees must be paid on time. Accepted payment methods include:\nCash\nCard\nDigital payments\nReview the Vendor Fee Guide.",
+          "slide": "/courses/vendor-onboarding/slides/slide-14.webp"
+        },
+        {
+          "id": "m4l4",
+          "title": "Breakdown & Cleanup (1 min)",
+          "body": "Vendors must:\nPack up safely\nRemove trash\nCheck out with staff\nUse the Breakdown Checklist.",
+          "slide": "/courses/vendor-onboarding/slides/slide-15.webp"
+        }
+      ]
+    },
+    {
+      "id": "m5",
+      "title": "Reservations, Market Day Checklist & Final Certification Quiz (8 minutes)",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Reserving Market Days (3 minutes)",
+          "body": "How Vendors Reserve Market Days\nTo participate in ASCENDtials markets, vendors must reserve their booth space in advance\nthrough the Vendor Portal.\nSteps to reserve a market day:\nLog into the Vendor Portal\n\nNavigate to “Market Reservations”\nSelect your desired date(s)\nConfirm your booth type\nSubmit reservation\nPay any required fees (if applicable)\nReservation Policies\nReservations are first‑come, first‑served\nVendors must reserve at least 48 hours before the market\nCancellations must be made 24 hours in advance\nNo‑shows may affect future eligibility\nWhy Reservations Matter\nEnsures accurate booth assignments\nHelps staff plan layout and logistics\nSupports fair access for all vendors\nLearn more in the Reservation Guide.",
+          "slide": "/courses/vendor-onboarding/slides/slide-16.webp"
+        },
+        {
+          "id": "m5l2",
+          "title": "Market Day Checklist (3 minutes)",
+          "body": "This checklist ensures vendors arrive prepared and operate smoothly throughout the day.\nBefore You Leave Home\nConfirm reservation\nPack booth materials (tent, table, signage)\nPack products and inventory\nBring payment tools (Square, cash box, etc.)\nBring required permits and documents\nUpon Arrival\nArrive at the designated vendor arrival time\nCheck in with the Market Manager\nSet up booth safely and neatly\nDisplay pricing clearly\nEnsure food safety compliance (if applicable)\nDuring the Market\nKeep booth clean and organized\nEngage customers respectfully\nStay for the full market duration\nFollow all safety and conduct rules\nBreakdown\nPack up safely\nRemove trash\nCheck out with staff\nSubmit any required data after the market\nSee the full Market Day Checklist.",
+          "slide": "/courses/vendor-onboarding/slides/slide-17.webp"
+        },
+        {
+          "id": "m5l3",
+          "title": "Final Certification Quiz (2 minutes)",
+          "body": "This final quiz confirms that vendors understand the key requirements of the onboarding course.",
+          "slide": "/courses/vendor-onboarding/slides/slide-18.webp"
+        }
+      ],
+      "quizSource": "##QUIZ## Quiz Format\n10–12 multiple‑choice questions\nCovers Modules 1–5\nPassing score: 80%Vendors may retake the quiz if needed\nTopics Covered\nVendor expectations\nCompliance and permits\nBranding and booth setup\nMarket operations\nReservations and checklists\nCertification\nUpon passing the quiz, vendors receive:\nASCENDtials Vendor Certification\nEligibility to participate in ASCENDtials markets\nAccess to vendor opportunities and growth pathways\nStart the quiz:\nBegin Final Certification Quiz"
     }
-  ]
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "draft": true,
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "ASCENDtials is a nonprofit dedicated to:",
+        "options": [
+          "Real estate development",
+          "Financial services",
+          "Technology sales",
+          "Environmental justice, cultural education, and community wellness"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Vendors are expected to:",
+        "options": [
+          "Leave early",
+          "Skip check-in",
+          "Arrive whenever they like",
+          "Arrive on time and follow setup procedures"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which is one way ASCENDtials communicates with vendors?",
+        "options": [
+          "Billboards",
+          "Vendor portal messages",
+          "Radio ads",
+          "Fax only"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Depending on product type, vendors may need:",
+        "options": [
+          "Only a driver's license",
+          "A passport",
+          "A Seller's Permit or a Food Handler's Card",
+          "No documents"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Required documents are uploaded:",
+        "options": [
+          "To the vendor portal",
+          "By mail",
+          "To social media",
+          "At the market only"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A strong vendor story includes:",
+        "options": [
+          "Nothing personal",
+          "Your competitors' names",
+          "Only your prices",
+          "Who you are, what you sell, and why you started"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A simple brand kit includes:",
+        "options": [
+          "Tax forms",
+          "A permit",
+          "Logo, color palette, fonts, and product photos",
+          "A lease"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Your booth should be:",
+        "options": [
+          "Empty",
+          "Closed early",
+          "Clean, organized, and clearly priced",
+          "Crowded and unpriced"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "To increase visibility on social media, vendors should:",
+        "options": [
+          "Tag competitors only",
+          "Post nothing",
+          "Turn off their accounts",
+          "Tag ASCENDtials and use market hashtags"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "How far in advance must vendors reserve a market day?",
+        "options": [
+          "At least 2 weeks",
+          "At least 48 hours",
+          "Reservations aren't needed",
+          "At least 1 hour"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Cancellations must be made:",
+        "options": [
+          "24 hours in advance",
+          "Never",
+          "After the market",
+          "1 hour in advance"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "At breakdown, vendors must:",
+        "options": [
+          "Leave without checking out",
+          "Leave their tent overnight",
+          "Leave trash behind",
+          "Pack up safely, remove trash, and check out with staff"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  }
 }

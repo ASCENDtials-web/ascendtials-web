@@ -1,48 +1,147 @@
 {
   "id": "cultural-identity-liberation-community-power",
   "title": "Cultural Identity, Liberation & Community Power",
-  "pdf": "/courses/cultural-identity-liberation-community-power/cultural-identity-liberation-community-power.pdf",
+  "description": "A short course exploring cultural identity through an ancestral lens, understanding how disconnection impacts wellness and agency, and learning how community power supports liberation and collective healing.",
+  "audience": "Public learners and participants",
+  "track": "Learning",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "micro_courses_on_Wellness_ritual_and_cultural_Identity.pdf",
+  "slidesPdf": "/courses/cultural-identity-liberation-community-power/cultural-identity-liberation-community-power.pdf",
+  "overviewSlide": "/courses/cultural-identity-liberation-community-power/slides/slide-01.webp",
+  "overview": "MICRO‑COURSE 2: Cultural Identity,\nLiberation & Community Power\nCourse Overview\nA short course exploring cultural identity through an ancestral lens, understanding how\ndisconnection impacts wellness and agency, and learning how community power supports\nliberation and collective healing.\nModules: 3 Lessons: 4 Quizzes: 3",
   "modules": [
     {
       "id": "m1",
-      "title": "Lessons",
-      "slides": [
+      "title": "Cultural Identity & Ancestral",
+      "lessons": [
         {
-          "id": "s01",
-          "type": "image",
-          "title": "Course Overview",
-          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-01.webp",
-          "alt": "Course Overview"
-        },
-        {
-          "id": "s02",
-          "type": "image",
+          "id": "m1l1",
           "title": "What Is Cultural Identity?",
-          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-02.webp",
-          "alt": "What Is Cultural Identity?"
+          "body": "Content:\nCultural identity includes ancestry, traditions, values, language, and community. It shapes how\nindividuals see themselves and relate to the world. Learners explore how cultural disconnection\nimpacts wellness and belonging.\n\nLearning Objectives:\n- Define cultural identity\n- Understand how cultural disconnection affects individuals",
+          "slide": "/courses/cultural-identity-liberation-community-power/slides/slide-02.webp"
         },
         {
-          "id": "s03",
-          "type": "image",
+          "id": "m1l2",
           "title": "Ancestral Memory & Cultural Continuity",
-          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-03.webp",
-          "alt": "Ancestral Memory & Cultural Continuity"
-        },
-        {
-          "id": "s04",
-          "type": "image",
-          "title": "What Is Liberation?",
-          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-04.webp",
-          "alt": "What Is Liberation?"
-        },
-        {
-          "id": "s05",
-          "type": "image",
-          "title": "Building Community Power",
-          "src": "/courses/cultural-identity-liberation-community-power/slides/slide-05.webp",
-          "alt": "Building Community Power"
+          "body": "Content:\nAncestral memory refers to inherited knowledge, practices, and values passed through\ngenerations. Learners explore how reconnecting with ancestral memory strengthens identity\nand resilience.\n\nLearning Objectives:\n- Identify ancestral memory\n- Recognize how ancestral continuity supports liberation",
+          "slide": "/courses/cultural-identity-liberation-community-power/slides/slide-03.webp"
         }
-      ]
+      ],
+      "overview": "Memory",
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Cultural identity includes:",
+            "options": [
+              "Soil nutrients",
+              "Traditions and ancestry",
+              "Weather patterns",
+              "Consumption habits"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "true_false",
+            "prompt": "Cultural disconnection can impact wellness.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Name one element of cultural identity."
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Liberation & Self-Determination",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "What Is Liberation?",
+          "body": "Content:\nLiberation is the process of reclaiming agency, identity, and power. It involves healing from\nsystems that limit expression, opportunity, or cultural continuity. Learners explore how liberation\nis both personal and collective.\n\nLearning Objectives:\n- Define liberation\n- Understand how identity and agency support liberation",
+          "slide": "/courses/cultural-identity-liberation-community-power/slides/slide-04.webp"
+        }
+      ],
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Liberation involves:",
+            "options": [
+              "Disconnection",
+              "Reclaiming agency",
+              "Avoiding community",
+              "Overconsumption"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "true_false",
+            "prompt": "Liberation is both personal and collective.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Reflect on one way individuals reclaim agency."
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Community Power & Collective Healing",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Building Community Power",
+          "body": "Content:\nCommunity power emerges when individuals work together to support cultural continuity, justice,\nand collective healing. Examples include community markets, youth programs, cultural\nworkshops, and environmental stewardship. Learners explore how community engagement\nstrengthens identity and liberation.\n\nLearning Objectives:\n- Understand community power\n- Identify ways communities support collective healing",
+          "slide": "/courses/cultural-identity-liberation-community-power/slides/slide-05.webp"
+        }
+      ],
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Community power is built through:",
+            "options": [
+              "Isolation",
+              "Collective engagement",
+              "Avoiding cultural practices",
+              "Disconnection"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "true_false",
+            "prompt": "Community engagement strengthens cultural identity.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Reflect on one example of community power."
+          }
+        ]
+      }
     }
   ]
 }

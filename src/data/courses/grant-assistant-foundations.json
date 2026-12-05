@@ -1,0 +1,427 @@
+{
+  "id": "grant-assistant-foundations",
+  "title": "Grant Assistant Foundations",
+  "description": "Supporting federal grant applications: Grants.gov foundations, document preparation and compliance, internal coordination, and final review and submission support.",
+  "audience": "Grant Team",
+  "track": "Grants",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "certificate": "Grant Assistant Competency",
+  "passingScore": 80,
+  "status": "Ready (draft quizzes)",
+  "sourceDocument": "LIFTERLMS_COURSE_MODULE-__Grant_Assistant_Foundations_.pdf",
+  "overview": "LIFTERLMS COURSE MODULE: “Grant Assistant Foundations”\ninto LifterLMS.\n--COURSE TITLE:\nGrant Assistant Foundations: Supporting Federal Grant Applications",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Introduction to Your Role",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Welcome & Overview",
+          "body": "- Purpose of the Grant Assistant role\n- How you support the Grant Manager\n- Overview of the grant lifecycle"
+        },
+        {
+          "id": "m1l2",
+          "title": "Systems You Will Use",
+          "body": "- Grants.gov\n- Shared drive\n- Internal grant tracker\n- Communication channels"
+        }
+      ],
+      "quizSource": "##QUIZ## Quiz 1 — Role Basics\nSample questions:\n- What is your Grants.gov role?\n- Who submits the final application?\n- What documents must be collected before workspace preparation?",
+      "quiz": {
+        "id": "q1",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "The Grant Assistant's main role is to:",
+            "options": [
+              "Submit final applications alone",
+              "Support the Grant Manager",
+              "Approve budgets",
+              "Sign funding agreements"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who submits the final application?",
+            "options": [
+              "The Grant Manager",
+              "The Programs Team",
+              "The Publishing Team",
+              "The Grant Assistant"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which system is used for federal grant applications?",
+            "options": [
+              "Hootsuite",
+              "Grants.gov",
+              "Track It Forward",
+              "Mailchimp"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Where are grant deadlines and submission status kept?",
+            "options": [
+              "Social media",
+              "The vendor portal",
+              "Personal notes",
+              "The internal grant tracker"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of these is one of the systems a Grant Assistant uses?",
+            "options": [
+              "The shared drive",
+              "The vendor portal",
+              "The posting calendar",
+              "A point-of-sale system"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Grants.gov Foundations",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Logging In & Navigation",
+          "body": "- How to access your workspace\n- Understanding the left‑hand menu\n- Where to find forms and attachments"
+        },
+        {
+          "id": "m2l2",
+          "title": "Workspace Participant Responsibilities",
+          "body": "- Editing forms\n- Uploading attachments\n- Running validation checks"
+        },
+        {
+          "id": "m2l3",
+          "title": "Understanding the SF‑424",
+          "body": "- What you fill in\n- What the Grant Manager fills in\n- Common errors to avoid"
+        }
+      ],
+      "quizSource": "##QUIZ## Quiz 2 — Grants.gov Navigation\nSample questions:\n- What does “Check Application” do?\n- Which sections of the SF‑424 can you complete?\n- What file types does Grants.gov accept?",
+      "quiz": {
+        "id": "q2",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "A Grant Assistant's role in a Grants.gov workspace is:",
+            "options": [
+              "Funding officer",
+              "Agency reviewer",
+              "Authorized Organization Representative",
+              "Workspace Participant"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "As a workspace participant, you can:",
+            "options": [
+              "Approve the budget",
+              "Edit forms, upload attachments, and run validation checks",
+              "Change the organization's registration",
+              "Sign and submit the application"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What does \"Check Application\" do?",
+            "options": [
+              "Emails the funder",
+              "Deletes the workspace",
+              "Runs validation checks for errors",
+              "Submits the application"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The SF-424 is:",
+            "options": [
+              "An employment form",
+              "A tax form",
+              "A vendor permit",
+              "The Application for Federal Assistance form"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Forms and attachments are found:",
+            "options": [
+              "In Mailchimp",
+              "In Slack",
+              "In the Grants.gov workspace",
+              "In Asana"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Document Preparation & Compliance",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Required Attachments",
+          "body": "- Narratives\n- Budgets\n- Resumes\n- Letters of support\n- MOUs\n- Organizational documents"
+        },
+        {
+          "id": "m3l2",
+          "title": "Formatting & File Standards",
+          "body": "- PDF requirements\n- Naming conventions\n- Page limits\n- Accessibility"
+        },
+        {
+          "id": "m3l3",
+          "title": "Uploading & Organizing Files",
+          "body": "- Where to upload\n- How to rename\n- How to replace files"
+        }
+      ],
+      "quizSource": "##QUIZ## Quiz 3 — Document Compliance\nSample questions:\n- What is a flattened PDF?\n- What happens if a required attachment is missing?\n- How should files be named?",
+      "quiz": {
+        "id": "q3",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Required attachments can include:",
+            "options": [
+              "Narratives, budgets, resumes, letters of support, and MOUs",
+              "Event flyers",
+              "Receipts",
+              "Social media posts"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A flattened PDF is:",
+            "options": [
+              "A PDF whose form fields and layers are merged so it can't be edited",
+              "A compressed zip file",
+              "A scanned photo",
+              "A Word document"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "If a required attachment is missing:",
+            "options": [
+              "Nothing happens",
+              "Grants.gov creates it",
+              "The application is incomplete and fails validation",
+              "The funder adds it"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Files should be named:",
+            "options": [
+              "With emojis",
+              "However you like",
+              "Following the File Naming SOP",
+              "\"Untitled\""
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Formatting standards cover:",
+            "options": [
+              "Email signature colors",
+              "Social media captions",
+              "PDF requirements, naming, page limits, and accessibility",
+              "Slack channel names"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Internal Coordination & Workflow",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Working With Programs",
+          "body": "- Gathering narrative content\n- Requesting data\n- Clarifying program details"
+        },
+        {
+          "id": "m4l2",
+          "title": "Working With Finance",
+          "body": "- Requesting budgets\n- Understanding budget narratives\n- Ensuring alignment with the narrative"
+        },
+        {
+          "id": "m4l3",
+          "title": "Maintaining the Grant Tracker",
+          "body": "- Updating deadlines\n- Tracking submission status\n- Organizing final files"
+        }
+      ],
+      "quizSource": "##QUIZ## Quiz 4 — Internal Workflow\nSample questions:\n- Who provides budget details?\n- What goes into the grant tracker?\n- How do you request missing documents?",
+      "quiz": {
+        "id": "q4",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Who provides budget details?",
+            "options": [
+              "Vendors",
+              "Finance",
+              "PR",
+              "Publishing"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Narrative content and program data come from:",
+            "options": [
+              "The Web Team",
+              "Vendors",
+              "Finance",
+              "Programs"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The budget narrative must:",
+            "options": [
+              "Be written by PR",
+              "Be skipped",
+              "Align with the project narrative",
+              "Differ from the project narrative"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The grant tracker should be updated with:",
+            "options": [
+              "Deadlines and submission status",
+              "Vendor fees",
+              "Volunteer hours",
+              "Social media metrics"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "When documents are missing, you should:",
+            "options": [
+              "Wait until after the deadline",
+              "Submit without them",
+              "Guess the content",
+              "Request them from the responsible team, such as Programs or Finance"
+            ],
+            "answerIndex": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Final Review & Submission Support",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Running Validation Checks",
+          "body": "- How to run\n- How to interpret errors\n- How to fix issues"
+        },
+        {
+          "id": "m5l2",
+          "title": "Preparing for Submission",
+          "body": "- Ensuring all forms are complete\n- Ensuring all attachments are uploaded\n- Final review checklist"
+        },
+        {
+          "id": "m5l3",
+          "title": "Post‑Submission Tasks",
+          "body": "- Saving the final package\n- Updating the tracker\n- Organizing files in the shared drive"
+        }
+      ],
+      "quizSource": "##QUIZ## Quiz 5 — Submission Readiness\nSample questions:\n- What must be done before the Grant Manager submits?\n\n- What is the purpose of the final review checklist?\n- What happens after submission?\n--FINAL CHECKLIST — Grant Assistant Competency\nThe learner should be able to:\n- Navigate Grants.gov\n- Edit and prepare forms\n- Upload and organize attachments\n- Run validation checks\n- Maintain the grant tracker\n- Support narrative and budget preparation\n- Coordinate with Programs and Finance",
+      "quiz": {
+        "id": "q5",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Before the Grant Manager submits:",
+            "options": [
+              "The application is posted on social media",
+              "Nothing needs checking",
+              "Everything is printed",
+              "All forms are complete, all attachments are uploaded, and validation has been run"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The purpose of the final review checklist is to:",
+            "options": [
+              "Schedule meetings",
+              "Recruit volunteers",
+              "Confirm the package is complete and error-free",
+              "Set the budget"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "After submission, you should:",
+            "options": [
+              "Save the final package, update the tracker, and organize files in the shared drive",
+              "Start a new application immediately",
+              "Delete the files",
+              "Do nothing"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Validation errors should be:",
+            "options": [
+              "Ignored",
+              "Interpreted and fixed before submission",
+              "Sent to the funder",
+              "Left for later"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The final package is saved:",
+            "options": [
+              "Only on a personal computer",
+              "In an email draft",
+              "In the shared drive",
+              "Nowhere"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    }
+  ]
+}

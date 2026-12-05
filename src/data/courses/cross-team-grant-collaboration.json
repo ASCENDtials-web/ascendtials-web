@@ -1,0 +1,225 @@
+{
+  "id": "cross-team-grant-collaboration",
+  "title": "Cross-Team Collaboration for Grant Success",
+  "description": "This course teaches Grant Team members how to collaborate effectively across ASCENDtials’ core departments — Programs, Community Development (CD), Business Development (BD), Publishing, and Data & Systems. You will learn what each team contributes to grant success, how to request information, how to align narratives with real program operations, and how to maintain strong communication across the organization. By the end of this course, you will be able to:\n- Understand the role each team plays in the grant lifecycle\n- Request information using the correct workflows\n- Integrate program, partnership, vendor, and data insights into proposals\n- Strengthen narratives using cross‑team contributions\n- Avoid common misalignment mistakes\n- Work interdependently to produce high‑quality, fundable proposals",
+  "audience": "Grant Team",
+  "track": "Grants",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "grant-assistant-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "LIFTERLMS_COURSE__Cross_Team_Collaboration_for_Grant_Success.pdf",
+  "overview": "LIFTERLMS COURSE: Cross‑Team Collaboration for Grant Success\nHow ASCENDtials’ Grant Team Works Interdependently With Programs, CD, BD, Publishing,\nand Data & Systems\n\n📘 COURSE DESCRIPTION\n\nThis course teaches Grant Team members how to collaborate effectively across ASCENDtials’\ncore departments — Programs, Community Development (CD), Business Development (BD),\nPublishing, and Data & Systems.\nYou will learn what each team contributes to grant success, how to request information, how to\nalign narratives with real program operations, and how to maintain strong communication across\nthe organization.\nBy the end of this course, you will be able to:\n- Understand the role each team plays in the grant lifecycle\n- Request information using the correct workflows\n- Integrate program, partnership, vendor, and data insights into proposals\n- Strengthen narratives using cross‑team contributions\n- Avoid common misalignment mistakes\n- Work interdependently to produce high‑quality, fundable proposals\n\n📚 COURSE STRUCTURE",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Introduction to Cross‑Team Collaboration",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Why Cross‑Team Collaboration Matters",
+          "body": "Grants at ASCENDtials are not written in isolation.\nEvery strong proposal requires:\n- Program accuracy\n- Community partnerships\n- Vendor/sponsor alignment\n- Clear messaging\n- Verified data\nCross‑team collaboration ensures that narratives are accurate, fundable, and aligned with real\noperations."
+        },
+        {
+          "id": "m1l2",
+          "title": "The Grant Lifecycle & Where Each Team Fits",
+          "body": "Programs → Provides program descriptions, outcomes, curriculum\nCD → Provides partnerships, outreach, community engagement\nBD → Provides vendor/sponsor info, economic impact\nPublishing → Provides branding, visuals, messaging\nData & Systems → Provides attendance, demographics, evaluation metrics\nGrant Team → Synthesizes all inputs into a fundable proposal"
+        }
+      ],
+      "overview": "- Lesson 1.1 — Why Cross‑Team Collaboration Matters\n- Lesson 1.2 — The Grant Lifecycle & Where Each Team Fits"
+    },
+    {
+      "id": "m2",
+      "title": "Programs Team",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "What Programs Provides",
+          "body": "- Program descriptions\n- Activities & curriculum\n- Outcomes\n- Schedules\n- Youth engagement details\n- Program improvements"
+        },
+        {
+          "id": "m2l2",
+          "title": "How to Request Program Information",
+          "body": "Use the Program Info Request Form for:\n- Updated program descriptions\n- Curriculum details\n- Outcomes\n- Attendance patterns\n- Program changes"
+        },
+        {
+          "id": "m2l3",
+          "title": "Aligning Narratives With Real Operations",
+          "body": "Grant writers must ensure:\n\n© 2026 ASCENDtials All rights reserved.\n\n- No outdated program descriptions\n- No invented outcomes\n- No misaligned activities\n- No assumptions\nPrograms Lead must review program‑related boilerplate."
+        }
+      ],
+      "overview": "- Lesson 2.1 — What Programs Provides\n- Lesson 2.2 — How to Request Program Information\n- Lesson 2.3 — Aligning Narratives With Real Operations"
+    },
+    {
+      "id": "m3",
+      "title": "Community Development (CD)",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "CD’s Role in Grants",
+          "body": "CD provides:\n- Partnerships\n- Outreach strategies\n- Community engagement language\n- Letters of support"
+        },
+        {
+          "id": "m3l2",
+          "title": "Partnerships, Outreach & Letters of Support",
+          "body": "CD maintains:\n- School partners\n- Community organizations\n- Local leaders\n- Neighborhood associations"
+        },
+        {
+          "id": "m3l3",
+          "title": "How to Request CD Support",
+          "body": "Use the CD Request Form for:\n- Partner letters\n- Outreach descriptions\n- Community engagement data"
+        }
+      ],
+      "overview": "- Lesson 3.1 — CD’s Role in Grants\n- Lesson 3.2 — Partnerships, Outreach & Letters of Support\n- Lesson 3.3 — How to Request CD Support"
+    },
+    {
+      "id": "m4",
+      "title": "Business Development (BD)",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "BD’s Role in Grants",
+          "body": "BD provides:\n- Vendor relationships\n- Sponsor alignment\n- Economic impact language\n- Market operations insights"
+        },
+        {
+          "id": "m4l2",
+          "title": "Vendor & Sponsor Alignment",
+          "body": "BD helps ensure:\n- Vendor stories\n- Sponsor relevance\n- Market impact\n- Economic empowerment language"
+        },
+        {
+          "id": "m4l3",
+          "title": "How to Request BD Information",
+          "body": "Use the BD Request Form for:\n- Vendor data\n- Sponsor info\n- Economic impact language\n\n© 2026 ASCENDtials All rights reserved."
+        }
+      ],
+      "overview": "- Lesson 4.1 — BD’s Role in Grants\n- Lesson 4.2 — Vendor & Sponsor Alignment\n- Lesson 4.3 — How to Request BD Information"
+    },
+    {
+      "id": "m5",
+      "title": "Publishing Team",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Publishing’s Role in Grants",
+          "body": "Publishing ensures:\n- Messaging consistency\n- Branding alignment\n- Visual clarity\n- Professional presentation"
+        },
+        {
+          "id": "m5l2",
+          "title": "Branding, Messaging & Visuals",
+          "body": "Publishing provides:\n- Flyers\n- Social posts\n- Newsletter content\n- Visual assets"
+        },
+        {
+          "id": "m5l3",
+          "title": "How to Submit a Publishing Request",
+          "body": "Use the Publishing Request Form for:\n- Flyers\n- Social posts\n- Graphics\n- Narrative polishing"
+        }
+      ],
+      "overview": "- Lesson 5.1 — Publishing’s Role in Grants\n- Lesson 5.2 — Branding, Messaging & Visuals\n- Lesson 5.3 — How to Submit a Publishing Request"
+    },
+    {
+      "id": "m6",
+      "title": "Data & Systems",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "title": "Data’s Role in Grants",
+          "body": "Data & Systems provides:\n- Attendance data\n- Demographics\n- Evaluation metrics\n- Reporting templates"
+        },
+        {
+          "id": "m6l2",
+          "title": "Attendance, Demographics & Evaluation Metrics",
+          "body": "Data supports:\n- Needs statements\n- Outcomes\n- Impact narratives\n- Reporting"
+        },
+        {
+          "id": "m6l3",
+          "title": "How to Request Data",
+          "body": "Use the Data Request Form for:\n- Attendance reports\n- Demographic summaries\n- Evaluation data"
+        }
+      ],
+      "overview": "- Lesson 6.1 — Data’s Role in Grants\n- Lesson 6.2 — Attendance, Demographics & Evaluation Metrics\n- Lesson 6.3 — How to Request Data"
+    },
+    {
+      "id": "m7",
+      "title": "Putting It All Together",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "title": "Cross‑Team Workflow Map",
+          "body": "A grant proposal requires:\n1.\nPrograms → Program details\n2.\nCD → Partnerships\n\n© 2026 ASCENDtials All rights reserved.\n\n3.\nBD → Vendor/sponsor info\n4.\nPublishing → Messaging\n5.\nData → Metrics\n6.\nGrant Team → Narrative synthesis"
+        },
+        {
+          "id": "m7l2",
+          "title": "Common Mistakes",
+          "body": "Avoid:\n- Writing without cross‑team input\n- Using outdated program descriptions\n- Misrepresenting partnerships\n- Using unverified data\n- Skipping Publishing review"
+        },
+        {
+          "id": "m7l3",
+          "title": "Final Checklist",
+          "body": "- Program info verified\n- Partnerships confirmed\n- Vendor/sponsor info added\n- Data verified\n- Publishing review complete\n- Narrative aligned with boilerplate"
+        }
+      ],
+      "overview": "© 2026 ASCENDtials All rights reserved.\n\n- Lesson 7.1 — Cross‑Team Workflow Map\n- Lesson 7.2 — Common Mistakes & How to Avoid Them\n- Lesson 7.3 — Final Checklist for Cross‑Team Alignment"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team provides program descriptions and outcomes?",
+        "options": [
+          "BD",
+          "Programs",
+          "Publishing",
+          "Data"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team provides partnership and outreach information?",
+        "options": [
+          "CD",
+          "BD",
+          "Programs",
+          "Publishing"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team provides vendor and sponsor alignment?",
+        "options": [
+          "Programs",
+          "Publishing",
+          "BD",
+          "Data"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team ensures branding and messaging consistency?",
+        "options": [
+          "Programs",
+          "Publishing",
+          "CD",
+          "Data  © 2026 ASCENDtials All rights reserved."
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team provides attendance and demographic data?",
+        "options": [
+          "BD",
+          "Programs",
+          "Publishing",
+          "Data & Systems  © 2026 ASCENDtials All rights reserved."
+        ],
+        "answerIndex": 3
+      }
+    ]
+  }
+}

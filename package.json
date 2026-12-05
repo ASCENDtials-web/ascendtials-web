@@ -6,13 +6,15 @@
   "description": "Static prototype of ascendtials.org (plain HTML/CSS/JS, built with Vite).",
   "scripts": {
     "images": "node scripts/build-images.js",
-    "predev": "node scripts/build-images.js",
+    "validate": "node scripts/validate-courses.js",
+    "predev": "node scripts/build-course-pages.js && node scripts/build-images.js",
     "dev": "vite",
-    "prebuild": "node scripts/build-images.js",
+    "prebuild": "node scripts/validate-courses.js && node scripts/build-course-pages.js && node scripts/build-images.js",
     "build": "vite build",
     "preview": "vite preview",
     "check-links": "node scripts/check-links.js",
-    "check-links:external": "node scripts/check-links.js --external"
+    "check-links:external": "node scripts/check-links.js --external",
+    "pages": "node scripts/build-course-pages.js"
   },
   "engines": {
     "node": ">=20"

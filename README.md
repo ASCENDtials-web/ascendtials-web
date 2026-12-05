@@ -13,9 +13,9 @@ Every word on the site is copied **word for word** from one of these sources:
 
 1. The live site, https://ascendtials.org (copied December 3, 2026). Each page names its source URL in an HTML comment at the top of `<main>`.
 2. The official flyers in `public/flyers`.
-3. The course files in `public/courses` (slides, PDFs, `lesson-text.txt`).
+3. The course files: `src/data/courses/*.json` (lesson text and quizzes, from the ASCENDtials course documents) and `public/courses` (slides and PDFs).
 
-Nothing was invented or rewritten: no mission text, bios, program descriptions, testimonials or quiz questions. Where a page has no source text, it carries a `<!-- TODO(content): … -->` comment and a visible **“Content coming soon”** box ([list below](#todocontent-list)).
+Nothing was invented or rewritten: no mission text, bios, program descriptions, testimonials, lessons or quiz questions (some quizzes were drafted from the course text for staff review; they are marked `"draft": true`). Where a page has no source text, it carries a `<!-- TODO(content): … -->` comment and a visible **“Content coming soon”** box ([list below](#todocontent-list)).
 
 The only words not copied from a source are short interface labels such as “Upcoming cleanups”, “Download PDF”, “Next”, “Mark complete”, “Volunteer sign-up times” and “Date to be confirmed”.
 
@@ -34,19 +34,20 @@ npm run check-links  # after a build: every internal link, image, anchor, slide 
 npm run check-links:external   # also requests every external URL (slower)
 ```
 
-`npm run dev` and `npm run build` first run `scripts/build-images.js`, which makes the WebP sizes of photos, flyers and course slides with sharp. Those generated files are git-ignored and rebuilt on Vercel.
+`npm run dev` and `npm run build` first run `scripts/build-course-pages.js` (course page stubs and `robots.txt`) and `scripts/build-images.js` (WebP sizes of photos, flyers and course slides, made with sharp). `npm run build` also runs `scripts/validate-courses.js` first. The generated stubs and images are git-ignored and rebuilt on Vercel.
 
-**Deploy (Vercel):** import the GitHub repo (`ASCENDtials-web` org) into Vercel. `vercel.json` already sets the build command (`npm run build`), output folder (`dist`), clean URLs (`/about-us` instead of `/about-us/index.html`), cache headers and basic security headers. No environment variables are needed. Every push to a branch or pull request gets its own preview URL; the default branch deploys to production.
+**Deploy (Vercel):** import the GitHub repo (`ASCENDtials-web/ascendtials-web`) into Vercel. `vercel.json` already sets the build command (`npm run build`), output folder (`dist`), clean URLs (`/about-us` instead of `/about-us/index.html`), cache headers and basic security headers. No environment variables are needed. Every push to a branch or pull request gets its own preview URL; the default branch deploys to production.
 
 ## How the site is put together
 
 ```
 index.html, about-us/index.html, …   one folder per page (folder name = URL)
+courses/index.html   the course library (courses/<slug>/ pages are generated, see Courses)
 src/partials/        head.html, header.html, footer.html (shared on every page)
-src/data/            nav.json, events.json, flyers.json, images.json, courses/, quizzes/
+src/data/            nav.json, events.json, flyers.json, images.json, site.json, catalog.json, courses/
 src/styles/          tokens.css (colors, type, spacing), base.css, components/*.css
 src/js/              main.js loads only the features a page uses
-scripts/             build-images, check-links, csv-to-quiz, add-course
+scripts/             build-images, build-course-pages, validate-courses, check-links
 public/              images/, flyers/, logos/, courses/ (copied as-is into the site)
 ```
 
@@ -58,6 +59,7 @@ Pages use a few markers that Vite replaces at build time (see `src/js/include.js
 | `<!-- @nav -->` (inside the header) | the menu, from `src/data/nav.json` |
 | `<!-- @photo name [eager] [sizes="…"] -->` | a responsive photo, from `src/data/images.json` |
 | `<!-- @flyers id1, id2 -->` | a grid of flyers that open in a viewer, from `src/data/flyers.json` |
+| `<!-- @course-library -->`, `@course-head`, `@course-page`, `@course-certificate` | the course library and course pages, from `src/data/catalog.json` and `src/data/courses/` (see `vite.config.js`) |
 
 ## How staff update content
 
@@ -101,75 +103,107 @@ Every edit is to a plain text file. After editing, run `npm run build && npm run
 
 ## Courses
 
-There are five courses, all playable in the browser:
+The course library is at **`/courses`**: 23 courses for team members, volunteers, vendors, sponsors and the public, replacing the LifterLMS courses on the WordPress site. Everything is static: no backend, no database, no logins.
 
-| Course | Page | Slides |
-| --- | --- | --- |
-| ASCENDtials Vendor Onboarding | `/vendor-course` | 18 |
-| Operational Ecosystem Foundations (with lesson text) | `/curriculum-courses/operational-ecosystem-foundations` | 35 |
-| Nature-Based Consciousness & Ecological Literacy | `/curriculum-courses/nature-based-consciousness-ecological-literacy` | 10 |
-| Cultural Identity, Liberation & Community Power | `/curriculum-courses/cultural-identity-liberation-community-power` | 5 |
-| Wellness, Ritual & Embodied Practice | `/curriculum-courses/wellness-ritual-embodied-practice` | 6 |
+| What | Where |
+| --- | --- |
+| Course library (search, track filters, progress) | `/courses` |
+| Course home + lesson player | `/courses/<slug>` (lessons at `#m2l3`, quizzes at `#m2-quiz` and `#final-quiz`) |
+| Printable certificate | `/courses/<slug>/certificate` |
+| Course content | `src/data/courses/<slug>.json` (one file per course) |
+| Library entry for each course | `src/data/catalog.json` |
+| Slides and PDFs | `public/courses/<slug>/slides/slide-NN.webp`, `public/courses/<slug>/<slug>.pdf` |
+| "Report completion" email address | `src/data/site.json` → `completionEmail` (**TODO: staff to fill in**) |
 
-The player has:
+Course text is shown exactly as written in the JSON. Course pages are generated at build time (`scripts/build-course-pages.js` writes git-ignored stubs in `courses/<slug>/`, and `src/js/course-page.js` fills them from the JSON), so every course URL works directly and is shareable. The old `/curriculum-courses/<slug>` URLs redirect to `/courses/<slug>`.
 
-- Prev/Next buttons and the ← → arrow keys.
-- A progress bar.
-- A lesson list that collapses on phones.
-- "Mark complete" for each lesson.
-- Large 3:2 slides that open full screen when clicked.
-- The next slide loaded in advance.
-- A link to every lesson (`#lesson-s05`).
-- "Download PDF" and "Reset progress" buttons.
+**How a course works for a learner**
 
-**Progress is saved in this browser only** (localStorage, key `ascendtials:progress:v1`). It doesn't carry over to another browser or device, and clearing browser data erases it. If storage is blocked (some private-browsing modes), progress lasts only until the page is closed.
+- Lessons with a slide show it large (click for full screen) with the lesson text underneath. Modules with only an overview show it as one page.
+- "Mark complete" on each lesson. After a module's last lesson, the player opens that module's quiz.
+- A course is complete when every lesson is marked complete and every quiz (including the final quiz) is passed. Learners then get a certificate (they type their name, then **Print / Save as PDF**; it prints on one letter landscape page) and a **Report completion** button.
+- **Progress is saved in this browser only** (localStorage, one key per course: `ascendtials:course:<slug>`). It doesn't carry over to another browser or device. Learners can **Export my progress** (a JSON file) or **Reset course** on the course home.
 
-### Add a course
+**Staff mode:** add `?staff=1` to any course URL (for example `/courses?staff=1`). It shows each course's status, lists courses whose status is "Needs content" (hidden from everyone else), and lists the quizzes that were drafted for this site and need review. Learners never see the status or the word "draft".
 
-You need [poppler](https://poppler.freedesktop.org) for `pdftoppm` (macOS: `brew install poppler`).
+### Add or edit a course
 
-```bash
-# 1. Render every page of the PDF as a 2047-px-wide image
-mkdir -p public/courses/my-course/slides
-pdftoppm -png -scale-to 2047 path/to/My-Course.pdf public/courses/my-course/slides/page
+1. Edit `src/data/courses/<slug>.json` (the format is below). For a new course, copy an existing file; the file name must match `id`.
+2. Add or update its entry in `src/data/catalog.json`. Its `title`, `track`, `audience`, `visibility`, `status` and other shared fields must match the course file, and `modules`, `lessons` (an overview-only module counts as one lesson) and `questions` must match the counts in it.
+3. If the course has slides, put them in `public/courses/<slug>/slides/` as `slide-01.webp`, `slide-02.webp`, … (2047 px wide, 3:2), and the PDF at `public/courses/<slug>/<slug>.pdf`. Reference them as `"slide": "/courses/<slug>/slides/slide-02.webp"` and `"slidesPdf"`. The 640 and 1024 px sizes are made automatically.
+4. Run `npm run build`. It starts with `scripts/validate-courses.js` (also `npm run validate`), which stops the build if a course is missing a required field, a quiz answer points at an option that doesn't exist, a lesson id is used twice, a slide or PDF file is missing, or the catalog doesn't match the course file. Then run `npm run check-links`.
 
-# 2. Copy the PDF for the "Download PDF" link
-cp path/to/My-Course.pdf public/courses/my-course/my-course.pdf
+`status` controls visibility: `Ready` and `Ready (draft quizzes)` are listed normally; `Needs content` is listed only in staff mode. `visibility: "team"` puts the course under **Team Training** and marks it `noindex` (see access below).
 
-# 3. Convert to WebP slides (slide-01.webp …) and write src/data/courses/my-course.json
-node scripts/add-course.js my-course "My Course Title"
+### Course file format
+
+```jsonc
+{
+  "id": "my-course",                 // = file name
+  "title": "…", "description": "…", "audience": "…", "track": "Volunteers",
+  "visibility": "public",            // or "team"
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",   // optional: "Before you start" link
+  "estimatedTime": "40 minutes", "certificate": "…", "price": null,          // optional
+  "passingScore": 80,                // percent needed to pass each quiz
+  "status": "Ready",                 // "Ready" | "Ready (draft quizzes)" | "Needs content"
+  "slidesPdf": "/courses/my-course/my-course.pdf",                          // optional
+  "overviewSlide": "/courses/my-course/slides/slide-01.webp",              // optional: first screen
+  "completionAssignment": "…",       // optional: text box on the last lesson
+  "overview": "markdown",
+  "modules": [
+    {
+      "id": "m1", "title": "…", "overview": "markdown (optional)",
+      "lessons": [{ "id": "m1l1", "title": "…", "body": "markdown", "slide": "/courses/…/slide-02.webp" }],
+      "quiz": { "id": "q1", "draft": true, "questions": [ … ] }            // optional
+    }
+  ],
+  "finalQuiz": { "id": "final", "questions": [ … ] }                        // optional
+}
 ```
 
-Then:
+Text fields use simple markdown: a blank line starts a new paragraph (single line breaks are joined, because the text came from PDFs), `- ` starts a bullet, `1. ` a numbered item, a line ending in `:` is a small label, a short line on its own is a heading, and `**bold**` works. Everything else is shown as plain text (HTML is never interpreted).
 
-1. In `src/data/courses/my-course.json`, replace each `"Slide N"` title and alt with the slide's real title. To group lessons, split `modules` into several `{ "id", "title", "slides" }` entries.
-2. Create `curriculum-courses/my-course/index.html` by copying one of the existing course pages and changing `data-course="my-course"` and the intro text.
-3. Add a card to `curriculum-courses/index.html`, with `data-course-progress="my-course"` and `data-total` set to the number of lessons.
-4. Optional: to show text under each slide, add `lesson-text.txt` next to the PDF and add `data-lesson-text="/courses/my-course/lesson-text.txt"` to the player. Lessons start at lines beginning with `Lesson N:`.
-5. Run `npm run build && npm run check-links`.
+### Quiz format
 
-### Quizzes (CSV from the LMS tracker)
+One example of each question type:
 
-```bash
-node scripts/csv-to-quiz.js path/to/export.csv        # writes src/data/quizzes/<quiz_id>.json
+```json
+{ "type": "multiple_choice", "prompt": "Cultural identity includes:",
+  "options": ["Soil nutrients", "Traditions and ancestry", "Weather patterns", "Consumption habits"],
+  "answerIndex": 1 }
+
+{ "type": "true_false", "prompt": "Cultural disconnection can impact wellness.",
+  "options": ["True", "False"], "answerIndex": 0 }
+
+{ "type": "short_answer", "prompt": "Name one element of cultural identity.",
+  "expected": "Ancestry, traditions, values, language or community" }
 ```
 
-The CSV needs a header row, with one row per question. The column order doesn't matter.
+- `answerIndex` counts from 0 (the first option is 0).
+- Short answers aren't graded. After submitting, learners see "Compare with the expected answer: …" when `expected` is set, otherwise "Thanks for your reflection."
+- Score = graded questions answered correctly ÷ graded questions. Learners pass at the course's `passingScore` and can retake as often as they like.
+- Questions and options are shuffled on every attempt, except that options stay in written order when any option contains "of the above" or "Both" (and True/False stays True, False).
+- `"draft": true` marks a quiz that was written for this site rather than taken from the source document. It works normally for learners and is listed for review in staff mode. `"source"` (optional) notes where the questions came from.
 
-| Column | Required | Meaning |
-| --- | --- | --- |
-| `quiz_id` | yes | Lowercase slug (letters, numbers, hyphens). Becomes the file name. |
-| `quiz_title` | | Shown above the quiz (read from the quiz's first row) |
-| `passing_score` | | Percent needed to pass, 0–100 (first row; default 70) |
-| `question_id` | | Defaults to q1, q2, … |
-| `prompt` | yes | The question |
-| `option_a` … `option_f` | a and b | Answer choices; leave unused ones blank |
-| `correct` | yes | Letter of the right answer (a–f) |
-| `explanation` | | Shown after the learner checks their answer |
+### Course Tracker (enrollments and completions)
 
-If any row is invalid, the script lists every problem and writes nothing. To place a quiz in a course, add a slide `{ "id": "q1", "type": "quiz", "title": "Module 1 quiz", "quiz": "<quiz_id>" }` to the course JSON. Learners answer one question at a time, can't continue without choosing an answer, see instant feedback and get a final score. Passing marks the lesson complete.
+Progress lives only in each learner's browser, so the staff record is the **ASCENDtials Course Tracker** spreadsheet (kept by staff, not in this repo).
 
-`scripts/fixtures/sample-quiz.csv` is a test file with placeholder text only. It is not used on the site. **No real quizzes exist yet:** see the open questions.
+- **Enrollments:** when someone is assigned or starts a course, add a row with their name, the course (use the title from the library) and the date.
+- **Completions:** when a learner finishes, they press **Report completion**. It opens an email addressed to `completionEmail` in `src/data/site.json`, with their name, the course, the completion date, their best score on each quiz (and the average), and their completion-assignment response if the course has one. Copy those into the learner's row in the tracker. Until `completionEmail` is filled in, the email opens with no recipient and the learner types one in.
+- Learners can also send the file from **Export my progress** if staff need the details.
+
+### Access to team courses
+
+Team courses (`visibility: "team"`) are not hidden from people who have the link: this is a static site, and a password check written in JavaScript can be bypassed by anyone, so there isn't one (and no passwords are kept in this repo). What the site does:
+
+- Every team course page has `<meta name="robots" content="noindex">`, and `public/robots.txt` (generated from `catalog.json` on each build) asks search engines not to crawl team courses or certificates.
+
+If staff want team courses truly locked, there are two options:
+
+1. **Vercel Password Protection / Deployment Protection.** Create a second Vercel project from this repo for the team (for example `team.ascendtials…`), and turn on Password Protection (or Vercel Authentication) for it under *Settings → Deployment Protection*. Teammates use that deployment; the public site stays open. This needs no code changes. (Password Protection is a paid Vercel feature.)
+2. **Real logins later.** Add an auth service such as Supabase Auth or Clerk, with a small server-side check (for example Vercel middleware) in front of `/courses/<team course>`. That also makes it possible to save progress per person instead of per browser.
 
 ## Accessibility and performance
 
@@ -178,7 +212,7 @@ If any row is invalid, the script lists every problem and writes nothing. To pla
 - The phone menu keeps keyboard focus inside it and makes the rest of the page inert while open.
 - The calendar's month view is a real table.
 - Flyers open in a native `<dialog>` and focus returns to the opening link when it closes.
-- Course and quiz updates are announced to screen readers.
+- Course and quiz updates are announced to screen readers; quiz errors are shown inline next to the question.
 - Photos, flyers and slides are served as responsive WebP and lazy-loaded below the fold.
 - Fonts are self-hosted.
 - Page scripts load only the features a page uses.
@@ -219,7 +253,8 @@ grep -rn "TODO(content)" --include=index.html . --exclude-dir=node_modules --exc
 Placeholders that aren't page text:
 
 - **Logos:** `public/logos/*.png` are temporary crops from screenshots of the live site. Replace them with the real Canva exports, keeping the same file names.
-- **Quizzes:** `src/data/quizzes/` is empty until the LMS CSV export is converted.
+- **Course completion email:** `completionEmail` in `src/data/site.json` is empty until staff choose the address.
+- **Draft quizzes:** open `/courses?staff=1` and each course with status "Ready (draft quizzes)" to review the quizzes written for this site.
 
 ## Open questions for staff
 
@@ -231,37 +266,38 @@ Placeholders that aren't page text:
 4. **Fall Equinox Night Sky Camp:** the live page says November 21–22, 2026 (past); the calendar lists it on Dec 12. What's the next date?
 5. **Divine Femininity Youth Retreat** (Dec 11–13) is not on the event calendar. Should it be?
 6. **Garden membership:** "2026 Membership Requirements" says "during the 2024 season".
-7. **Vendor course:** the live page says "7 modules, 22 lessons" for $49, but the course file has 18 slides. The prototype plays the whole course free, below an "Enroll for $49" button. What should the prototype show?
+7. **Vendor course:** the live page says "7 modules, 22 lessons" for $49, but the course file has 5 modules and 18 lessons. The prototype's course library plays the whole course free, and `/vendor-course` still shows an "Enroll for $49" button. What should the prototype show?
+8. **Course text from PDFs:** some module titles were split in two when the text was extracted (the rest of the title is in the module overview, e.g. Wellness module 1 "Foundations of Embodied" + "Wellness"; also Cultural Identity m1, Data & Systems m2, Foundations of Maat m5, Programs Team m1). Some lessons also include the PDF footer "© 2026 ASCENDtials All rights reserved.". Should these be cleaned up in the JSON?
 
 **Typos printed on flyers or the calendar**
 
-8. The Mission Bay ZIP code is printed as "921099".
-9. December events say "PDT" (should be PST).
-10. The Instagram handle is spelled "@acsendtials_marinamarket".
+9. The Mission Bay ZIP code is printed as "921099".
+10. December events say "PDT" (should be PST).
+11. The Instagram handle is spelled "@acsendtials_marinamarket".
 
 **Asset files**
 
-11. **Flyer bundle:** `flyer-garden-workshop.png` was blank and `flyer-rummage-sale.png` actually contained the garden flyer (swapped here). There is no rummage sale flyer.
-12. **Silver Strand flyer:** it uses a stock photo of people. Is a version with a real event photo available?
-13. **Kemetic Yoga:** the live page shows the October 2026 flyer. Is there a December flyer?
-14. **Youth photos:** there are none in the asset folder, so the youth, camp and workforce pages have no photos. Many live pages use stock photos instead.
+12. **Flyer bundle:** `flyer-garden-workshop.png` was blank and `flyer-rummage-sale.png` actually contained the garden flyer (swapped here). There is no rummage sale flyer.
+13. **Silver Strand flyer:** it uses a stock photo of people. Is a version with a real event photo available?
+14. **Kemetic Yoga:** the live page shows the October 2026 flyer. Is there a December flyer?
+15. **Youth photos:** there are none in the asset folder, so the youth, camp and workforce pages have no photos. Many live pages use stock photos instead.
 
 **Broken or placeholder links on the live site**
 
-15. **Dead links (404):**
+16. **Dead links (404):**
     - `/volunteer/volunteer-memberships/`, linked from 5 pages; the prototype links `/volunteer` instead.
     - `/our-vendors-2024/`; the prototype links the Farmers Market vendors section.
     - `/e-gift-cards/`
-16. **Stripe "Donate Once"** link is malformed.
-17. **Calendly** link is missing on the Volunteer and Service Learning pages.
-18. **Draft-looking URLs:**
+17. **Stripe "Donate Once"** link is malformed.
+18. **Calendly** link is missing on the Volunteer and Service Learning pages.
+19. **Draft-looking URLs:**
     - Mini Earthkeepers "Sign Up" and "Partner with Us" go to `/elementor-32086/`.
     - Yacht Club's "Explore the Creative Economy" goes to an unpublished Elementor preview (the prototype links `/workforce-program`).
-19. **"Explore Sponsorships"** on the live site goes to a membership checkout; the prototype links `/sponsor`.
+20. **"Explore Sponsorships"** on the live site goes to a membership checkout; the prototype links `/sponsor`.
 
 **Content and next steps**
 
-20. **Quizzes:** the Ecosystem course mentions short quizzes, but no quiz questions were supplied. Please send the LMS tracker CSV export.
-21. **Volunteer page:** sections are duplicated on the live page. The prototype shows them once.
-22. **SNAP PSA:** is the November notice on the Farmers Market page still current?
-23. **Sign-up and payment links:** member checkout, course registration and donation links still point to the live WordPress site (Paid Memberships Pro, LifterLMS) and to Eventbrite and Google Forms. Which of these should the new site keep?
+21. **Quizzes:** the Operational Ecosystem Foundations source describes module quizzes but doesn't write them; the course has a 20-question final quiz drafted for review instead. Several other courses also have drafted quizzes (see staff mode). Please review them.
+22. **Volunteer page:** sections are duplicated on the live page. The prototype shows them once.
+23. **SNAP PSA:** is the November notice on the Farmers Market page still current?
+24. **Sign-up and payment links:** member checkout, course registration and donation links still point to the live WordPress site (Paid Memberships Pro, LifterLMS) and to Eventbrite and Google Forms. Which of these should the new site keep?

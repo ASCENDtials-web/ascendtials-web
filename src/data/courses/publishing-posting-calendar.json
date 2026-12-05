@@ -1,0 +1,240 @@
+{
+  "id": "publishing-posting-calendar",
+  "title": "Publishing Team — Posting Calendar & Scheduling",
+  "description": "This course trains Publishing Team members on how to update ASCENDtials’ Posting Calendar, schedule posts in Hootsuite or Metasuite, follow weekly promotion schedules, and ensure all content is approved before publishing. You will learn how to maintain a color‑coded calendar with up to 5 posts per day, follow the M‑W‑F posting rhythm for programs, and manage teammate and vendor spotlights. You will also learn the final approval workflow and backup responsibilities. By the end of this course, you will be able to:\n- Update and maintain the Posting Calendar\n- Follow ASCENDtials’ weekly posting schedule\n- Schedule posts in Hootsuite or Metasuite\n- Ensure all posts are approved by the Program Lead\n- Maintain color‑coding and daily posting limits\n- Follow the 7 PM final post rule\n- Collaborate with BD, Programs, and CD teams",
+  "audience": "Publishing Team",
+  "track": "Publishing",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "_LifterLMS_module_for_the_Publishing_Team.pdf",
+  "overview": "LifterLMS module for the Publishing Team, written in the same polished, structured style as your\nother courses.\nIt includes:\n- Course description\n- Full lesson content\n- Posting rules (MWF, Tues, Thurs, seasonal, events)\n- Color‑coding system\n- 5‑posts‑per‑day limit\n- 7 PM final post rule\n- Roles + backups\n- A quiz\n- An Asana‑ready task for your web team\nLIFTERLMS COURSE: Publishing Team — Posting Calendar & Scheduling Workflow\nHow to Manage ASCENDtials’ Posting Calendar, Weekly Promotions, and Cross‑Team\nApprovals\n\n📘 COURSE DESCRIPTION\n\nThis course trains Publishing Team members on how to update ASCENDtials’ Posting Calendar,\nschedule posts in Hootsuite or Metasuite, follow weekly promotion schedules, and ensure all\ncontent is approved before publishing.\nYou will learn how to maintain a color‑coded calendar with up to 5 posts per day, follow the\nM‑W‑F posting rhythm for programs, and manage teammate and vendor spotlights.\nYou will also learn the final approval workflow and backup responsibilities.\nBy the end of this course, you will be able to:\n- Update and maintain the Posting Calendar\n- Follow ASCENDtials’ weekly posting schedule\n- Schedule posts in Hootsuite or Metasuite\n- Ensure all posts are approved by the Program Lead\n- Maintain color‑coding and daily posting limits\n- Follow the 7 PM final post rule\n- Collaborate with BD, Programs, and CD teams\n\n📚 COURSE STRUCTURE",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Roles & Responsibilities",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Who Owns the Posting Calendar",
+          "body": "The Publishing Team is the primary owner of:\n- The Posting Calendar\n- All scheduled posts\n- All platform uploads\n- All visual and written content\nPrimary Posting Lead:\n- Publishing Team Lead\nBackups:\n1.\nBusiness Development teammate responsible for the program\n2.\nProgram Lead (final say before publishing)"
+        },
+        {
+          "id": "m1l2",
+          "title": "Backup Roles & Final Approval",
+          "body": "Before anything is published:\n- BD teammate reviews program‑related content\n- Program Lead gives final approval\n- Publishing Team schedules the post\nNo post goes live without Program Lead approval.\n\n© 2026 ASCENDtials All rights reserved."
+        }
+      ],
+      "overview": "- Lesson 1.1 — Who Owns the Posting Calendar\n- Lesson 1.2 — Backup Roles & Final Approval"
+    },
+    {
+      "id": "m2",
+      "title": "Posting Calendar Structure",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Color Coding System",
+          "body": "Each category must be color‑coded:\n- Programs (MWF): Blue\n- Teammate Spotlights (Tues): Purple\n- Vendor Spotlights (Thurs): Green\n- Seasonal/Celestial Posts: Gold\n- Events: Red\n- General Announcements: Teal"
+        },
+        {
+          "id": "m2l2",
+          "title": "Daily Posting Limits",
+          "body": "The Posting Calendar must never exceed:\n✔ Up to 5 posts per day\nThis ensures:\n- Consistency\n- Engagement\n- Platform algorithm alignment"
+        },
+        {
+          "id": "m2l3",
+          "title": "Final Post at 7 PM Rule",
+          "body": "The last post of the day must be scheduled at 7 PM.\nThis is ASCENDtials’ engagement peak."
+        }
+      ],
+      "overview": "- Lesson 2.1 — Color Coding System\n- Lesson 2.2 — Daily Posting Limits (Up to 5 Posts)\n- Lesson 2.3 — Final Post at 7 PM Rule"
+    },
+    {
+      "id": "m3",
+      "title": "Weekly Posting Schedule",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Program Posts (MWF)",
+          "body": "Programs post Monday, Wednesday, Friday.\nContent includes:\n- Program updates\n- Youth activities\n- Curriculum highlights\n- Market programming"
+        },
+        {
+          "id": "m3l2",
+          "title": "Teammate Spotlights (Tuesdays)",
+          "body": "Every Tuesday:\n- Highlight a teammate\n- Share their role\n- Share a quote\n- Share a photo"
+        },
+        {
+          "id": "m3l3",
+          "title": "Vendor Spotlights (Thursdays)",
+          "body": "Every Thursday:\n- Highlight a vendor\n- Share their story\n- Share their product\n\n© 2026 ASCENDtials All rights reserved.\n\n- Tag their business\nBD provides vendor info."
+        },
+        {
+          "id": "m3l4",
+          "title": "Seasonal & Celestial Posts",
+          "body": "These include:\n- Moon cycles\n- Equinoxes\n- Solstices\n- Seasonal shifts\n- Cultural observances\nThese posts reinforce ASCENDtials’ mission."
+        },
+        {
+          "id": "m3l5",
+          "title": "Event‑Based Posts",
+          "body": "Event posts include:\n- Market announcements\n- Workshops\n- Camps\n- Community events\nPublishing coordinates with Programs + CD."
+        }
+      ],
+      "overview": "- Lesson 3.1 — Program Posts (MWF)\n\n© 2026 ASCENDtials All rights reserved.\n\n- Lesson 3.2 — Teammate Spotlights (Tuesdays)\n- Lesson 3.3 — Vendor Spotlights (Thursdays)\n- Lesson 3.4 — Seasonal & Celestial Posts\n- Lesson 3.5 — Event‑Based Posts"
+    },
+    {
+      "id": "m4",
+      "title": "Updating the Posting Calendar",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Adding New Posts",
+          "body": "Each post must include:\n- Date\n- Time\n- Category\n- Copy\n- Media\n- Approval status"
+        },
+        {
+          "id": "m4l2",
+          "title": "Color Coding by Category",
+          "body": "Apply the correct color immediately."
+        },
+        {
+          "id": "m4l3",
+          "title": "Tagging BD & Programs for Review",
+          "body": "Before scheduling:\n- Tag BD for vendor content\n- Tag Programs for program content\n- Tag CD for community content"
+        }
+      ],
+      "overview": "- Lesson 4.1 — Adding New Posts\n- Lesson 4.2 — Color Coding by Category\n- Lesson 4.3 — Tagging BD & Programs for Review"
+    },
+    {
+      "id": "m5",
+      "title": "Scheduling in Hootsuite or Metasuite",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Preparing Content",
+          "body": "Ensure:\n- Copy is final\n- Media is sized correctly\n\n© 2026 ASCENDtials All rights reserved.\n\n- Hashtags are included\n- Links are functional"
+        },
+        {
+          "id": "m5l2",
+          "title": "Uploading Media & Copy",
+          "body": "Upload:\n- Images\n- Videos\n- Reels\n- Carousels"
+        },
+        {
+          "id": "m5l3",
+          "title": "Scheduling by Time Blocks",
+          "body": "Recommended times:\n- 9 AM\n- 12 PM\n- 3 PM\n- 5 PM\n- 7 PM (final post)"
+        },
+        {
+          "id": "m5l4",
+          "title": "Verifying Posts Match the Calendar",
+          "body": "Double‑check:\n- Date\n- Time\n- Category\n- Color coding\n- Approval"
+        }
+      ],
+      "overview": "- Lesson 5.1 — Preparing Content\n- Lesson 5.2 — Uploading Media & Copy\n- Lesson 5.3 — Scheduling by Time Blocks\n- Lesson 5.4 — Verifying Posts Match the Calendar"
+    },
+    {
+      "id": "m6",
+      "title": "Final Approval Workflow",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "title": "Program Lead Approval",
+          "body": "Program Lead must approve:\n- All program posts\n- All youth content\n- All curriculum content"
+        },
+        {
+          "id": "m6l2",
+          "title": "BD Backup Review",
+          "body": "BD reviews:\n- Vendor spotlights\n- Market‑related posts"
+        },
+        {
+          "id": "m6l3",
+          "title": "Publishing Team Final Check",
+          "body": "Publishing ensures:\n- Branding\n- Grammar\n- Visual quality\n- Scheduling accuracy\n\n© 2026 ASCENDtials All rights reserved."
+        }
+      ],
+      "overview": "- Lesson 6.1 — Program Lead Approval\n- Lesson 6.2 — BD Backup Review\n- Lesson 6.3 — Publishing Team Final Check"
+    },
+    {
+      "id": "m7",
+      "title": "Cross‑Team Collaboration",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "title": "Working With BD",
+          "body": "BD provides:\n- Vendor stories\n- Vendor photos\n- Vendor schedules"
+        },
+        {
+          "id": "m7l2",
+          "title": "Working With Programs",
+          "body": "Programs provide:\n- Program updates\n- Youth content\n- Curriculum highlights"
+        },
+        {
+          "id": "m7l3",
+          "title": "Working With CD",
+          "body": "CD provides:\n- Community partners\n- Outreach content\n- Event details"
+        }
+      ],
+      "overview": "- Lesson 7.1 — Working With BD for Vendor Content\n- Lesson 7.2 — Working With Programs for Program Posts\n- Lesson 7.3 — Working With CD for Community Posts"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "How many posts are allowed per day?",
+        "options": [
+          "3",
+          "4",
+          "5",
+          "Unlimited"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "When is the final post of the day scheduled?",
+        "options": [
+          "5 PM",
+          "6 PM",
+          "7 PM",
+          "9 PM"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "When are program posts scheduled?",
+        "options": [
+          "Tues/Thurs",
+          "MWF",
+          "Weekends",
+          "Daily"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Who gives final approval before publishing?",
+        "options": [
+          "BD teammate",
+          "Publishing Lead",
+          "Program Lead",
+          "CD Lead © 2026 ASCENDtials All rights reserved."
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What day are vendor spotlights posted?",
+        "options": [
+          "Monday",
+          "Tuesday",
+          "Thursday",
+          "Friday  © 2026 ASCENDtials All rights reserved."
+        ],
+        "answerIndex": 2
+      }
+    ]
+  }
+}

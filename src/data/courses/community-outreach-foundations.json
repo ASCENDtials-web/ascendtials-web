@@ -1,0 +1,197 @@
+{
+  "id": "community-outreach-foundations",
+  "title": "Community Outreach & Volunteer Engagement Foundations",
+  "description": "For Community Team members. Covers outreach logging and relationship building, the volunteer intake workflow and weekly volunteer email, adding and tagging contacts in Mailchimp, and engaging community organizations with monthly reporting.",
+  "audience": "Community Development Team",
+  "track": "Community Development",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "estimatedTime": "1–1.5 hours",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "Community_Dev_LifterLMS_course_module.pdf",
+  "overview": "Community Dev LifterLMS course module\nCourse Title: Community Outreach & Volunteer Engagement Foundations\nAudience: Community Team Members\nCourse Length: 1–1.5 hours\nModules: 4\nAssessment: 10-question quiz",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Outreach Logging & Relationship Building",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Outreach Logging",
+          "body": "Purpose of Outreach Logging\nOutreach logging is the foundation of ASCENDtials’ community engagement system. It ensures\nthat every interaction—whether with a volunteer, vendor, partner, sponsor, or community\nmember—is documented, trackable, and actionable. Logging allows the organization to build\nlong‑term relationships, maintain consistent communication, and measure impact across\nprograms and events.\nWhy Outreach Logs Matter\n- They create a centralized record of all community interactions.\n- They support weekly volunteer emails, Mailchimp updates, and partner engagement.\n- They help identify warm leads, active partners, and individuals needing follow‑up.\n- They feed into monthly reporting for BD/CD and program evaluation.\n- They ensure continuity when multiple team members engage the same contact.\nRequired Fields\nEvery entry must include:\n- Contact name\n- Organization type (volunteer, vendor, partner, sponsor, community org)\n- Email and/or phone\n- Date contacted\n- Follow‑up date\n- Notes summarizing the interaction\n- Status category:\n- New\n- Follow‑up\n- Warm\n\n- Active\n- Partner\n- Sponsor\nExpectations for Logging\n- Daily updates for new outreach\n- Weekly submission of completed logs\n- Accurate, complete entries with clear notes\n- Consistent follow‑up dates to maintain relationship momentum\nHow Logs Support ASCENDtials’ Work\n- Weekly volunteer emails\n- Volunteer intake and scheduling\n- Vendor recruitment for markets\n- Partner and sponsor pipelines\n- Monthly BD/CD reporting\n- Community engagement tracking"
+        },
+        {
+          "id": "m1l2",
+          "title": "Relationship Building",
+          "body": "What Relationship Building Means at ASCENDtials\nRelationship building is the intentional process of nurturing connections with individuals and\norganizations who align with ASCENDtials’ mission. It is not transactional—it is ongoing,\nvalues‑driven, and rooted in community empowerment.\nStages of Relationship Building\nContacts move through predictable stages:\n1. New — First contact made\n2. Warm — Responded or showed interest\n3. Engaged — Participating in communication or meetings\n4. Active — Volunteering, partnering, or collaborating\nFollow‑Up Cadence\n- Initial outreach → follow‑up within 3–5 days\n- Warm contacts → weekly check‑ins\n- Active partners → monthly communication\n- Volunteers → weekly email + shift reminders\nDocumenting Relationship Progress\nAll interactions must be logged:\n- Notes from conversations\n- Meeting outcomes\n\n- Next steps\n- Updated status\n- Any commitments made\nWhy Relationship Building Matters\n- Strengthens community trust\n- Supports volunteer retention\n- Builds long‑term partnerships\n- Expands ASCENDtials’ reach and impact\n- Ensures consistent communication across the team"
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "Volunteer Intake, Tracking & Communication",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Volunteer Intake Workflow",
+          "body": "How Volunteers Enter the System\nVolunteers come from multiple sources:\n- Outreach logs\n- Website sign‑ups\n- Event walk‑ups\n- Social media inquiries\n- Partner referrals\nIntake Stages\n1. New Lead — Contact received\n2. Needs Email — Added to Mailchimp volunteer segment\n3. Scheduled — Assigned to an event or shift\n4. Onboarded — Oriented and trained\n5. Active — Logging hours and participating regularly\nKey Intake Tasks\n- Add volunteer to the intake sheet\n- Tag appropriately in Mailchimp\n- Send welcome email\n- Assign to upcoming shifts\n- Track participation in Track It Forward\nHow Intake Connects to Tracking\nVolunteer intake feeds directly into:\n- Weekly volunteer emails\n\n- Scheduling\n- Attendance tracking\n- Reporting volunteer hours\n- Identifying high‑engagement volunteers"
+        },
+        {
+          "id": "m2l2",
+          "title": "Weekly Volunteer Email",
+          "body": "Purpose of Weekly Volunteer Communication\nWeekly emails keep volunteers informed, engaged, and connected to ASCENDtials’ mission.\nThey ensure volunteers know where they are needed and how they can contribute.\nRequired Components\n- Upcoming events\n- Available volunteer shifts\n- Important reminders\n- Calls to action\n- Highlights or updates\nWhy Weekly Emails Matter\n- Improve volunteer retention\n- Increase shift coverage\n- Strengthen community connection\n- Provide consistent communication\n- Support program stability\nWorkflow\n- Review upcoming events\n- Identify volunteer needs\n- Draft email content\n- Send for approval\n- Schedule through Mailchimp\n--Mailchimp for Community Engagement\nHow Mailchimp Supports Volunteer Communication\nMailchimp is the primary tool for:\n- Sending weekly volunteer emails\n- Segmenting volunteer contacts\n- Tracking engagement\n- Maintaining clean volunteer lists\n\nVolunteer Tagging\nVolunteers must be tagged correctly:\n- “Volunteer – New”\n- “Volunteer – Active”\n- “Volunteer – In‑Person”\n- “Volunteer – Remote”\nWhy Mailchimp Matters\n- Ensures volunteers receive the right information\n- Supports targeted communication\n- Helps track engagement metrics"
+        }
+      ]
+    },
+    {
+      "id": "m3",
+      "title": "Mailchimp for Community Engagement",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Adding & Tagging Contacts",
+          "body": "Adding New Contacts\nContacts come from:\n- Outreach logs\n- Volunteer intake sheets\n- Event sign‑ins\n- Partner referrals\nSteps:\n1. Add contact to Mailchimp\n2. Assign correct tags\n3. Add to appropriate audience segment\n4. Check for duplicates\nTagging Conventions\n- Volunteer\n- Vendor\n- Partner\n- Sponsor\n- Community Member\nMaintaining List Hygiene\n- Remove duplicates\n- Update outdated information\n\n- Correct tagging errors\n- Ensure contacts are in the correct segments"
+        },
+        {
+          "id": "m3l2",
+          "title": "Using Mailchimp for Outreach",
+          "body": "Creating Audience Segments\nSegments allow targeted communication:\n- Volunteers\n- Vendors\n- Partners\n- Sponsors\n- General community\nDrafting & Scheduling Emails\n- Use ASCENDtials’ tone and branding\n- Include clear calls to action\n- Schedule emails for optimal engagement\nTracking Engagement\n- Open rates\n- Click‑through rates\n- Unsubscribes\n- Engagement trends\nHow Mailchimp Supports Outreach\n- Keeps communication consistent\n- Ensures contacts receive relevant information\n- Supports relationship building\n- Helps measure communication effectiveness"
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Community Partner Engagement",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "How to Engage Community Organizations",
+          "body": "Identifying Potential Partners\nPartners may include:\n- Schools\n- Nonprofits\n\n- Environmental groups\n- Cultural organizations\n- Local businesses\nOutreach Process\n1. Identify organization\n2. Send introduction email\n3. Follow up within 3–5 days\n4. Schedule meeting\n5. Share partnership deck\n6. Document all interactions in outreach logs\nFollow‑Up Cadence\n- Weekly follow‑ups for warm leads\n- Monthly check‑ins for active partners\nMoving Partners to Active Collaboration\n- Confirm shared goals\n- Identify collaboration opportunities\n- Schedule joint activities\n- Maintain consistent communication"
+        },
+        {
+          "id": "m4l2",
+          "title": "Monthly Reporting",
+          "body": "Purpose of Monthly Reporting\nMonthly reporting provides leadership with:\n- Outreach progress\n- Volunteer engagement metrics\n- Partner activity\n- Community impact\nWhat to Report\n- Number of new contacts\n- Number of follow‑ups\n- Volunteer hours logged\n- Partner meetings held\n- Events supported\n- Engagement trends\nHow Outreach Logs Feed Reporting\nLogs provide:\n- Accurate contact counts\n\n- Status updates\n- Notes on relationship progress\n- Data for BD/CD strategy\nWhy Reporting Matters\n- Supports funding and sponsorship\n- Guides program decisions\n- Shows community impact\n- Ensures accountability\n---"
+        }
+      ],
+      "quizSource": "##QUIZ## --Final Quiz (10 Questions)\nCovers:\n\n- Outreach logs\n- Mailchimp\n- Volunteer tracking\n- Weekly emails\n- Partner engagement\n--Community Outreach & Volunteer Engagement Foundations\nFull Lesson Text — ASCENDtials Community Team Training"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the primary purpose of outreach logs?",
+        "options": [
+          "Track staff attendance",
+          "Document community interactions and follow‑ups",
+          "Record financial transactions",
+          "Store marketing graphics"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Outreach logs help the team:",
+        "options": [
+          "Remember who they contacted and what was discussed",
+          "Track payroll",
+          "Manage inventory",
+          "Schedule building maintenance  --Section 2 — Mailchimp"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Mailchimp is primarily used for:",
+        "options": [
+          "Volunteer scheduling",
+          "Email marketing and audience management",
+          "Payroll processing",
+          "Social media posting"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A key benefit of using Mailchimp is:",
+        "options": [
+          "Automated outreach tracking",
+          "Ability to send mass emails and track engagement",
+          "Managing staff timesheets",
+          "Creating legal contracts  --Section 3 — Volunteer Tracking"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Volunteer tracking helps Ascendtials:",
+        "options": [
+          "Monitor volunteer hours and participation",
+          "Track building repairs",
+          "Manage grant budgets",
+          "Schedule social media posts"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which of the following is a volunteer tracking metric?",
+        "options": [
+          "Number of emails sent",
+          "Hours served",
+          "Number of logos created",
+          "Website traffic  --Section 4 — Weekly Emails"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Weekly emails are used to:",
+        "options": [
+          "Communicate updates and expectations to the team",
+          "Track payroll",
+          "Approve budgets",
+          "Manage vendor contracts"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A strong weekly email should include:",
+        "options": [
+          "Random links",
+          "Clear updates, tasks, and upcoming deadlines",
+          "Personal opinions",
+          "Unrelated marketing content  --Section 5 — Partner Engagement"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Partner engagement tracking helps Ascendtials:",
+        "options": [
+          "Strengthen relationships and monitor collaboration progress",
+          "Track building maintenance",
+          "Manage internal HR issues",
+          "Approve reimbursements"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A key component of partner engagement is:",
+        "options": [
+          "Ignoring follow‑ups",
+          "Consistent communication and documented touchpoints",
+          "Sending only one email per year",
+          "Avoiding meetings  ---"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+}

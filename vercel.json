@@ -5,6 +5,9 @@
   "outputDirectory": "dist",
   "cleanUrls": true,
   "trailingSlash": false,
+  "redirects": [
+    { "source": "/curriculum-courses/:slug", "destination": "/courses/:slug", "permanent": true }
+  ],
   "headers": [
     {
       "source": "/assets/(.*)",

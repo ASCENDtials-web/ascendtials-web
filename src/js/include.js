@@ -80,15 +80,18 @@ export function renderNav(nav, pagePath = '/') {
 
 /**
  * <!-- @photo name [eager] [sizes="..."] -->
- * Responsive <picture> (WebP 640/1280 + original JPG) with alt text and
- * dimensions from src/data/images.json.
+ * Responsive <picture> (WebP 640/960/1280 + original JPG) with alt text and
+ * dimensions from src/data/images.json. An `eager` photo is the page's hero:
+ * it loads with high priority and applyIncludes preloads it from <head>.
  */
+export const photoSrcset = (name) => [640, 960, 1280].map((w) => `/images/${name}-${w}.webp ${w}w`).join(', ');
+
 export function renderPhoto(name, images, { eager = false, sizes = '100vw' } = {}) {
   const img = images[name];
   if (!img) throw new Error(`[include] Unknown photo "${name}" (add it to src/data/images.json)`);
   const base = `/images/${name}`;
   const loading = eager ? 'fetchpriority="high"' : 'loading="lazy"';
-  return `<picture><source type="image/webp" srcset="${base}-640.webp 640w, ${base}-1280.webp 1280w" sizes="${escapeHtml(sizes)}">`
+  return `<picture><source type="image/webp" srcset="${photoSrcset(name)}" sizes="${escapeHtml(sizes)}">`
     + `<img src="${base}.jpg" width="${img.width}" height="${img.height}" ${loading} decoding="async" alt="${escapeHtml(img.alt)}"></picture>`;
 }
 
@@ -120,18 +123,24 @@ const attr = (opts, name) => opts.match(new RegExp(`${name}="([^"]*)"`))?.[1];
 /** Replaces include markers in a page with partials, the nav, photos and flyer grids. */
 export function applyIncludes(html, { partials, nav, pagePath, images = {}, flyers = {} }) {
   let flyerGroup = 0;
-  return html
+  let heroPreload = '';
+  const out = html
     .replace(/<!--\s*@include\s+([\w-]+)\s*-->/g, (_, name) => {
       if (!(name in partials)) throw new Error(`[include] Unknown partial "${name}"`);
       return partials[name];
     })
     .replace(/<!--\s*@nav\s*-->/, () => renderNav(nav, pagePath))
-    .replace(/<!--\s*@photo\s+([\w-]+)([^]*?)-->/g, (_, name, opts) => renderPhoto(name, images, {
-      eager: /\beager\b/.test(opts),
-      sizes: attr(opts, 'sizes'),
-    }))
+    .replace(/<!--\s*@photo\s+([\w-]+)([^]*?)-->/g, (_, name, opts) => {
+      const eager = /\beager\b/.test(opts);
+      const sizes = attr(opts, 'sizes') ?? '100vw';
+      if (eager && !heroPreload) {
+        heroPreload = `<link rel="preload" as="image" type="image/webp" fetchpriority="high" imagesrcset="${photoSrcset(name)}" imagesizes="${escapeHtml(sizes)}">`;
+      }
+      return renderPhoto(name, images, { eager, sizes });
+    })
     .replace(/<!--\s*@flyers\s+([\w,\s-]+?)\s*-->/g, (_, list) => {
       flyerGroup += 1;
       return renderFlyers(list.split(',').map((s) => s.trim()).filter(Boolean), flyers, `flyers-${flyerGroup}`);
     });
+  return heroPreload ? out.replace('</head>', `  ${heroPreload}\n</head>`) : out;
 }

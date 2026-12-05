@@ -12,7 +12,8 @@
  *   - href="#" and empty links (placeholders)
  * And in the data the pages load at runtime:
  *   - src/data/events.json: flyer files and links
- *   - src/data/courses/*.json: every slide (and its -640/-1024 WebP sizes) and the course PDF
+ *   - src/data/courses/*.json: every slide (and its -640/-1024 WebP sizes) and the slides PDF
+ * Course player links (#m2l3, #m1-quiz, …) count as valid fragments on their course page.
  *
  * External URLs (--external) are requested with HEAD, then GET if HEAD is refused.
  * 404/410 and network errors fail the run; 401/403/429/999 are listed as "blocked" because
@@ -21,14 +22,15 @@
 import { readFileSync, readdirSync, existsSync, statSync } from 'node:fs';
 import { join, relative, dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { courseSteps } from '../src/js/course-page.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..');
 const args = process.argv.slice(2);
 const checkExternal = args.includes('--external');
 const SITE = resolve(ROOT, args.find((a) => a.startsWith('--dir='))?.slice(6) ?? 'dist');
 const ORIGIN = 'https://prototype.local';
-/** Ids created by JavaScript at runtime (course lessons, event cards). */
-const RUNTIME_ID_PREFIXES = ['lesson-', 'event-'];
+/** Ids created by JavaScript at runtime (event cards). */
+const RUNTIME_ID_PREFIXES = ['event-'];
 
 if (!existsSync(SITE)) {
   console.error(`No site folder at ${relative(ROOT, SITE) || SITE}. Run "npm run build" first.`);
@@ -52,6 +54,15 @@ for (const file of htmlFiles) {
   const html = readFileSync(file, 'utf8');
   const ids = new Set([...html.matchAll(/\sid="([^"]+)"/g)].map((m) => m[1]));
   pages.set(pagePath(file), { file, ids, html });
+}
+
+// Course pages route #<step id> in JavaScript (src/js/course-player.js).
+const courseDir = join(ROOT, 'src/data/courses');
+const courses = readdirSync(courseDir).filter((n) => n.endsWith('.json'))
+  .map((name) => JSON.parse(readFileSync(join(courseDir, name), 'utf8')));
+for (const course of courses) {
+  const page = pages.get(`/courses/${course.id}`);
+  if (page) courseSteps(course).forEach((step) => page.ids.add(step.id));
 }
 
 const decode = (s) => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#39;/g, "'");
@@ -113,15 +124,13 @@ for (const e of events.events) {
 }
 if (events.volunteerLink) checkRef(events.volunteerLink, 'events.json (volunteerLink)', '/');
 
-const courseDir = join(ROOT, 'src/data/courses');
-for (const name of readdirSync(courseDir).filter((n) => n.endsWith('.json'))) {
-  const course = JSON.parse(readFileSync(join(courseDir, name), 'utf8'));
-  const where = `courses/${name}`;
-  if (course.pdf) checkRef(course.pdf, where, '/');
-  for (const slide of course.modules.flatMap((m) => m.slides)) {
-    if (slide.type !== 'image') continue;
-    checkRef(slide.src, `${where} (${slide.id})`, '/');
-    for (const w of [640, 1024]) checkRef(slide.src.replace(/\.webp$/, `-${w}.webp`), `${where} (${slide.id})`, '/');
+for (const course of courses) {
+  const where = `courses/${course.id}.json`;
+  if (course.slidesPdf) checkRef(course.slidesPdf, where, '/');
+  const slides = [course.overviewSlide, ...course.modules.flatMap((m) => (m.lessons ?? []).map((l) => l.slide))].filter(Boolean);
+  for (const src of slides) {
+    checkRef(src, where, '/');
+    for (const w of [640, 1024]) checkRef(src.replace(/\.webp$/, `-${w}.webp`), where, '/');
   }
 }
 

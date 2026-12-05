@@ -1,0 +1,213 @@
+{
+  "id": "foundations-of-maat",
+  "title": "Foundations of Maat & Ancestral Alignment",
+  "description": "This introductory course grounds learners in the ancestral principles of Maat—the natural laws that govern balance, truth, harmony, reciprocity, order, justice, and propriety. These principles form the foundation of ASCENDtials’ worldview and guide all of our programming, from literacy workshops to environmental stewardship, wellness retreats, youth development, and community markets. Learners will explore how Maat functions as a life-saving consciousness framework, reconnecting individuals to nature, ancestral wisdom, and the practices required to live in alignment in a world that often encourages disconnection. This course is designed for the general public and serves as the gateway into ASCENDtials’ full curriculum.\n\nWhat You Will Learn By the end of this course, learners will be able to:\n- Understand the Seven Principles of Maat and their relevance today\n- Recognize how ancestral alignment supports mental, emotional, ecological, and social balance\n- Identify how disconnection from nature and ancestral wisdom leads to imbalance\n- Apply Maat principles to daily decision-making, relationships, community engagement, and environmental stewardship\n- Connect personal healing to collec",
+  "audience": "All teammates and participants",
+  "track": "Learning",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "Foundations_of_Maat__Ancestral_Alignment.pdf",
+  "overview": "Foundations of Maat & Ancestral\nAlignment\nCourse Overview\nThis introductory course grounds learners in the ancestral principles of Maat—the natural laws\nthat govern balance, truth, harmony, reciprocity, order, justice, and propriety. These principles\nform the foundation of ASCENDtials’ worldview and guide all of our programming, from literacy\nworkshops to environmental stewardship, wellness retreats, youth development, and community\nmarkets.\nLearners will explore how Maat functions as a life-saving consciousness framework,\nreconnecting individuals to nature, ancestral wisdom, and the practices required to live in\nalignment in a world that often encourages disconnection.\nThis course is designed for the general public and serves as the gateway into ASCENDtials’ full\ncurriculum.\n\nWhat You Will Learn\nBy the end of this course, learners will be able to:\n- Understand the Seven Principles of Maat and their relevance today\n- Recognize how ancestral alignment supports mental, emotional, ecological, and social\nbalance\n- Identify how disconnection from nature and ancestral wisdom leads to imbalance\n- Apply Maat principles to daily decision-making, relationships, community engagement,\nand environmental stewardship\n- Connect personal healing to collective liberation\n- Understand how ASCENDtials integrates Maat into all programs, workshops, markets,\nand volunteer pathways\n- Begin building a consciousness that protects against misalignment, misinformation, and\nharmful systems\n\nCourse Structure\nThe course is divided into five modules, each containing lessons, reflections, and optional\nactivities.",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Introduction to Maat",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "What Is Maat?",
+          "body": "Content: Maat is the ancestral framework of natural law that governs balance, truth, harmony,\nreciprocity, order, justice, and propriety. It is both a cosmological principle and a lived practice.\nFor thousands of years, Maat guided societies toward alignment with nature, community, and\nself.\nASCENDtials uses Maat as the foundation for consciousness-building, ecological literacy, and\ncommunity transformation.\n\nActivity: Write 3 sentences describing what “alignment” means to you."
+        },
+        {
+          "id": "m1l2",
+          "title": "Why Maat Matters Today",
+          "body": "Content: Modern systems often encourage disconnection—from nature, community, identity,\nand self. This disconnection creates imbalance. Maat offers a corrective pathway by restoring\nclarity, balance, and grounded decision-making.\nLiving Maat today means choosing truth over distortion, balance over chaos, and harmony over\nconflict.\nActivity: Identify one area of your life where imbalance shows up (time, relationships, health,\nenvironment)."
+        }
+      ]
+    },
+    {
+      "id": "m2",
+      "title": "The Seven Principles of Maat",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Truth",
+          "body": "Content: Truth is clarity. It is seeing the world as it is, not as distorted systems present it. Truth\nrequires honesty with self, community, and environment.\nActivity: List one truth you’ve avoided and why."
+        },
+        {
+          "id": "m2l2",
+          "title": "Balance",
+          "body": "Content: Balance is equilibrium—between work and rest, giving and receiving, consumption\nand regeneration. Nature models balance through cycles and seasons.\nActivity: Identify one daily practice that could restore balance."
+        },
+        {
+          "id": "m2l3",
+          "title": "Reciprocity",
+          "body": "Content: Reciprocity is mutual exchange. Communities thrive when giving and receiving are in\nharmony. Farmers markets, food access programs, and stewardship events model reciprocity.\nActivity: Describe one way you can give back to your community."
+        },
+        {
+          "id": "m2l4",
+          "title": "Harmony",
+          "body": "Content: Harmony is flow. It is alignment with natural rhythms, emotional regulation, and\nrelational ease. Harmony requires listening—to self, others, and nature.\nActivity: Spend 3 minutes observing a natural sound or movement."
+        },
+        {
+          "id": "m2l5",
+          "title": "Order",
+          "body": "Content: Order is structure. It is the pattern that governs life—cycles, seasons, growth, decay.\nOrder helps us understand how systems function and how to navigate them consciously.\nActivity: Identify one pattern you notice in your daily life."
+        },
+        {
+          "id": "m2l6",
+          "title": "Justice",
+          "body": "Content: Justice is right action. It is accountability, fairness, and protection of the vulnerable.\nJustice requires courage and clarity.\nActivity: Write one sentence describing what justice means to you."
+        },
+        {
+          "id": "m2l7",
+          "title": "Propriety",
+          "body": "Content: Propriety is right conduct—acting with integrity, respect, and alignment. It is how we\nshow up in community and how we honor ourselves.\nActivity: Identify one behavior you want to improve to live more in alignment."
+        }
+      ],
+      "overview": "Each principle is explored through ancestral teachings, modern applications, and lived\nexamples."
+    },
+    {
+      "id": "m3",
+      "title": "Ancestral Alignment & Consciousness",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "What Is Ancestral Alignment?",
+          "body": "Content: Ancestral alignment reconnects us to cultural memory, ecological awareness, and the\nwisdom of those who lived in harmony with nature. It is a return to practices that sustain life.\nActivity: Reflect on one ancestral practice you want to reclaim."
+        },
+        {
+          "id": "m3l2",
+          "title": "Consciousness as Protection",
+          "body": "Content: Aligned consciousness protects against misinformation, manipulation, and systems\ndesigned to distract or mislead. Consciousness is clarity, awareness, and grounded presence.\nActivity: Write 2 sentences describing how consciousness protects you."
+        },
+        {
+          "id": "m3l3",
+          "title": "Living in Alignment in a Misaligned World",
+          "body": "Content: Modern environments often reward speed, consumption, and disconnection.\nASCENDtials creates spaces—virtual and in-person—where alignment is practiced, taught, and\nreinforced.\nActivity: Identify one misaligned environment you navigate regularly."
+        }
+      ]
+    },
+    {
+      "id": "m4",
+      "title": "Maat in Practice: Elemental Literacy",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Earth Literacy",
+          "body": "Content: Earth literacy includes soil work, gardening, food access, and land stewardship.\nGardening and tree planting are essential literacy practices that teach reciprocity and balance.\nActivity: Plant a seed or observe soil for 2 minutes."
+        },
+        {
+          "id": "m4l2",
+          "title": "Water Literacy",
+          "body": "Content: Water teaches flow, purification, and emotional regulation. Water literacy includes\nconservation, hydration awareness, and understanding water cycles.\nActivity: Observe water movement (tap, river, rain) for 1 minute."
+        },
+        {
+          "id": "m4l3",
+          "title": "Air Literacy",
+          "body": "Content: Air literacy includes breathwork, atmosphere awareness, and pollution literacy. Breath\nconnects body, mind, and spirit.\nActivity: Take 5 slow breaths and note how you feel."
+        },
+        {
+          "id": "m4l4",
+          "title": "Fire Literacy",
+          "body": "Content: Fire represents energy, creativity, transformation, and motivation. Fire literacy teaches\nhow to manage personal energy and creative force.\nActivity: Identify one creative action you can take today."
+        },
+        {
+          "id": "m4l5",
+          "title": "Space/Ether Literacy",
+          "body": "Content: Ether is consciousness, intuition, and ancestral connection. It is the unseen field that\nholds memory and awareness.\nActivity: Sit quietly for 1 minute and observe your thoughts."
+        }
+      ],
+      "overview": "This module connects Maat to ASCENDtials’ Literacy Workshops, where learners practice\nelemental mastery through hands-on experiences.\n\nLiteracy"
+    },
+    {
+      "id": "m5",
+      "title": "Maat in Community & ASCENDtials Programming",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Maat in Farmers Markets & Food Access",
+          "body": "Content: Markets model reciprocity, nourishment, and community balance. They are living\nclassrooms for Earth literacy and Maat."
+        },
+        {
+          "id": "m5l2",
+          "title": "Maat in Environmental Stewardship",
+          "body": "Content: Tree plantings, gardening, and cleanups are alignment practices. They restore\nbalance and reconnect communities to nature."
+        },
+        {
+          "id": "m5l3",
+          "title": "Maat in Youth Programs",
+          "body": "Content: Youth learn identity, leadership, and responsibility through elemental literacy and\nancestral alignment."
+        },
+        {
+          "id": "m5l4",
+          "title": "Maat in Wellness Camps & Retreats",
+          "body": "Content: Retreats teach embodied healing through movement, breath, ritual, and nature\nimmersion."
+        },
+        {
+          "id": "m5l5",
+          "title": "Maat in Workforce Development",
+          "body": "Content: ASCENDtials offers remote volunteer, internship, fellowship, and service-learning\npathways that build aligned workforce and entrepreneurial skills rarely offered in traditional\nenvironments.\nActivity for Module 5: Choose one ASCENDtials program you want to explore further."
+        }
+      ],
+      "overview": "Programming"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What are the Seven Principles of Maat?",
+        "options": [
+          "Truth, Balance, Reciprocity, Harmony, Order, Justice, Propriety",
+          "Wealth, Power, Success, Control, Influence, Status, Ambition",
+          "Earth, Water, Fire, Air, Ether, Metal, Wood"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which element teaches flow and emotional regulation?",
+        "options": [
+          "Fire",
+          "Water",
+          "Earth"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Gardening and tree planting are part of which literacy?",
+        "options": [
+          "Air Literacy",
+          "Earth Literacy",
+          "Fire Literacy"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Consciousness protects against:",
+        "options": [
+          "Nature",
+          "Misinformation and misalignment",
+          "Community"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "ASCENDtials’ workforce pathways are rooted in:",
+        "options": [
+          "Competition",
+          "Maat and ancestral alignment",
+          "Corporate productivity"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+}

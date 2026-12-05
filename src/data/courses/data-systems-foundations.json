@@ -1,0 +1,544 @@
+{
+  "id": "data-systems-foundations",
+  "title": "Data & Systems Team Foundations",
+  "description": "Workflows, pipelines, and first-month expectations for Data & Systems teammates.",
+  "audience": "Data & Systems Team",
+  "track": "Data & Systems",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "_LifterLMS_ready_course__Data__Systems_teammates_.pdf",
+  "overview": "DATA & SYSTEMS TEAM FOUNDATIONS\nWorkflows, Pipelines, and First‑Month Expectations\nFull 7‑Module LMS Course",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome to the Data & Systems Team",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Mission & Role of Data in ASCENDtials/MDBA",
+          "body": "The Data & Systems Team ensures that every program, market, youth initiative, and community\nevent runs on accurate, accessible, and actionable data.\n\nYour work supports:\n\n- Programs Team\n- Community Development\n- Business Development\n- Publishing\n- Grant Team\n- Youth Programs\n- Vendor & Volunteer Pipelines\n\nYour responsibilities include:\n\n- Maintaining data accuracy\n- Managing intake pipelines\n- Supporting dashboards\n- Ensuring cross‑team visibility\n- Updating documentation\n- Supporting reporting for grants and partners"
+        },
+        {
+          "id": "m1l2",
+          "title": "Tools You Will Use",
+          "body": "You will work across:\n\n- Salesforce — primary CRM\n- Asana — task management & pipelines\n- Google Workspace — Sheets, Docs, Drive\n- WordPress Team Home — SOPs & dashboards\n- LifterLMS — training & onboarding"
+        }
+      ],
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary purpose of the Data & Systems Team?",
+            "options": [
+              "Manage social media",
+              "Maintain accurate data and support cross‑team workflows",
+              "Recruit volunteers",
+              "Run events"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which tool is the primary CRM?",
+            "options": [
+              "Canva",
+              "Salesforce",
+              "Eventbrite",
+              "Slack"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which team relies on Data & Systems?",
+            "options": [
+              "Programs",
+              "Business Development",
+              "Grant Team",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Where are SOPs stored?",
+            "options": [
+              "Canva",
+              "WordPress Team Home",
+              "Instagram",
+              "Mailchimp"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is a core responsibility of the Data Team?",
+            "options": [
+              "Designing flyers",
+              "Managing intake pipelines",
+              "Cooking food",
+              "Running markets"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Understanding Our Data",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "How Data Flows Through the Organization",
+          "body": "Data flows through a structured pipeline:\n1. Intake (Forms, Eventbrite, QR codes)\n2. Review (Data Team checks for completeness)\n3. Assignment (to Programs, BD, CD, Grants)\n4. Dashboard Updates\n5. Reporting (monthly, quarterly, grant‑based)"
+        },
+        {
+          "id": "m2l2",
+          "title": "Key Data Objects",
+          "body": "You will work with:\n\n- Contacts\n- Leads\n- Opportunities\n- Programs\n- Vendors\n- Volunteers\n- Youth Participants\n- Partners\n- Grant Opportunities\n\nEach object has required fields and naming conventions."
+        }
+      ],
+      "overview": "Ecosystem",
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the first stage of the data flow?",
+            "options": [
+              "Reporting",
+              "Intake",
+              "Assignment",
+              "Dashboard updates"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is a key data object?",
+            "options": [
+              "Recipes",
+              "Contacts",
+              "Flyers",
+              "Photos"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What happens after intake review?",
+            "options": [
+              "Assignment to the correct team",
+              "Event setup",
+              "Vendor payment",
+              "Newsletter creation"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which team uses dashboards?",
+            "options": [
+              "Programs",
+              "Grants",
+              "Business Development",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What ensures consistency in data?",
+            "options": [
+              "Random naming",
+              "Required fields and standards",
+              "Guessing",
+              "Leaving fields blank"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Intake Pipelines",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Overview of All Pipelines",
+          "body": "You will manage:\n\n- Volunteer Intake\n- Vendor Intake\n- Youth Participant Intake\n- Partner Intake\n- Grant Opportunity Intake\n- Market Applicant Intake\n- Program Participant Intake\n\nEach pipeline has:\n\n- A form\n- A review process\n- Assignment rules\n- Dashboard indicators"
+        },
+        {
+          "id": "m3l2",
+          "title": "Your Role in Intake",
+          "body": "You are responsible for:\n\n- Reviewing new submissions\n- Ensuring complete records\n- Tagging and categorizing\n- Assigning to correct teams\n- Triggering automations\n- Updating dashboards"
+        }
+      ],
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is an intake pipeline?",
+            "options": [
+              "Board elections",
+              "Vendor Intake",
+              "Merchandise sales",
+              "Staff payroll"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is your first task when reviewing a new submission?",
+            "options": [
+              "Delete it",
+              "Ensure the record is complete",
+              "Assign it randomly",
+              "Ignore it"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What triggers team workflows?",
+            "options": [
+              "Automations",
+              "Flyers",
+              "Social media posts",
+              "Vendor payments"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which team receives partner submissions?",
+            "options": [
+              "Programs",
+              "Business Development",
+              "Community Development",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated after reviewing intake?",
+            "options": [
+              "Dashboards",
+              "Canva",
+              "Instagram",
+              "WordPress blog"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Meetings & Collaboration",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Weekly Meetings",
+          "body": "You will attend:\n- Data & Systems Weekly Sync\n- Cross‑Team Meetings (Programs, BD, CD, Publishing, Grants)\nYou will bring:\n\n- Pipeline updates\n- Data issues\n- Dashboard changes\n- Requests from other teams"
+        },
+        {
+          "id": "m4l2",
+          "title": "Communication Standards",
+          "body": "You must:\n\n- Document everything\n- Use Asana for tasks\n- Use clear naming conventions\n- Maintain updated SOPs"
+        }
+      ],
+      "quiz": {
+        "id": "q4",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What meeting do you attend weekly?",
+            "options": [
+              "Vendor meeting",
+              "Data & Systems Sync",
+              "Board meeting",
+              "Market vendor call"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What should you bring to meetings?",
+            "options": [
+              "Personal opinions",
+              "Pipeline updates",
+              "Recipes",
+              "Flyers"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which tool is used for tasks?",
+            "options": [
+              "Slack",
+              "Asana",
+              "Canva",
+              "Mailchimp"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be kept updated?",
+            "options": [
+              "SOPs",
+              "Instagram",
+              "Flyers",
+              "Vendor menus"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who relies on your updates?",
+            "options": [
+              "Only Programs",
+              "All teams",
+              "Only Grants",
+              "Only BD"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "First Week Expectations",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Week 1 Goals",
+          "body": "You must:\n\n- Complete this course\n- Review all SOPs\n- Access Salesforce, Asana, Team Home\n- Shadow a teammate\n- Review dashboards\n- Learn intake pipelines\n- Attend your first sync"
+        },
+        {
+          "id": "m5l2",
+          "title": "Week 1 Checklist",
+          "body": "- Log into all systems\n- Update one record in each pipeline\n- Review Grant Team Dashboard\n- Review Programs workflows\n- Complete onboarding survey"
+        }
+      ],
+      "quiz": {
+        "id": "q5",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is a Week 1 requirement?",
+            "options": [
+              "Run an event",
+              "Review SOPs",
+              "Create a grant",
+              "Recruit vendors"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must you access in Week 1?",
+            "options": [
+              "Canva",
+              "Salesforce, Asana, Team Home",
+              "TikTok",
+              "Eventbrite"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What dashboard must you review?",
+            "options": [
+              "Vendor sales",
+              "Grant Team Dashboard",
+              "Instagram analytics",
+              "Mailchimp"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is part of the Week 1 checklist?",
+            "options": [
+              "Designing flyers",
+              "Updating one record per pipeline",
+              "Running payroll",
+              "Creating a website"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What meeting must you attend?",
+            "options": [
+              "Board meeting",
+              "Data & Systems Sync",
+              "Vendor orientation",
+              "Market walkthrough"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Week Two Presentation",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "title": "Your Deliverable",
+          "body": "You will prepare a 10–15 minute presentation covering:\n\n- What you learned\n- How each pipeline works\n- Dashboard insights\n- Opportunities for improvement\n- Questions"
+        },
+        {
+          "id": "m6l2",
+          "title": "Presentation Format",
+          "body": "- 3–5 slides\n- Include screenshots\n- Include recommendations"
+        }
+      ],
+      "quiz": {
+        "id": "q6",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "How long is the Week Two presentation?",
+            "options": [
+              "5 minutes",
+              "10–15 minutes",
+              "30 minutes",
+              "1 hour"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be included?",
+            "options": [
+              "Recipes",
+              "Screenshots",
+              "Vendor menus",
+              "Flyers"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What should you present?",
+            "options": [
+              "Personal hobbies",
+              "Pipeline insights",
+              "Market sales",
+              "Vendor contracts"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "How many slides are required?",
+            "options": [
+              "1",
+              "3–5",
+              "10",
+              "20"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the purpose of the presentation?",
+            "options": [
+              "Entertainment",
+              "Demonstrate understanding",
+              "Recruit volunteers",
+              "Sell merchandise"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Monthly Responsibilities & Ongoing Work",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "title": "Monthly Data Presentation",
+          "body": "Each month you will present:\n\n- Pipeline health\n- Dashboard updates\n- Data quality issues\n- Cross‑team needs\n- Recommendations"
+        },
+        {
+          "id": "m7l2",
+          "title": "Ongoing Responsibilities",
+          "body": "- Maintain dashboards\n- Update SOPs\n- Support team requests\n- Improve automations\n- Monitor data accuracy"
+        }
+      ]
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "short_answer",
+        "prompt": "What is the first step in the data flow?",
+        "expected": "Intake"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "Which tool is used for tasks?",
+        "expected": "Asana"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "What must be reviewed in Week 1?",
+        "expected": "All SOPs"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "What triggers workflows?",
+        "expected": "Automations"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "What is included in the Week Two presentation?",
+        "expected": "Screenshots + insights"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "Where are dashboards stored?",
+        "expected": "Team Home"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "What must be updated monthly?",
+        "expected": "Dashboards + SOPs"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "Which teams rely on Data & Systems?",
+        "expected": "All teams"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "What is your role in intake?",
+        "expected": "Review, complete, assign, update"
+      },
+      {
+        "type": "short_answer",
+        "prompt": "What is the purpose of the Data Team?",
+        "expected": "Maintain accurate data and support cross‑team workflow"
+      }
+    ]
+  }
+}

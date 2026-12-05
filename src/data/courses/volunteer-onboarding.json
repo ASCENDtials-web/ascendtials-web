@@ -1,0 +1,534 @@
+{
+  "id": "volunteer-onboarding",
+  "title": "Volunteer Onboarding",
+  "description": "For all volunteers: in-person, court-ordered, and general.",
+  "audience": "All volunteers: in-person, remote, court-ordered",
+  "track": "Volunteers",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "certificate": "Volunteer certification",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "FULL_VOLUNTEER_ONBOARDING_COURSE_7_MODULES__QUIZZES.pdf",
+  "overview": "FULL VOLUNTEER ONBOARDING\nCOURSE (7 MODULES + QUIZZES)\nFor All Volunteers — In‑Person, Court‑Ordered, and General",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome & Mission",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Understand ASCENDtials/MDBA’s mission\n- Understand volunteer impact\n- Understand expectations for all volunteer types\n\nLesson Content\nASCENDtials and MDBA empower communities through:\n\n- Food access\n- Cultural education\n- Environmental stewardship\n- Youth development\n- Community markets\n- Social equity initiatives\n\nVolunteers support:\n\n- Event operations\n- Community offerings\n- Youth programs\n- Environmental cleanups\n- Cultural workshops\n- Market support\n- Administrative support\n\nCourt‑ordered volunteers follow the same process with added documentation requirements.",
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary mission of ASCENDtials/MDBA?",
+            "options": [
+              "Sell merchandise",
+              "Empower communities through food access, culture, and education",
+              "Host private events",
+              "Recruit corporate sponsors"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers support ASCENDtials/MDBA by helping with:",
+            "options": [
+              "Board governance",
+              "Community events, markets, and youth programs",
+              "Payroll",
+              "Legal compliance"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Court‑ordered volunteers must:",
+            "options": [
+              "Skip onboarding",
+              "Follow the same process with added documentation",
+              "Only attend one event",
+              "Avoid using Track It Forward"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is a volunteer activity?",
+            "options": [
+              "Filing taxes",
+              "Community offerings support",
+              "Writing grant proposals",
+              "Managing payroll"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why are volunteers essential?",
+            "options": [
+              "They replace staff",
+              "They help deliver community impact",
+              "They manage finances",
+              "They run the board"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Volunteer Types & Requirements",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Understand the three volunteer categories\n- Know what each category must complete\n- Understand documentation requirements\n\nLesson Content\n1. General Volunteers\n\n- Attend events\n- Support community offerings\n- Help with markets\n- Optional Track It Forward hours\n\n2. In‑Person Event Volunteers\n\n- Required LMS course\n- Required agreements\n- Required Track It Forward\n- Must follow safety & conduct rules\n\n3. Court‑Ordered Volunteers\n\n- Must complete all steps\n- Must log hours in Track It Forward\n- Must download service letters\n- Must follow court documentation rules\n- Must complete LMS course",
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which volunteer type must complete all onboarding steps?",
+            "options": [
+              "General volunteers only",
+              "Court‑ordered volunteers",
+              "Youth volunteers only",
+              "No volunteers"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "In‑person volunteers must:",
+            "options": [
+              "Only attend events",
+              "Complete agreements, LMS training, and Track It Forward",
+              "Skip safety training",
+              "Only volunteer once"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "General volunteers may support:",
+            "options": [
+              "Markets and community events",
+              "Payroll",
+              "Legal compliance",
+              "Board meetings"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Court‑ordered volunteers must log hours in:",
+            "options": [
+              "Instagram",
+              "Track It Forward",
+              "Canva",
+              "Eventbrite"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Youth volunteers (if applicable) must follow:",
+            "options": [
+              "A separate youth protection policy",
+              "No rules",
+              "Only the donation policy",
+              "Vendor guidelines"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Getting Started: Accounts, Forms & Agreements",
+      "lessons": [],
+      "overview": "Learning Objectives\n\n- Complete all required agreements\n- Understand donation policy\n- Set up Track It Forward\n- Access the Volunteer Dashboard\n\nLesson Content\nVolunteers must complete:\n\n- One‑time donation\n- Volunteer Agreement\n- Liability Waiver\n- Code of Conduct\n- Safety Guidelines\n- Court‑Ordered Addendum (if applicable)\n\nThen they set up:\n- Track It Forward\n- Volunteer Dashboard access\n- Email notifications",
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What activates your volunteer account?",
+            "options": [
+              "Completing the LMS course",
+              "Making the one‑time volunteer donation",
+              "Attending an event",
+              "Following ASCENDtials on Instagram"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which agreements must all volunteers sign?",
+            "options": [
+              "Vendor contract",
+              "Volunteer Agreement, Liability Waiver, Code of Conduct",
+              "Sponsorship agreement",
+              "Board bylaws"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Court‑ordered volunteers must also sign:",
+            "options": [
+              "Vendor addendum",
+              "Court‑Ordered Service Addendum",
+              "Youth volunteer form",
+              "Market vendor waiver"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers must use the same email for:",
+            "options": [
+              "Canva",
+              "Track It Forward and the intake form",
+              "Instagram",
+              "Zoom"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The Volunteer Dashboard helps you:",
+            "options": [
+              "Track your onboarding progress",
+              "Design flyers",
+              "Apply for grants",
+              "Manage vendors"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Event‑Day Expectations",
+      "lessons": [],
+      "overview": "(In‑Person Volunteers)\nLearning Objectives\n- Understand arrival expectations\n- Understand dress code\n- Learn event flow\n\n- Learn volunteer roles\n- Learn safety & communication\n\nLesson Content\nArrival\n- Arrive 11:00 AM\n- Check in with Community Team\n- Receive role assignment\n\nRoles\n\n- Line management\n- Intake table\n- Clothing/book/plant swap\n- Vendor support\n- Setup/breakdown\n\nSafety\n\n- Hydrate\n- Wear closed‑toe shoes\n- Follow instructions\n- Report issues immediately",
+      "quiz": {
+        "id": "q4",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What time do volunteers arrive for events?",
+            "options": [
+              "9:00 AM",
+              "11:00 AM",
+              "1:00 PM",
+              "Anytime"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is a volunteer role?",
+            "options": [
+              "Payroll processing",
+              "Line management",
+              "Legal review",
+              "Grant writing"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers must wear:",
+            "options": [
+              "Open‑toe shoes",
+              "Closed‑toe shoes and comfortable clothing",
+              "Formal attire",
+              "No specific clothing"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who do volunteers check in with?",
+            "options": [
+              "Vendors",
+              "Community Team Lead",
+              "Other volunteers",
+              "Recipients"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers should report issues:",
+            "options": [
+              "Only after the event",
+              "Immediately to the Community Team",
+              "On social media",
+              "To other volunteers"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Track It Forward Training",
+      "lessons": [],
+      "overview": "Learning Objectives\n\n- Register for events\n- Check in\n- Log hours\n- Download service letters\n- Understand automatic appreciation letters\n\nLesson Content\nTrack It Forward is used for:\n\n- Event registration\n- Hours tracking\n- Court‑ordered verification\n- Letters of appreciation\n\nVolunteers can download:\n- Service logs\n- Letters of appreciation\n- Court verification letters",
+      "quiz": {
+        "id": "q5",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is Track It Forward used for?",
+            "options": [
+              "Designing flyers",
+              "Logging volunteer hours and registering for events",
+              "Managing payroll",
+              "Posting on social media"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "How do you register for an event?",
+            "options": [
+              "Email the team",
+              "Log into TIF → Events → Sign Up",
+              "Send a text message",
+              "Show up without registering"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "When are Letters of Appreciation generated?",
+            "options": [
+              "Only at the end of the year",
+              "Automatically when hours are approved or milestones are reached",
+              "Only if you email the team",
+              "Only for volunteers with 50+ hours"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Where can volunteers download their own service letters?",
+            "options": [
+              "Instagram",
+              "My Hours → Download Service Log / Letter",
+              "Canva",
+              "Eventbrite"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Court‑ordered volunteers must:",
+            "options": [
+              "Log hours in Track It Forward",
+              "Skip logging hours",
+              "Only attend one event",
+              "Use a paper log"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Conduct, Safety & Community Standards",
+      "lessons": [],
+      "overview": "Learning Objectives\n\n- Understand code of conduct\n- Understand safety rules\n- Understand youth protection\n- Understand conflict resolution\n\nLesson Content\nVolunteers must:\n\n- Treat all participants with respect\n- Follow safety guidelines\n- Avoid taking photos without permission\n- Report conflicts immediately\n- Maintain confidentiality",
+      "quiz": {
+        "id": "q6",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers must treat all participants with:",
+            "options": [
+              "Indifference",
+              "Respect and dignity",
+              "Strict formality",
+              "No expectations"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers may take photos only:",
+            "options": [
+              "Anytime",
+              "With permission and following guidelines",
+              "Without asking",
+              "For personal use only"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Safety rules include:",
+            "options": [
+              "Ignoring instructions",
+              "Reporting issues immediately",
+              "Leaving early without notice",
+              "Bringing pets"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Volunteers must maintain:",
+            "options": [
+              "Confidentiality",
+              "Personal opinions",
+              "Vendor contracts",
+              "Payroll records"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Conflict should be handled by:",
+            "options": [
+              "Posting online",
+              "Ignoring it",
+              "Reporting to the Community Team Lead",
+              "Arguing with participants"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Final Steps & Certification",
+      "lessons": [],
+      "overview": "Learning Objectives\n\n- Understand next steps\n- Know how to sign up for events\n- Know how to get support\n- Complete final quiz\n\nLesson Content\nVolunteers complete:\n\n- Final quiz\n- Certificate of completion\n- Track It Forward setup\n- First event registration",
+      "quizSource": "##QUIZ## FINAL EXAM (10 Questions) below"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What activates your volunteer account?",
+        "options": [
+          "Completing the LMS",
+          "Attending your first event",
+          "Making the one‑time volunteer donation",
+          "Signing the waiver"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which system is used to log volunteer hours?",
+        "options": [
+          "Salesforce",
+          "Track It Forward",
+          "Google Sheets",
+          "Volunteer Hub"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Who must complete all onboarding steps?",
+        "options": [
+          "Returning volunteers",
+          "Court‑ordered volunteers",
+          "Youth volunteers",
+          "Market vendors"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What time do volunteers arrive for events?",
+        "options": [
+          "10:00 AM",
+          "11:00 AM",
+          "12:00 PM",
+          "1:00 PM"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Where do volunteers download their service letters?",
+        "options": [
+          "Email request",
+          "ASCENDtials website",
+          "Track It Forward → My Hours",
+          "From the Community Team Lead"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Who do volunteers check in with at events?",
+        "options": [
+          "The DJ",
+          "The Program Director",
+          "The Community Team Lead",
+          "The Vendor Coordinator"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What must volunteers sign before volunteering?",
+        "options": [
+          "Only the waiver",
+          "Only the code of conduct",
+          "Agreements (Volunteer Agreement, Waiver, Code of Conduct, etc.)",
+          "No documents are required"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is included in the LMS course?",
+        "options": [
+          "Market vendor training",
+          "Safety, expectations, roles, Track It Forward",
+          "Only safety training",
+          "Only Track It Forward instructions"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is required for court‑ordered verification?",
+        "options": [
+          "A supervisor’s signature",
+          "Logged hours + downloaded letters",
+          "A printed timesheet",
+          "A phone call with ASCENDtials"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Volunteers must follow:",
+        "options": [
+          "Only safety rules",
+          "Only conduct rules",
+          "Only community standards",
+          "Safety, conduct, and community standards"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  }
+}

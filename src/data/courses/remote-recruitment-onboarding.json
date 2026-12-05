@@ -1,0 +1,841 @@
+{
+  "id": "remote-recruitment-onboarding",
+  "title": "Remote Teammate Recruitment Onboarding",
+  "description": "For interns, service-learning students, and remote volunteers on the recruitment team.",
+  "audience": "Recruitment / Hiring Team (interns, service-learning students, remote volunteers)",
+  "track": "Recruitment",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "Hiring_team-REMOTE_TEAMMATE_RECRUITMENT_ONBOARDING_COURSE.pdf",
+  "overview": "REMOTE TEAMMATE RECRUITMENT ONBOARDING COURSE\nFull LMS‑Formatted Version (10 Modules)\nFor Interns, Service‑Learning Students, and Remote Volunteers",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome to ASCENDtials & Your Role in Recruitment",
+      "lessons": [],
+      "overview": "Overview\nWelcome to ASCENDtials/MDBA. As a Remote Recruitment Teammate, you are the\nfirst point of contact for new interns, volunteers, and service‑learning students. You help\nshape their experience, support organizational growth, and ensure smooth onboarding.\nWhat You’ll Learn\n- Our mission and community impact\n- Your role in recruitment\n- How you support onboarding and retention\nKey Responsibilities\n- Communicating with applicants\n- Scheduling onboarding\n- Updating the dashboard\n- Preparing teammates for their intro presentations\n- Supporting the Data Team handoff",
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary role of a Remote Recruitment Teammate?",
+            "options": [
+              "Run in‑person events",
+              "Support intake, communication, and onboarding",
+              "Manage finances",
+              "Create marketing materials"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Remote teammates help prepare new recruits for:",
+            "options": [
+              "Vendor meetings",
+              "Their Wednesday intro presentation",
+              "Market setup",
+              "Grant writing"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Recruitment supports organizational growth by:",
+            "options": [
+              "Increasing staff capacity",
+              "Reducing event attendance",
+              "Limiting volunteer involvement",
+              "Avoiding onboarding"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Remote teammates are the:",
+            "options": [
+              "Last point of contact",
+              "First point of contact",
+              "Only point of contact",
+              "Backup point of contact"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which group do remote teammates recruit?",
+            "options": [
+              "Only paid staff",
+              "Interns, service‑learning students, and volunteers",
+              "Only youth participants",
+              "Only vendors"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Understanding the Recruitment Pipeline",
+      "lessons": [],
+      "overview": "Overview\nThe recruitment pipeline ensures every new teammate moves through onboarding\nsmoothly and consistently.\nPipeline Stages\n\n1. Applicant Intake\n2. Initial Review\n3. Scheduling Mika’s 30‑minute onboarding\n4. Dashboard activation\n5. Wednesday Intro Presentation\n6. Thursday Data Team Onboarding + Syllabus Signing\n7. System Access + First Assignments\nYour Role\nYou support Steps 1–4 and prepare teammates for Steps 5–7.",
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the first step in the recruitment pipeline?",
+            "options": [
+              "Data Team onboarding",
+              "Applicant intake",
+              "Syllabus signing",
+              "Track It Forward setup"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Remote teammates support which steps?",
+            "options": [
+              "1–4",
+              "5–7",
+              "Only step 7",
+              "Only step 1"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "When does the intro presentation occur?",
+            "options": [
+              "Monday",
+              "Wednesday",
+              "Friday",
+              "Sunday"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "When does the Data Team onboarding occur?",
+            "options": [
+              "Tuesday",
+              "Thursday",
+              "Saturday",
+              "Monday"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What tool shows the applicant’s progress?",
+            "options": [
+              "Canva",
+              "Dashboard",
+              "Instagram",
+              "Eventbrite"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Communication & Scheduling",
+      "lessons": [],
+      "overview": "Overview\nClear, warm, professional communication is essential for recruitment success.\nYour Responsibilities\n- Send welcome emails\n- Provide dashboard access\n- Schedule onboarding sessions\n- Send reminders for Wednesday presentations\n- Follow up with no‑shows\n- Update dashboard statuses\nCommunication Standards\n- Warm\n- Clear\n- Professional\n- Timely\n- Consistent",
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the first communication sent to applicants?",
+            "options": [
+              "Invoice",
+              "Welcome email",
+              "Event flyer",
+              "Survey"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be scheduled before the intro presentation?",
+            "options": [
+              "Vendor meeting",
+              "Mika’s 30‑minute onboarding",
+              "Market walkthrough",
+              "Grant review"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What should you do if an applicant misses onboarding?",
+            "options": [
+              "Remove them",
+              "Follow up and reschedule",
+              "Ignore it",
+              "Assign them tasks anyway"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Communication should be:",
+            "options": [
+              "Casual and unstructured",
+              "Clear, warm, and professional",
+              "Strict and formal",
+              "Avoided"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Dashboard status indicators help you:",
+            "options": [
+              "Track onboarding progress",
+              "Design flyers",
+              "Manage finances",
+              "Run events"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Dashboard & Systems Setup",
+      "lessons": [],
+      "overview": "Overview\nThe dashboard is the single source of truth for tracking onboarding progress.\nYou Will Update\n- Donation status\n- Agreements status\n- LMS course completion\n- Onboarding attendance\n- Data Team onboarding status\n- Syllabus signing\n- System access\n- Offboarding status\nWhy It Matters\nAccurate dashboard data prevents duplication, confusion, and onboarding delays.",
+      "quiz": {
+        "id": "q4",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the dashboard used for?",
+            "options": [
+              "Event registration",
+              "Tracking onboarding progress",
+              "Designing graphics",
+              "Managing vendors"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which status must be updated after onboarding?",
+            "options": [
+              "Vendor payment",
+              "Onboarding attendance",
+              "Market sales",
+              "Event photos"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The dashboard prevents:",
+            "options": [
+              "Overlapping onboarding",
+              "Volunteer attendance",
+              "Event cancellations",
+              "Vendor issues"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the dashboard’s purpose?",
+            "options": [
+              "Entertainment",
+              "Centralized progress tracking",
+              "Marketing",
+              "Payroll"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who relies on dashboard accuracy?",
+            "options": [
+              "Only volunteers",
+              "Mika and the Data Team",
+              "Only vendors",
+              "Only interns"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Managing the Newsletter (Weekly + Monthly)",
+      "lessons": [],
+      "overview": "Overview\nThe newsletter keeps teammates and the community informed.\nTwo Types\nWeekly Internal Newsletter\n- New teammates\n- Weekly tasks\n- Team updates\n- Reminders\nMonthly External Newsletter\n- Events\n- Markets\n- Youth programs\n- Volunteer opportunities\n- Impact stories\n\nYour Responsibilities\n- Collect content\n- Update templates if publishing teammate needs support\n- Add new teammates to Mailchimp\n- Schedule sends\n- Track engagement\n- Update dashboard newsletter status",
+      "quiz": {
+        "id": "q5",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the purpose of the weekly newsletter?",
+            "options": [
+              "Marketing to vendors",
+              "Internal updates for teammates",
+              "Payroll",
+              "Legal compliance"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which platform is used to send newsletters?",
+            "options": [
+              "Canva",
+              "Mailchimp",
+              "Salesforce",
+              "Slack"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Monthly newsletters are sent to:",
+            "options": [
+              "Only interns",
+              "The broader community",
+              "Only vendors",
+              "Only the Data Team"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Remote teammates must:",
+            "options": [
+              "Ignore newsletter updates",
+              "Collect content and schedule sends",
+              "Only read newsletters",
+              "Delete old newsletters"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Newsletter engagement is tracked through:",
+            "options": [
+              "Open rates and clicks",
+              "Instagram likes",
+              "Salesforce reports",
+              "Event attendance"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Maintaining the Database (Salesforce + Sheets + Dashboard)",
+      "lessons": [],
+      "overview": "Overview\nAccurate data ensures smooth onboarding, compliance, and reporting.\nSystems You Maintain\n- Salesforce\n- Recruitment Google Sheet\n- Dashboard\n- Mailchimp Segments\nYou Must Update\n- Contact info\n- Role\n- School\n- Hours requirement\n- Onboarding status\n- Syllabus status\n- Offboarding date",
+      "quiz": {
+        "id": "q6",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary CRM?",
+            "options": [
+              "Canva",
+              "Salesforce",
+              "Instagram",
+              "Eventbrite"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated for every new teammate?",
+            "options": [
+              "Only their name",
+              "Full profile and onboarding status",
+              "Only their school",
+              "Only their email"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which tool tracks onboarding progress?",
+            "options": [
+              "Canva",
+              "Dashboard",
+              "TikTok",
+              "Zoom"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why is database accuracy important?",
+            "options": [
+              "For marketing",
+              "For compliance and smooth onboarding",
+              "For entertainment",
+              "For social media"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Remote teammates must update:",
+            "options": [
+              "Salesforce, Sheets, Dashboard, Mailchimp",
+              "Only Instagram",
+              "Only Canva",
+              "Only Eventbrite"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Inputting Teammates into Salesforce & Tracking Until Offboarding",
+      "lessons": [],
+      "overview": "Overview\nEvery teammate must be entered, tracked, and offboarded correctly.\n\nOnboarding Statuses\n- Active – Onboarding\n- Active – Assigned\n- Completed\n- Offboarded\nOffboarding Workflow\n1. Update Salesforce\n2. Update recruitment sheet\n3. Update dashboard\n4. Move to Alumni (via Web Team)\n5. Remove from Mailchimp\n6. Archive records",
+      "quiz": {
+        "id": "q7",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the first status for a new teammate?",
+            "options": [
+              "Completed",
+              "Active – Onboarding",
+              "Offboarded",
+              "Pending Payment"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated during onboarding?",
+            "options": [
+              "Only their name",
+              "Every milestone they complete",
+              "Only their email",
+              "Only their school"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Offboarding includes:",
+            "options": [
+              "Removing from Mailchimp",
+              "Archiving in the recruitment sheet",
+              "Updating Salesforce",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Court‑ordered volunteers must have:",
+            "options": [
+              "Hours logged and verified",
+              "No documentation",
+              "Only one event",
+              "No Track It Forward account"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who updates teammate status?",
+            "options": [
+              "Vendors",
+              "Remote teammates",
+              "Recipients",
+              "Community Team"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "title": "Interviewing Applicants (Mondays & Wednesdays)",
+      "lessons": [],
+      "overview": "Overview\nYou conduct interviews twice weekly.\nInterview Schedule\n- Mondays — 1 hour\n- Wednesdays — 1 hour\nYour Responsibilities\n- Review applicant profiles\n- Admit applicants into Zoom\n- Follow interview script\n- Ask required questions\n- Assess fit\n- Update dashboard\n- Send acceptance/decline emails\nRequired Questions\n- Why do you want to join ASCENDtials?\n\n- What skills do you bring?\n- What is your availability?\n- Are you completing service‑learning or court‑ordered hours?",
+      "quiz": {
+        "id": "q8",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "When are interviews conducted?",
+            "options": [
+              "Tuesdays and Fridays",
+              "Mondays and Wednesdays",
+              "Saturdays only",
+              "Daily"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be done before interviewing?",
+            "options": [
+              "Nothing",
+              "Review applicant profiles",
+              "Create a flyer",
+              "Update Instagram"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated after interviews?",
+            "options": [
+              "Canva",
+              "Dashboard status",
+              "Vendor list",
+              "Market schedule"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is a required interview question?",
+            "options": [
+              "Favorite movie",
+              "Why they want to join ASCENDtials",
+              "Their favorite food",
+              "Their zodiac sign"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Accepted applicants must be:",
+            "options": [
+              "Ignored",
+              "Added to onboarding and sent next steps",
+              "Sent a vendor contract",
+              "Added to payroll"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "title": "Website Management: Teammate Pages & Alumni Tracking",
+      "lessons": [],
+      "overview": "Overview\nYou maintain the public‑facing teammate pages with the Web Team.\nPages You Manage\n- Interns\n- Service‑Learning\n- Volunteers\n- Alumni\nYour Responsibilities\n- Submit updates to Web Team\n- Provide accurate data\n- Provide photos/bios\n- Confirm updates\n- Maintain weekly update log\nOffboarding → Alumni Workflow\n1. Update Salesforce\n2. Update dashboard\n3. Submit Web Team request\n4. Confirm update\n5. Remove from Mailchimp",
+      "quiz": {
+        "id": "q9",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which website pages do remote teammates help maintain?",
+            "options": [
+              "Vendor pages",
+              "Intern, Service‑Learning, Volunteer, Alumni pages",
+              "Market pages",
+              "Donation pages"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What happens when a teammate offboards?",
+            "options": [
+              "Nothing",
+              "They are moved to the Alumni page",
+              "They stay on the active page",
+              "They are deleted"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who updates the website?",
+            "options": [
+              "Remote teammates alone",
+              "The Web Team, with requests from remote teammates",
+              "Vendors",
+              "Recipients"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated before submitting a website request?",
+            "options": [
+              "Instagram",
+              "Salesforce and the dashboard",
+              "Canva",
+              "Eventbrite"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why is the Alumni page important?",
+            "options": [
+              "Entertainment",
+              "Honors past teammates and supports credibility",
+              "Marketing only",
+              "It isn’t important"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "title": "Leading All‑Staff Meetings & Managing Team Communications",
+      "lessons": [],
+      "overview": "Overview\nYou facilitate the weekly all‑staff meeting.\n\nYour Responsibilities\n- Open the meeting\n- Present the updated org chart\n- Introduce new teammates\n- Announce presentation order\n- Take structured notes\n- Capture action items\n- Post notes in shared folder\n- Update dashboard meeting notes\nTools You Use\n- Zoom\n- Org Chart (Google Slides/Canva)\n- Meeting Notes (Google Docs)\n- Dashboard\n- Recruitment Sheet\n\n🌟 COURSE COMPLETE\nA final exam (10 questions) follows in LifterLMS.\n\nOnboarding Course, module‑by‑module, clean, structured, and ready to paste directly\ninto LifterLMS.\nThese quizzes match the 10‑module course we finalized and cover every responsibility\nyour remote recruitment teammates must master.\n\n🌐 REMOTE RECRUITMENT ONBOARDING COURSE — FULL QUIZ SET",
+      "quiz": {
+        "id": "q10",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the remote teammate’s role during all‑staff meetings?",
+            "options": [
+              "Attend silently",
+              "Actively lead the meeting",
+              "Only take attendance",
+              "Only present the org chart"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated weekly before the meeting?",
+            "options": [
+              "Vendor list",
+              "Org chart",
+              "Market schedule",
+              "Instagram posts"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be captured in meeting notes?",
+            "options": [
+              "Only presentations",
+              "Attendance, action items, decisions, and summaries",
+              "Only questions",
+              "Only announcements"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Offboarded teammates must be moved to:",
+            "options": [
+              "Deleted",
+              "Alumni section on the website",
+              "Vendor page",
+              "Market roster"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why is this role important?",
+            "options": [
+              "It entertains the team",
+              "It ensures smooth operations, communication, and documentation",
+              "It replaces the Data Team",
+              "It manages vendors  🌐 REMOTE RECRUITMENT ONBOARDING COURSE — FINAL EXAM 15 Questions — Comprehensive Assessment"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary role of a Remote Recruitment Teammate?",
+            "options": [
+              "Run in‑person events",
+              "Support intake, communication, onboarding, and documentation",
+              "Manage vendor payments",
+              "Create marketing graphics"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which step begins the recruitment pipeline?",
+            "options": [
+              "Data Team onboarding",
+              "Applicant intake",
+              "Syllabus signing",
+              "Newsletter creation"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "When are interviews conducted each week?",
+            "options": [
+              "Tuesdays and Fridays",
+              "Mondays and Wednesdays",
+              "Saturdays only",
+              "Daily"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be scheduled before a new teammate attends the Wednesday intro presentation?",
+            "options": [
+              "Vendor orientation",
+              "Mika’s 30‑minute onboarding session",
+              "Market walkthrough",
+              "Grant review"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the dashboard used for?",
+            "options": [
+              "Designing graphics",
+              "Tracking onboarding progress and statuses",
+              "Managing vendors",
+              "Posting newsletters"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which platform is used to send newsletters?",
+            "options": [
+              "Canva",
+              "Mailchimp",
+              "Salesforce",
+              "Slack"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be updated for every new teammate in Salesforce?",
+            "options": [
+              "Only their name",
+              "Full profile, role, start date, and onboarding status",
+              "Only their school",
+              "Only their email"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the first status assigned to a new teammate in Salesforce?",
+            "options": [
+              "Completed",
+              "Active – Onboarding",
+              "Offboarded",
+              "Pending Payment"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be done immediately after interviewing an applicant?",
+            "options": [
+              "Post on social media",
+              "Update the dashboard and send acceptance/decline emails",
+              "Create a flyer",
+              "Add them to the vendor list"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which website pages do remote teammates help maintain with the Web Team?",
+            "options": [
+              "Vendor pages",
+              "Intern, Service‑Learning, Volunteer, and Alumni pages",
+              "Market pages",
+              "Donation pages"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What happens when a teammate offboards?",
+            "options": [
+              "Nothing",
+              "They are moved to the Alumni page and removed from active systems",
+              "They stay on the active page",
+              "They are deleted entirely"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the remote teammate’s role during all‑staff meetings?",
+            "options": [
+              "Attend silently",
+              "Actively lead the meeting, present the org chart, and take notes",
+              "Only take attendance",
+              "Only present the org chart"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What must be captured in meeting notes?",
+            "options": [
+              "Only presentations",
+              "Attendance, action items, decisions, and summaries",
+              "Only questions",
+              "Only announcements"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why is database accuracy important?",
+            "options": [
+              "For entertainment",
+              "For compliance, smooth onboarding, and accurate reporting",
+              "For social media",
+              "For vendor management"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why is the Alumni page important?",
+            "options": [
+              "Entertainment",
+              "It honors past teammates and supports organizational credibility",
+              "It replaces onboarding",
+              "It is optional and rarely used"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    }
+  ]
+}

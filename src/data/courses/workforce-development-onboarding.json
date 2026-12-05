@@ -1,0 +1,278 @@
+{
+  "id": "workforce-development-onboarding",
+  "title": "Workforce Development Program Onboarding",
+  "description": "This onboarding course prepares youth, interns, volunteers, and workforce participants to understand ASCENDtials’ mission, expectations, pathways, tools, and opportunities. It is structured as a 5-module course, each with clear learning outcomes and dashboard activities.",
+  "audience": "Youth, interns, volunteers, and workforce participants",
+  "track": "Workforce",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "certificate": "Certificate (optional)",
+  "passingScore": 80,
+  "status": "Ready (draft quizzes)",
+  "sourceDocument": "ASCENDtials_Workforce_Development_Program.pdf",
+  "overview": "ASCENDtials Workforce Development\nProgram\nOnboarding Course (Full Draft)**\nThis onboarding course prepares youth, interns, volunteers, and workforce participants to\nunderstand ASCENDtials’ mission, expectations, pathways, tools, and opportunities. It is\nstructured as a 5‑module course, each with clear learning outcomes and dashboard activities.",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome to ASCENDtials",
+      "lessons": [],
+      "overview": "Orientation & Mission\nLearning Objectives\nParticipants will:\n- Understand ASCENDtials’ mission, values, and community impact\n- Learn how the Workforce Program fits into ASCENDtials’ broader initiatives\n- Identify the different program pathways available\n\nContent\n- Introduction video or message\n- Overview of ASCENDtials programs (markets, youth stations, cultural media,\nenvironmental education, creative studio)\n- Explanation of community-centered values: equity, culture, environment, empowerment\n- How youth and workforce participants contribute to real community projects\n\nDashboard Activities\n\n- Watch welcome video\n- Read mission statement\n- Complete “About Me” profile\n- Sign Participant Agreement"
+    },
+    {
+      "id": "m2",
+      "title": "Understanding Your Pathway",
+      "lessons": [],
+      "overview": "Roles, Responsibilities & Opportunities\nLearning Objectives\nParticipants will:\n- Learn the different workforce pathways\n- Understand expectations for each role\n- Identify which pathway they want to pursue\n\nPathways Covered\n1. Creative Studio & Cultural Media Lab\n- Publishing House\n- Print Shop\n- Design Studio\n- Cultural Media & Storytelling\n2. Market Operations & Community Engagement\n- Vendor support\n- Youth stations\n- Market setup/breakdown\n- Customer engagement\n3. Environmental & Cultural Education\n- Learning stations\n- Curriculum support\n- Community education\n4. Leadership & Workforce Readiness\n- Team leadership\n- Project coordination\n- Communication roles\n\nDashboard Activities\n- Select your pathway\n- Review role descriptions\n- Complete “Pathway Interest Survey”"
+    },
+    {
+      "id": "m3",
+      "title": "Tools & Technology",
+      "lessons": [],
+      "overview": "Dashboard Training & Check‑In Systems\nLearning Objectives\n\nParticipants will:\n\n- Learn how to use the ASCENDtials Dashboard\n- Understand attendance tracking\n- Learn communication tools\n- Know how to access training modules\n\nContent\n\n- Dashboard overview\n- How to check in for shifts (button + QR code)\n- How to track attendance\n- How to view schedules\n- How to message coordinators\n- How to access learning modules\n- How to upload assignments or creative work\n\nDashboard Activities\n- Practice check‑in\n- Send a test message\n- Complete a short dashboard navigation quiz",
+      "quiz": {
+        "id": "q3",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "How do you check in for a shift?",
+            "options": [
+              "No check-in is needed",
+              "By emailing after the shift",
+              "By texting a friend",
+              "With the check-in button or QR code"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Attendance is tracked through:",
+            "options": [
+              "Social media posts",
+              "Personal paper notes",
+              "Memory",
+              "Dashboard check-ins"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "To contact your coordinator, use:",
+            "options": [
+              "A public social media post",
+              "No one",
+              "The dashboard messaging tool",
+              "A vendor at the market"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Where do you access training modules?",
+            "options": [
+              "In the dashboard learning modules",
+              "On social media",
+              "Only on printed flyers",
+              "Nowhere"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Assignments and creative work are:",
+            "options": [
+              "Sent to any staff member",
+              "Kept private and not shared",
+              "Uploaded through the dashboard",
+              "Not submitted"
+            ],
+            "answerIndex": 2
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Professional Skills & Expectations",
+      "lessons": [],
+      "overview": "Workforce Readiness & Conduct\nLearning Objectives\nParticipants will:\n\n- Understand professionalism in community settings\n- Learn communication expectations\n- Learn safety guidelines\n- Understand attendance and conduct policies\n\nContent\n- Professional behavior\n- Respectful communication\n- Working with vendors, youth, and community members\n\n- Safety at markets and events\n- Dress code\n- Attendance expectations\n- How to notify coordinators of absences\n- Stipend eligibility requirements (if applicable)\n\nDashboard Activities\n- Review safety guidelines\n- Complete “Professional Skills” quiz\n- Sign conduct acknowledgment",
+      "quiz": {
+        "id": "q4",
+        "source": "Professional skills quiz questions from the Print & Publishing House syllabus (its Module 10–12 quizzes)",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Professional communication requires:",
+            "options": [
+              "Speaking without listening",
+              "Clear, respectful exchanges",
+              "Using slang at all times",
+              "Avoiding eye contact"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Active listening includes:",
+            "options": [
+              "Interrupting to show engagement",
+              "Maintaining attention and asking clarifying questions",
+              "Ignoring non‑verbal cues",
+              "Multitasking during conversations"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A professional email should:",
+            "options": [
+              "Use casual language",
+              "Include clear subject lines and purpose",
+              "Contain emojis only",
+              "Skip greetings"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Conflict is best resolved by:",
+            "options": [
+              "Avoiding the person",
+              "Using “I” statements and listening",
+              "Raising your voice",
+              "Blaming others"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Professional conduct includes:",
+            "options": [
+              "Gossiping",
+              "Reliability and accountability",
+              "Ignoring deadlines",
+              "Showing up inconsistently"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A resume’s purpose is to:",
+            "options": [
+              "List every job ever held",
+              "Highlight relevant skills and experience",
+              "Share personal hobbies",
+              "Replace an interview"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A strong cover letter should:",
+            "options": [
+              "Repeat your resume word‑for‑word",
+              "Explain why you’re a good fit for the role",
+              "Be extremely long",
+              "Skip addressing the employer"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Interview preparation includes:",
+            "options": [
+              "Researching the company",
+              "Showing up without planning",
+              "Avoiding practice",
+              "Wearing casual clothing only"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "During an interview, you should:",
+            "options": [
+              "Speak negatively about past employers",
+              "Provide clear examples of your experience",
+              "Avoid eye contact",
+              "Give one‑word answers"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Workforce readiness means:",
+            "options": [
+              "Being unprepared",
+              "Demonstrating professionalism and reliability",
+              "Avoiding teamwork",
+              "Showing up late"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Time management helps you:",
+            "options": [
+              "Avoid responsibilities",
+              "Complete tasks efficiently",
+              "Take unlimited breaks",
+              "Skip planning"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A SMART goal is:",
+            "options": [
+              "Vague and flexible",
+              "Specific, Measurable, Achievable, Relevant, Time‑bound",
+              "Based on trends",
+              "Unrelated to your work"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Prioritizing tasks means:",
+            "options": [
+              "Doing everything at once",
+              "Identifying what needs attention first",
+              "Ignoring deadlines",
+              "Choosing tasks randomly"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A daily schedule supports:",
+            "options": [
+              "Disorganization",
+              "Clear planning and productivity",
+              "Avoidance",
+              "Random workflow"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Workplace success is built on:",
+            "options": [
+              "Consistency and accountability",
+              "Avoiding communication",
+              "Skipping tasks",
+              "Ignoring expectations"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Your First Assignment",
+      "lessons": [],
+      "overview": "Hands‑On Practice\nLearning Objectives\nParticipants will:\n- Apply what they learned\n- Complete a small introductory task\n- Demonstrate readiness to join the program\n\nAssignments (choose based on pathway)\nCreative Pathway\n\n- Create a simple graphic\n- Write a short story or blog paragraph\n- Draft a social media caption\n- Submit a photo or illustration\n\nMarket Operations\n- Watch a market walkthrough video\n- Complete a “Market Roles” worksheet\n- Practice a customer greeting script\nEnvironmental/Cultural Education\n- Read a cultural or environmental learning sheet\n- Answer reflection questions\n\nDashboard Activities\n- Submit assignment\n- Receive coordinator feedback\n- Unlock next modules\n\nCourse Completion Requirements\nParticipants must:\n\n- Complete all modules\n- Submit required assignments\n- Pass quizzes\n- Sign agreements\n- Demonstrate readiness for their chosen pathway\n\nUpon completion, participants unlock:\n- Access to full program modules\n- Eligibility for stipend-supported roles (if applicable)\n- Placement into creative, market, or education teams\n\nFor Your Web Teammate — Build\nSpecification\nCourse Structure\n- 5 modules\n- Each module contains:\n- Overview\n- Learning objectives\n- Content sections\n- Dashboard activities\n- Completion check\n\nDashboard Requirements\n- Role-based access\n- Check-in button + QR code\n- Messaging system\n\n- Module progress tracking\n- Assignment upload\n- Quizzes\n- Certificates (optional)\n\nUser Roles\n\n- Youth Participant\n- Workforce Participant\n- Intern\n- Coordinator\n- Admin"
+    }
+  ]
+}
