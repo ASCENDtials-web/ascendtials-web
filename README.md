@@ -216,6 +216,10 @@ If staff want team courses truly locked, there are two options:
 - Photos, flyers and slides are served as responsive WebP and lazy-loaded below the fold.
 - Fonts are self-hosted.
 - Page scripts load only the features a page uses.
+- The hero photo and the two above-the-fold fonts are preloaded. Fallback fonts are size-matched to the web fonts so text doesn't jump when they load.
+- Logos are served as small WebP files (`npm run build` makes them from the PNGs in `public/logos`).
+
+**Lighthouse (mobile, Dec 5, 2026, all 81 pages of a production build):** performance 94–100, accessibility 96–100, best practices 100. SEO is 100 except on pages that are deliberately `noindex` (team-only courses, certificate pages and the MDBA portal link page), which score 66 for that reason alone. To re-check, build, run `npm run preview`, and run Lighthouse against `http://localhost:4173/<page>`. Don't rebuild while it's running, because the preview server would serve mismatched files.
 
 ## TODO(content) list
 
