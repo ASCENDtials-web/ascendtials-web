@@ -1,0 +1,303 @@
+{
+  "id": "web-team-operations",
+  "title": "Web Team — Website Maintenance, Security & Operations",
+  "description": "This course trains Web Team members on how to maintain ASCENDtials’ websites, manage plugins, clear caches, perform backups, restore sites, manage user access, and support cross‑team content needs. You will learn weekly and monthly maintenance workflows, emergency procedures, and how to collaborate with Publishing, Programs, BD, CD, and Data teams. By the end of this course, you will be able to:\n- Perform weekly website maintenance\n- Update plugins safely and test for conflicts\n- Clear caches and improve site performance\n- Manage user access and roles\n- Perform full backups and restore sites\n- Troubleshoot issues and respond to emergencies\n- Support cross‑team content updates\n- Maintain LifterLMS courses and student access",
+  "audience": "Web Team",
+  "track": "Web",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "certificate": "Certification (Section 9)",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "LIFTERLMS_COURSE__Web_Team___Website_Maintenance_Security__Operations.pdf",
+  "overview": "LIFTERLMS COURSE: Web Team — Website Maintenance, Security & Operations\nHow to Maintain ASCENDtials’ Websites, Manage Access, Perform Backups, and Support\nCross‑Team Needs\n\n📘 COURSE DESCRIPTION\n\nThis course trains Web Team members on how to maintain ASCENDtials’ websites, manage\nplugins, clear caches, perform backups, restore sites, manage user access, and support\ncross‑team content needs.\nYou will learn weekly and monthly maintenance workflows, emergency procedures, and how to\ncollaborate with Publishing, Programs, BD, CD, and Data teams.\nBy the end of this course, you will be able to:\n- Perform weekly website maintenance\n- Update plugins safely and test for conflicts\n- Clear caches and improve site performance\n- Manage user access and roles\n- Perform full backups and restore sites\n- Troubleshoot issues and respond to emergencies\n- Support cross‑team content updates\n- Maintain LifterLMS courses and student access\n\n📚 COURSE STRUCTURE",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Introduction to Web Team Operations",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Web Team Responsibilities",
+          "body": "The Web Team ensures ASCENDtials’ websites are:\n- Secure\n- Fast\n- Accurate\n- Updated\n- Accessible\n- Functional\nYou maintain:\n- WordPress\n- LifterLMS\n- Vendor dashboards\n- Program pages\n- Market pages\n- Forms & integrations"
+        },
+        {
+          "id": "m1l2",
+          "title": "Overview of ASCENDtials Web Properties",
+          "body": "© 2026 ASCENDtials All rights reserved.\n\nYou will work on:\n- ASCENDtials.org\n- MDBA / MDYC websites\n- LifterLMS\n- Hosting panel\n- Google Drive backups"
+        },
+        {
+          "id": "m1l3",
+          "title": "Cross‑Team Collaboration",
+          "body": "You support:\n- Publishing → content updates\n- Programs → program pages, LifterLMS\n- BD → vendor pages, market pages\n- CD → community partner pages\n- Data → forms, integrations"
+        }
+      ],
+      "overview": "- Lesson 1.1 — Web Team Responsibilities\n- Lesson 1.2 — Overview of ASCENDtials Web Properties\n- Lesson 1.3 — Cross‑Team Collaboration"
+    },
+    {
+      "id": "m2",
+      "title": "Weekly Website Maintenance",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Cache Clearing",
+          "body": "Clear:\n- WordPress cache\n- CDN cache\n- Browser cache\nThis ensures updates display correctly."
+        },
+        {
+          "id": "m2l2",
+          "title": "Plugin Updates",
+          "body": "- Update safe plugins\n- Test site after each update\n- Document conflicts\nNever update major plugins without a backup."
+        },
+        {
+          "id": "m2l3",
+          "title": "Form Testing",
+          "body": "Test:\n- Contact forms\n- Vendor applications\n- Program sign‑ups\n- Newsletter forms\nConfirm submissions route correctly."
+        },
+        {
+          "id": "m2l4",
+          "title": "Speed & Performance Checks",
+          "body": "Run speed tests on:\n- Homepage\n- Program pages\n- Market pages\n- LifterLMS pages\n\n© 2026 ASCENDtials All rights reserved."
+        },
+        {
+          "id": "m2l5",
+          "title": "Security Monitoring",
+          "body": "Check:\n- Security plugin alerts\n- Malware scans\n- Firewall logs\n- Login attempts"
+        }
+      ],
+      "overview": "- Lesson 2.1 — Cache Clearing\n- Lesson 2.2 — Plugin Updates\n- Lesson 2.3 — Form Testing\n- Lesson 2.4 — Speed & Performance Checks\n- Lesson 2.5 — Security Monitoring"
+    },
+    {
+      "id": "m3",
+      "title": "Monthly Website Maintenance",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Full Backups",
+          "body": "Perform:\n- Full site backup\n- Database backup\n- Media backup\nStore in Google Drive."
+        },
+        {
+          "id": "m3l2",
+          "title": "Restore Testing",
+          "body": "Test restoring:\n- Backup copy\n- Staging site (if available)"
+        },
+        {
+          "id": "m3l3",
+          "title": "Plugin Audit",
+          "body": "- Remove unused plugins\n- Replace outdated plugins\n- Flag vulnerable plugins"
+        },
+        {
+          "id": "m3l4",
+          "title": "User Access Audit",
+          "body": "Remove:\n- Former teammates\n- Former interns\n- Former contractors\nAdd new teammates as needed."
+        },
+        {
+          "id": "m3l5",
+          "title": "Dashboard Cleanup",
+          "body": "- Remove outdated drafts\n- Update menus\n- Update dashboard buttons\n- Clean up media library"
+        }
+      ],
+      "overview": "- Lesson 3.1 — Full Backups\n- Lesson 3.2 — Restore Testing\n- Lesson 3.3 — Plugin Audit\n- Lesson 3.4 — User Access Audit\n- Lesson 3.5 — Dashboard Cleanup"
+    },
+    {
+      "id": "m4",
+      "title": "User Access Management",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Adding Teammates",
+          "body": "Steps:\n1.\nAdd user in WordPress\n2.\nAssign correct role\n3.\nAdd to LifterLMS (if needed)\n\n© 2026 ASCENDtials All rights reserved.\n\n4.\n\nAdd to dashboard navigation"
+        },
+        {
+          "id": "m4l2",
+          "title": "Removing Teammates",
+          "body": "Steps:\n1.\nRemove WordPress access\n2.\nRemove LifterLMS access\n3.\nTransfer page ownership\n4.\nUpdate Asana assignments"
+        },
+        {
+          "id": "m4l3",
+          "title": "Assigning Roles",
+          "body": "Roles include:\n- Admin\n- Editor\n- Author\n- Subscriber"
+        },
+        {
+          "id": "m4l4",
+          "title": "LifterLMS Access Management",
+          "body": "Manage:\n- Student enrollment\n- Course access\n- Lesson visibility\n- Certificates"
+        }
+      ],
+      "overview": "- Lesson 4.1 — Adding Teammates\n- Lesson 4.2 — Removing Teammates\n- Lesson 4.3 — Assigning Roles\n- Lesson 4.4 — LifterLMS Access Management"
+    },
+    {
+      "id": "m5",
+      "title": "Backups & Restoring",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Backup Types",
+          "body": "- Full site\n- Database\n- Media\n- Plugin/theme"
+        },
+        {
+          "id": "m5l2",
+          "title": "Backup Frequency",
+          "body": "- Weekly incremental\n- Monthly full\n- Before major updates"
+        },
+        {
+          "id": "m5l3",
+          "title": "Restore Procedure",
+          "body": "1.\nIdentify issue\n2.\nSelect backup\n3.\nRestore via hosting panel\n4.\nTest site\n5.\nDocument incident"
+        },
+        {
+          "id": "m5l4",
+          "title": "Testing Restores",
+          "body": "Test:\n\n© 2026 ASCENDtials All rights reserved.\n\n- Staging site\n- Backup integrity"
+        }
+      ],
+      "overview": "- Lesson 5.1 — Backup Types\n\n© 2026 ASCENDtials All rights reserved.\n\n- Lesson 5.2 — Backup Frequency\n- Lesson 5.3 — Restore Procedure\n- Lesson 5.4 — Testing Restores"
+    },
+    {
+      "id": "m6",
+      "title": "LifterLMS Management",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "title": "Adding Courses",
+          "body": "- Add course\n- Add sections\n- Add lessons\n- Add quizzes"
+        },
+        {
+          "id": "m6l2",
+          "title": "Editing Lessons",
+          "body": "- Update content\n- Add media\n- Fix formatting"
+        },
+        {
+          "id": "m6l3",
+          "title": "Managing Students",
+          "body": "- Enroll students\n- Reset progress\n- Fix access issues"
+        },
+        {
+          "id": "m6l4",
+          "title": "Troubleshooting Access Issues",
+          "body": "Check:\n- Enrollment\n- Membership\n- Course visibility\n- User role"
+        }
+      ],
+      "overview": "- Lesson 6.1 — Adding Courses\n- Lesson 6.2 — Editing Lessons\n- Lesson 6.3 — Managing Students\n- Lesson 6.4 — Troubleshooting Access Issues"
+    },
+    {
+      "id": "m7",
+      "title": "Emergency Procedures",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "title": "Website Down",
+          "body": "Steps:\n1.\nNotify Web Team Lead\n2.\nCheck hosting\n3.\nDisable recent plugins\n4.\nRestore backup"
+        },
+        {
+          "id": "m7l2",
+          "title": "Security Breach",
+          "body": "Steps:\n1.\nLock down site\n2.\nReset passwords\n3.\nRun malware scan\n4.\nRestore clean backup"
+        },
+        {
+          "id": "m7l3",
+          "title": "Broken Pages or Layouts",
+          "body": "Steps:\n\n© 2026 ASCENDtials All rights reserved.\n\n1.\n2.\n3.\n\nClear cache\nDisable conflicting plugin\nRebuild page if needed"
+        },
+        {
+          "id": "m7l4",
+          "title": "Plugin Conflicts",
+          "body": "Steps:\n1.\nIdentify plugin\n2.\nDisable plugin\n3.\nTest site\n4.\nReplace plugin"
+        }
+      ],
+      "overview": "- Lesson 7.1 — Website Down\n- Lesson 7.2 — Security Breach\n- Lesson 7.3 — Broken Pages or Layouts\n- Lesson 7.4 — Plugin Conflicts"
+    },
+    {
+      "id": "m8",
+      "title": "Cross‑Team Support",
+      "lessons": [
+        {
+          "id": "m8l1",
+          "title": "Supporting Publishing",
+          "body": "- Update pages\n- Fix broken links\n- Upload media"
+        },
+        {
+          "id": "m8l2",
+          "title": "Supporting Programs",
+          "body": "- Update program pages\n- Fix LifterLMS issues"
+        },
+        {
+          "id": "m8l3",
+          "title": "Supporting BD",
+          "body": "- Update vendor pages\n- Update market pages"
+        },
+        {
+          "id": "m8l4",
+          "title": "Supporting CD",
+          "body": "- Update community partner pages"
+        },
+        {
+          "id": "m8l5",
+          "title": "Supporting Data & Systems",
+          "body": "- Fix forms\n- Fix integrations"
+        }
+      ],
+      "overview": "- Lesson 8.1 — Supporting Publishing\n- Lesson 8.2 — Supporting Programs\n- Lesson 8.3 — Supporting BD\n- Lesson 8.4 — Supporting CD\n- Lesson 8.5 — Supporting Data & Systems"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "When should full backups be performed?",
+        "options": [
+          "Weekly",
+          "Monthly",
+          "Before major updates",
+          "All of the above"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Who must be removed during a user access audit?",
+        "options": [
+          "Former teammates",
+          "Former interns",
+          "Former contractors",
+          "All of the above © 2026 ASCENDtials All rights reserved."
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the first step when the website goes down?",
+        "options": [
+          "Restore backup",
+          "Notify Web Team Lead",
+          "Disable plugins",
+          "Run malware scan"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team provides vendor content?",
+        "options": [
+          "Programs",
+          "BD",
+          "Publishing",
+          "Data"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What must be done after updating plugins?",
+        "options": [
+          "Clear cache",
+          "Test the site",
+          "Run a speed test",
+          "All of the above  © 2026 ASCENDtials All rights reserved."
+        ],
+        "answerIndex": 3
+      }
+    ]
+  }
+}

@@ -1,55 +1,153 @@
 {
   "id": "wellness-ritual-embodied-practice",
   "title": "Wellness, Ritual & Embodied Practice",
-  "pdf": "/courses/wellness-ritual-embodied-practice/wellness-ritual-embodied-practice.pdf",
+  "description": "A short, powerful introduction to embodied wellness practices rooted in ancestral wisdom, nature-based alignment, and the principles of Maat. Learners explore how movement, breath, ritual, and mindfulness reconnect them to natural cycles and strengthen emotional resilience.",
+  "audience": "Public learners and participants",
+  "track": "Learning",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "micro_courses_on_Wellness_ritual_and_cultural_Identity.pdf",
+  "slidesPdf": "/courses/wellness-ritual-embodied-practice/wellness-ritual-embodied-practice.pdf",
+  "overviewSlide": "/courses/wellness-ritual-embodied-practice/slides/slide-01.webp",
+  "overview": "MICRO‑COURSE 1: Wellness, Ritual &\nEmbodied Practice\nCourse Overview\nA short, powerful introduction to embodied wellness practices rooted in ancestral wisdom,\nnature-based alignment, and the principles of Maat. Learners explore how movement, breath,\nritual, and mindfulness reconnect them to natural cycles and strengthen emotional resilience.\nModules: 3 Lessons: 5 Quizzes: 3",
   "modules": [
     {
       "id": "m1",
-      "title": "Lessons",
-      "slides": [
+      "title": "Foundations of Embodied",
+      "lessons": [
         {
-          "id": "s01",
-          "type": "image",
-          "title": "Course Overview",
-          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-01.webp",
-          "alt": "Course Overview"
-        },
-        {
-          "id": "s02",
-          "type": "image",
+          "id": "m1l1",
           "title": "What Is Embodied Practice?",
-          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-02.webp",
-          "alt": "What Is Embodied Practice?"
+          "body": "Content:\nEmbodied practice means experiencing wellness through the body — movement, breath,\nsensation, and ritual. It reconnects people to natural rhythms and helps regulate emotions,\nstress, and energy. Learners explore how ancestral cultures used embodied practices to\nmaintain balance and harmony.\n\nLearning Objectives:\n- Define embodied practice\n- Understand the connection between body, nature, and consciousness",
+          "slide": "/courses/wellness-ritual-embodied-practice/slides/slide-02.webp"
         },
         {
-          "id": "s03",
-          "type": "image",
+          "id": "m1l2",
           "title": "Ritual as Alignment",
-          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-03.webp",
-          "alt": "Ritual as Alignment"
-        },
-        {
-          "id": "s04",
-          "type": "image",
-          "title": "Breath as a Tool for Balance",
-          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-04.webp",
-          "alt": "Breath as a Tool for Balance"
-        },
-        {
-          "id": "s05",
-          "type": "image",
-          "title": "Movement as Medicine",
-          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-05.webp",
-          "alt": "Movement as Medicine"
-        },
-        {
-          "id": "s06",
-          "type": "image",
-          "title": "Designing Your Daily Wellness Ritual",
-          "src": "/courses/wellness-ritual-embodied-practice/slides/slide-06.webp",
-          "alt": "Designing Your Daily Wellness Ritual"
+          "body": "Content:\nRituals create structure, meaning, and grounding. They help individuals align with natural cycles\n(sunrise, sunset, seasons) and internal cycles (breath, emotion, intuition). Learners explore\nsimple rituals such as morning grounding, breathwork, and nature observation.\n\nLearning Objectives:\n\n- Identify the purpose of ritual\n- Recognize how ritual supports emotional and ecological balance",
+          "slide": "/courses/wellness-ritual-embodied-practice/slides/slide-03.webp"
         }
-      ]
+      ],
+      "overview": "Wellness",
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Embodied practice reconnects people to:",
+            "options": [
+              "Technology",
+              "Natural rhythms",
+              "Consumption",
+              "Stress"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "true_false",
+            "prompt": "Rituals help create grounding and alignment.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Name one simple daily ritual that supports wellness."
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Movement, Breath & Somatic Awareness",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Breath as a Tool for Balance",
+          "body": "Content:\nBreath connects the body to the environment through air exchange. Conscious breathing calms\nthe nervous system, increases awareness, and supports emotional regulation. Learners practice\nsimple breathwork techniques.\n\nLearning Objectives:\n- Understand breath as a wellness tool\n- Identify one breathwork technique",
+          "slide": "/courses/wellness-ritual-embodied-practice/slides/slide-04.webp"
+        },
+        {
+          "id": "m2l2",
+          "title": "Movement as Medicine",
+          "body": "Content:\nMovement — stretching, walking, dancing, yoga — supports circulation, grounding, and\nemotional release. Learners explore how movement reconnects them to their bodies and\nsurroundings.\n\nLearning Objectives:\n- Recognize movement as a healing practice\n- Identify one movement-based wellness activity",
+          "slide": "/courses/wellness-ritual-embodied-practice/slides/slide-05.webp"
+        }
+      ],
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Breathwork primarily supports:",
+            "options": [
+              "Stress regulation",
+              "Soil health",
+              "Fire cycles",
+              "Consumption"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "true_false",
+            "prompt": "Movement can support emotional release.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "short_answer",
+            "prompt": "Name one movement practice that supports grounding."
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Integration & Daily Practice",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Designing Your Daily Wellness Ritual",
+          "body": "Content:\nLearners create a simple daily ritual combining breath, movement, and nature-based grounding.\nExamples: morning breathwork, sunset stretching, barefoot grounding, journaling outdoors.\n\nLearning Objectives:\n- Create a personal wellness ritual\n- Identify how daily practice supports long-term balance",
+          "slide": "/courses/wellness-ritual-embodied-practice/slides/slide-06.webp"
+        }
+      ],
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "A daily wellness ritual should include:",
+            "options": [
+              "Overconsumption",
+              "Breath, movement, or grounding",
+              "Avoiding nature",
+              "Stress"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "true_false",
+            "prompt": "Daily practice strengthens emotional resilience.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "short_answer",
+            "prompt": "List one element you will include in your daily ritual."
+          }
+        ]
+      }
     }
   ]
 }

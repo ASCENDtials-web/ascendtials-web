@@ -1,0 +1,230 @@
+{
+  "id": "bd-vendor-management",
+  "title": "Business Development — Vendor Management & Market Operations",
+  "description": "This course trains Business Development (BD) teammates on how to identify, recruit, track, and manage vendors for ASCENDtials markets. You will learn how to use the vendor pipeline, send weekly M‑W‑F communication emails, enforce payment deadlines, and complete the final pre‑event vendor process. By the end of this course, you will be able to:\n- Identify and recruit high‑fit vendors\n- Track vendor status from outreach → onboarding → payment → confirmed\n- Send weekly communication emails on Monday, Wednesday, and Friday\n- Enforce payment deadlines and follow ASCENDtials’ vendor policies\n- Complete the final vendor confirmation process before each market\n- Collaborate with Programs, CD, Publishing, and Data teams",
+  "audience": "Business Development Team",
+  "track": "Business Development",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "LIFTERLMS_COURSE__Business_Development_Vendor_Management__Market_Operations.pdf",
+  "overview": "LIFTERLMS COURSE: Business Development Vendor Management & Market Operations\nHow BD Finds Vendors, Tracks Them, Communicates Weekly, and Prepares Them for Market\nDay\n\n📘 COURSE DESCRIPTION\n\nThis course trains Business Development (BD) teammates on how to identify, recruit, track, and\nmanage vendors for ASCENDtials markets.\nYou will learn how to use the vendor pipeline, send weekly M‑W‑F communication emails,\nenforce payment deadlines, and complete the final pre‑event vendor process.\nBy the end of this course, you will be able to:\n- Identify and recruit high‑fit vendors\n- Track vendor status from outreach → onboarding → payment → confirmed\n- Send weekly communication emails on Monday, Wednesday, and Friday\n- Enforce payment deadlines and follow ASCENDtials’ vendor policies\n- Complete the final vendor confirmation process before each market\n- Collaborate with Programs, CD, Publishing, and Data teams\n\n📚 COURSE STRUCTURE",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Introduction to Vendor Management",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "BD’s Role in Market Success",
+          "body": "The Business Development team ensures:\n- Markets have a strong mix of vendors\n- Vendors are aligned with ASCENDtials’ mission\n- Vendors are prepared, informed, and paid\n- Communication is consistent and professional\n- Market operations run smoothly\nBD is the frontline of vendor relationships."
+        },
+        {
+          "id": "m1l2",
+          "title": "Vendor Lifecycle Overview",
+          "body": "A vendor moves through these stages:\n1.\nProspect\n2.\nOutreach Sent\n3.\nInterested\n4.\nApplication Received\n5.\nPayment Pending\n6.\nPaid\n7.\nConfirmed for Market\n8.\nAttended / No‑Show\n9.\nFollow‑Up\nBD manages every stage."
+        }
+      ],
+      "overview": "- Lesson 1.1 — BD’s Role in Market Success\n- Lesson 1.2 — Vendor Lifecycle Overview"
+    },
+    {
+      "id": "m2",
+      "title": "Finding & Recruiting Vendors",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Where to Find Vendors",
+          "body": "- Instagram\n- TikTok\n- Local markets\n- Community events\n- Referrals\n- Vendor groups\n- Small business associations\n- Cultural organizations"
+        },
+        {
+          "id": "m2l2",
+          "title": "How to Evaluate Vendor Fit",
+          "body": "Ask:\n- Does this vendor align with ASCENDtials’ mission?\n- Do they offer something unique?\n- Are they reliable and communicative?\n\n- Do they have a positive community presence?"
+        },
+        {
+          "id": "m2l3",
+          "title": "Outreach Scripts & Best Practices",
+          "body": "Use the BD Outreach Script:\n- Introduce ASCENDtials\n- Share market details\n- Share vendor fees\n- Share payment deadlines\n- Provide application link\n- Invite questions"
+        }
+      ],
+      "overview": "- Lesson 2.1 — Where to Find Vendors\n- Lesson 2.2 — How to Evaluate Vendor Fit\n- Lesson 2.3 — Outreach Scripts & Best Practices"
+    },
+    {
+      "id": "m3",
+      "title": "Vendor Tracking System",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Vendor Pipeline Stages",
+          "body": "BD uses a standardized pipeline:\n- Prospect\n- Contacted\n- Interested\n- Application Received\n- Payment Pending\n- Paid\n- Confirmed\n- Attended\n- Follow‑Up"
+        },
+        {
+          "id": "m3l2",
+          "title": "How to Track Vendors in Asana",
+          "body": "Each vendor must have:\n- Status\n- Contact info\n- Market date\n- Payment status\n- Notes\n- Assigned BD teammate"
+        },
+        {
+          "id": "m3l3",
+          "title": "Required Vendor Information",
+          "body": "- Business name\n- Contact name\n- Email\n- Phone\n- Product type\n- Instagram handle\n- Payment method\n- Market dates"
+        }
+      ],
+      "overview": "- Lesson 3.1 — Vendor Pipeline Stages\n- Lesson 3.2 — How to Track Vendors in Asana\n- Lesson 3.3 — Required Vendor Information"
+    },
+    {
+      "id": "m4",
+      "title": "Weekly Communication Schedule (MWF)",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Monday Email (Welcome + Payment Reminder)",
+          "body": "Purpose:\n- Welcome vendors\n\n- Confirm interest\n- Share payment link\n- Remind them payment is due Wednesday"
+        },
+        {
+          "id": "m4l2",
+          "title": "Wednesday Email (Payment Deadline)",
+          "body": "Purpose:\n- Final reminder\n- Payment due by end of day\n- Vendors not paid are not confirmed"
+        },
+        {
+          "id": "m4l3",
+          "title": "Friday Email (Final Confirmation + Logistics)",
+          "body": "Purpose:\n- Send logistics packet\n- Confirm booth number\n- Confirm arrival time\n- Confirm parking\n- Confirm setup instructions"
+        }
+      ],
+      "overview": "- Lesson 4.1 — Monday Email (Welcome + Payment Reminder)\n- Lesson 4.2 — Wednesday Email (Payment Deadline)\n- Lesson 4.3 — Friday Email (Final Confirmation + Logistics)"
+    },
+    {
+      "id": "m5",
+      "title": "Payment Deadlines & Policies",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Weekly Payment Policy",
+          "body": "Vendors must pay in advance every week."
+        },
+        {
+          "id": "m5l2",
+          "title": "Wednesday Payment Deadline",
+          "body": "Payments are due every Wednesday for the upcoming weekend market."
+        },
+        {
+          "id": "m5l3",
+          "title": "Handling Late or Missing Payments",
+          "body": "- If unpaid by Wednesday → vendor is not confirmed\n- If vendor pays late → add only if space allows\n- No exceptions without BD Lead approval"
+        }
+      ],
+      "overview": "- Lesson 5.1 — Weekly Payment Policy\n- Lesson 5.2 — Wednesday Payment Deadline\n- Lesson 5.3 — Handling Late or Missing Payments"
+    },
+    {
+      "id": "m6",
+      "title": "Final Pre‑Event Vendor Process",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "title": "Confirmed Vendor List",
+          "body": "By Friday morning:\n- Finalize list\n- Share with Programs\n- Share with Data & Systems\n- Share with Publishing"
+        },
+        {
+          "id": "m6l2",
+          "title": "Vendor Logistics Packet",
+          "body": "Includes:\n- Arrival time\n- Parking map\n- Booth number\n- Setup instructions\n- Market rules"
+        },
+        {
+          "id": "m6l3",
+          "title": "Day‑Of Check‑In Process",
+          "body": "- Greet vendors\n- Confirm payment\n- Direct to booth\n\n- Track attendance\n- Note no‑shows"
+        }
+      ],
+      "overview": "- Lesson 6.1 — Confirmed Vendor List\n- Lesson 6.2 — Vendor Logistics Packet\n- Lesson 6.3 — Day‑Of Check‑In Process"
+    },
+    {
+      "id": "m7",
+      "title": "Cross‑Team Collaboration",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "title": "Working With Programs",
+          "body": "Programs needs:\n- Vendor list\n- Booth map\n- Youth engagement opportunities"
+        },
+        {
+          "id": "m7l2",
+          "title": "Working With CD",
+          "body": "CD needs:\n- Vendor stories\n- Community partners\n- Cultural alignment"
+        },
+        {
+          "id": "m7l3",
+          "title": "Working With Publishing",
+          "body": "Publishing needs:\n- Vendor list\n- Vendor photos\n- Vendor highlights"
+        },
+        {
+          "id": "m7l4",
+          "title": "Working With Data & Systems",
+          "body": "Data needs:\n- Attendance\n- Vendor categories\n- Market metrics"
+        }
+      ],
+      "overview": "- Lesson 7.1 — Working With Programs\n- Lesson 7.2 — Working With CD\n\n- Lesson 7.3 — Working With Publishing\n- Lesson 7.4 — Working With Data & Systems"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "When are vendor payments due each week?",
+        "options": [
+          "Monday",
+          "Wednesday",
+          "Friday",
+          "Sunday"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the purpose of the Monday email?",
+        "options": [
+          "Final confirmation",
+          "Payment deadline warning",
+          "Welcome + payment reminder",
+          "Booth assignment"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which team needs the final vendor list for reporting?",
+        "options": [
+          "Publishing",
+          "Data & Systems",
+          "Programs",
+          "All of the above"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What happens if a vendor does not pay by Wednesday?",
+        "options": [
+          "They are automatically confirmed",
+          "They are removed from the list",
+          "They can pay on Friday",
+          "They can pay at the market"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which tool is used to track vendor status?",
+        "options": [
+          "Salesforce",
+          "LifterLMS",
+          "Asana",
+          "Grants.gov"
+        ],
+        "answerIndex": 2
+      }
+    ]
+  }
+}

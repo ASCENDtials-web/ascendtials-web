@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>Course Library | ASCENDtials</title>
+  <meta name="description" content="ASCENDtials Course Library. Build Your Consciousness. Align With Nature. Transform Your Life.">
+  <!-- @include head -->
+</head>
+<body>
+  <!-- @include header -->
+
+  <main id="main">
+    <!-- Course cards are built from src/data/catalog.json and src/data/courses/*.json
+         (see src/js/course-catalog.js). Tagline: https://ascendtials.org/ascendtials-curriculum-courses -->
+    <section class="page-hero page-hero--plain" aria-labelledby="page-title">
+      <div class="container prose">
+        <p class="eyebrow">Education &amp; Training</p>
+        <h1 id="page-title">Course Library</h1>
+        <p class="lede"><strong>Build Your Consciousness. Align With Nature. Transform Your Life.</strong></p>
+        <p>Course progress is saved in this browser only.</p>
+      </div>
+    </section>
+
+    <section class="section section--white lib" aria-label="Courses">
+      <div class="container" data-course-library>
+        <!-- @course-library -->
+      </div>
+    </section>
+  </main>
+
+  <!-- @include footer -->
+</body>
+</html>

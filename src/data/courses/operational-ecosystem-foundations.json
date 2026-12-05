@@ -1,300 +1,514 @@
 {
   "id": "operational-ecosystem-foundations",
-  "title": "Operational Ecosystem Foundations",
-  "pdf": "/courses/operational-ecosystem-foundations/operational-ecosystem-foundations.pdf",
+  "title": "ASCENDtials Operational Ecosystem Foundations",
+  "description": "Operational Ecosystem Foundations is Ascendtials’ core onboarding course that teaches every teammate how our interconnected system works across Programs, Events, Publishing, PR, Business Development, and Fundraising. This course explains how each role contributes to the Master Event Calendar, Eventbrite listings, tinyURLs, QR codes, website updates, public messaging, partnerships, donor engagement, and grant alignment. Learners will understand how information flows through the organization, how data is validated, and how each team supports the others to maintain accuracy, clarity, and community trust. By the end of this course, teammates will know exactly how their lane fits into the larger Ascendtials ecosystem — and how to collaborate effectively to support our mission of cultural education, ecological literacy, and community empowerment.",
+  "audience": "All teammates",
+  "track": "All Team",
+  "visibility": "team",
+  "requiredForAllTeam": true,
+  "estimatedTime": "1.5–2 hours",
+  "certificate": "Operational Ecosystem Foundations Certified",
+  "passingScore": 80,
+  "status": "Ready (draft quizzes)",
+  "sourceDocument": "Quiz_bank_LIFTERLMS_COURSE-__Ascendtials_Operational_Ecosystem_Foundations_.pdf",
+  "slidesPdf": "/courses/operational-ecosystem-foundations/operational-ecosystem-foundations.pdf",
+  "overview": "LIFTERLMS COURSE: “Ascendtials Operational Ecosystem Foundations”\nUnderstanding How Programs, Events, Publishing, PR, Business Development & Fundraising\nWork Together\n--Course Description (for your dashboard)\nOperational Ecosystem Foundations is Ascendtials’ core onboarding course that teaches every\nteammate how our interconnected system works across Programs, Events, Publishing, PR,\nBusiness Development, and Fundraising.\nThis course explains how each role contributes to the Master Event Calendar, Eventbrite\nlistings, tinyURLs, QR codes, website updates, public messaging, partnerships, donor\nengagement, and grant alignment.\nLearners will understand how information flows through the organization, how data is validated,\nand how each team supports the others to maintain accuracy, clarity, and community trust.\nBy the end of this course, teammates will know exactly how their lane fits into the larger\nAscendtials ecosystem — and how to collaborate effectively to support our mission of cultural\neducation, ecological literacy, and community empowerment.\nEstimated Time: 1.5–2 hours\nFormat: Self‑paced modules with diagrams, examples, and short quizzes\nAudience: All teammates (Programs, Events, Publishing, PR, Business Development,\nFundraising, Leadership)\nOutcome: Operational Ecosystem Foundations Certified\n---\n\n⭐ Course Learning Outcomes\n\nBy the end of this course, learners will be able to:\n- Understand the six‑lane operational system\n- Explain how event and program data flows across teams\n- Identify who validates what information\n- Use the Master Event Calendar correctly\n- Understand how Eventbrite, tinyURLs, and QR codes are maintained\n- Recognize how their role supports revenue, storytelling, and community engagement\n- Collaborate effectively with other lanes\n---\n\nCourse Modules",
   "modules": [
     {
       "id": "m1",
-      "title": "Module 1 — Welcome to the Ascendtials Ecosystem",
-      "slides": [
+      "title": "Welcome to the Ascendtials Ecosystem",
+      "lessons": [
         {
-          "id": "s01",
-          "type": "image",
+          "id": "m1l1",
           "title": "What Makes Ascendtials Unique",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-01.webp",
-          "alt": "What Makes Ascendtials Unique"
+          "body": "Ascendtials is a systems‑based organization rooted in cultural education, ecological\nliteracy, Kemetic principles, and community empowerment. Unlike traditional nonprofits,\nour work is intentionally interconnected — every program, event, publication,\npartnership, and fundraising effort reinforces the others. We operate as a living\necosystem, not isolated departments.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-01.webp"
         },
         {
-          "id": "s02",
-          "type": "image",
+          "id": "m1l2",
           "title": "How Our Programs, Events & Storytelling Work Together",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-02.webp",
-          "alt": "How Our Programs, Events & Storytelling Work Together"
+          "body": "Programs generate curriculum, healing experiences, and community engagement.\nEvents bring those programs to life in public spaces. Publishing and PR amplify our\nstories, values, and impact. Business Development and Fundraising sustain the work\nfinancially.\nEach lane feeds the others, creating a cycle of visibility, participation, and support.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-02.webp"
         },
         {
-          "id": "s03",
-          "type": "image",
+          "id": "m1l3",
           "title": "Why Interconnectedness Matters",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-03.webp",
-          "alt": "Why Interconnectedness Matters"
+          "body": "When information flows correctly, we avoid errors, build trust, and maintain alignment\nacross all public‑facing channels. Interconnectedness ensures:\n- Consistent messaging\n- Accurate event listings\n- Stronger partnerships\n- Better donor confidence\n- Clear internal communication",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-03.webp"
         },
         {
-          "id": "s04",
-          "type": "image",
-          "title": "Overview of the Six-Lane Operational System",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-04.webp",
-          "alt": "Overview of the Six-Lane Operational System"
+          "id": "m1l4",
+          "title": "Overview of the Six‑Lane Operational System",
+          "body": "The Ascendtials ecosystem is built on six lanes:\n1. Programs\n2. Events\n3. Publishing\n4. PR\n5. Business Development\n6. Fundraising\nEach lane has a distinct role but relies on validated information from Programs.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-04.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- What makes Ascendtials unique\n- How our programs, events, and storytelling work together\n- Why interconnectedness matters\n- Overview of the six‑lane operational system",
+      "quizSource": "##QUIZ## Quiz:\nIdentify which lane handles which responsibility."
     },
     {
       "id": "m2",
-      "title": "Module 2 — The Six-Lane System Explained",
-      "slides": [
+      "title": "The Six‑Lane System Explained",
+      "lessons": [
         {
-          "id": "s05",
-          "type": "image",
-          "title": "Lane 1: Program Team Lead",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-05.webp",
-          "alt": "Lane 1: Program Team Lead"
+          "id": "m2l1",
+          "title": "Lane 1 — Program Team Lead (Data Owner & Validator)",
+          "body": "Programs create the curriculum, event details, descriptions, themes, and learning\noutcomes. The Program Lead validates all information before it moves to any other\nlane. No public‑facing content is created without Program validation.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-05.webp"
         },
         {
-          "id": "s06",
-          "type": "image",
-          "title": "Lane 2: Event Coordinator",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-06.webp",
-          "alt": "Lane 2: Event Coordinator"
+          "id": "m2l2",
+          "title": "Lane 2 — Event Coordinator (Execution & Logistics)",
+          "body": "Events take validated program information and turn it into operational reality. This\nincludes:\n- Scheduling\n- Vendor coordination\n- Site logistics\n- Permitting\n- Staff assignments\n- Market operations",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-06.webp"
         },
         {
-          "id": "s07",
-          "type": "image",
-          "title": "Lane 3: Publishing Lead",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-07.webp",
-          "alt": "Lane 3: Publishing Lead"
+          "id": "m2l3",
+          "title": "Lane 3 — Publishing Lead (Public‑Facing Accuracy)",
+          "body": "Publishing ensures all validated information is correctly displayed on:\n- Website pages\n- Eventbrite\n- TinyURLs\n- QR codes\n- Monthly Event Link File\nPublishing is responsible for accuracy and consistency.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-07.webp"
         },
         {
-          "id": "s08",
-          "type": "image",
-          "title": "Lane 4: PR Assistant",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-08.webp",
-          "alt": "Lane 4: PR Assistant"
+          "id": "m2l4",
+          "title": "Lane 4 — PR Assistant (Community Messaging & Outreach)",
+          "body": "PR communicates events and programs to the public through:\n- Social media\n- Newsletters\n- Press releases\n- Community outreach\nPR uses only validated and published information.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-08.webp"
         },
         {
-          "id": "s09",
-          "type": "image",
-          "title": "Lane 5: Business Development",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-09.webp",
-          "alt": "Lane 5: Business Development"
+          "id": "m2l5",
+          "title": "Lane 5 — Business Development (Partnerships & Revenue)",
+          "body": "BD uses validated program and event information to:\n- Build partnerships\n- Negotiate collaborations\n- Create sponsorship opportunities\n- Support vendor recruitment",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-09.webp"
         },
         {
-          "id": "s10",
-          "type": "image",
-          "title": "Lane 6: Fundraising",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-10.webp",
-          "alt": "Lane 6: Fundraising"
+          "id": "m2l6",
+          "title": "Lane 6 — Fundraising (Donors & Grants)",
+          "body": "Fundraising uses validated data to:\n- Write grants\n- Engage donors\n- Report outcomes\n- Build fundraising campaigns\n- Support fellowships and youth programs",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-10.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- Lane 1: Program Team Lead (Data Owner & Validator)\n- Lane 2: Event Coordinator (Execution & Logistics)\n- Lane 3: Publishing Lead (Public‑Facing Accuracy)\n- Lane 4: PR Assistant (Community Messaging & Outreach)\n- Lane 5: Business Development (Partnerships & Revenue)\n- Lane 6: Fundraising (Donors & Grants)\nActivity:\nMatch each lane to its responsibilities."
     },
     {
       "id": "m3",
-      "title": "Module 3 — The Master Event Calendar",
-      "slides": [
+      "title": "The Master Event Calendar",
+      "lessons": [
         {
-          "id": "s11",
-          "type": "image",
+          "id": "m3l1",
           "title": "What the Master Event Calendar Is",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-11.webp",
-          "alt": "What the Master Event Calendar Is"
+          "body": "The Master Event Calendar is the single source of truth for all Ascendtials events. It\ncontains:\n- Dates\n- Times\n- Locations\n- Program descriptions\n- Event types\n- Links\n- QR codes",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-11.webp"
         },
         {
-          "id": "s12",
-          "type": "image",
+          "id": "m3l2",
           "title": "How It Powers the Entire Organization",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-12.webp",
-          "alt": "How It Powers the Entire Organization"
+          "body": "Every lane uses the Master Event Calendar to:\n- Publish events\n- Promote events\n- Build partnerships\n- Write grants\n- Coordinate staff\n- Track deliverables",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-12.webp"
         },
         {
-          "id": "s13",
-          "type": "image",
+          "id": "m3l3",
           "title": "How the Monthly Event Link File Is Generated",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-13.webp",
-          "alt": "How the Monthly Event Link File Is Generated"
+          "body": "Publishing pulls validated events from the Master Calendar and creates:\n- Monthly Event Link File\n- TinyURLs\n\n- QR codes\n- Eventbrite listings",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-13.webp"
         },
         {
-          "id": "s14",
-          "type": "image",
+          "id": "m3l4",
           "title": "Why Validation Is Essential",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-14.webp",
-          "alt": "Why Validation Is Essential"
+          "body": "If the Program Lead does not validate the information:\n- Publishing cannot post\n- PR cannot promote\n- BD cannot pitch\n- Fundraising cannot write grants\n- Events cannot operate",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-14.webp"
         },
         {
-          "id": "s15",
-          "type": "image",
+          "id": "m3l5",
           "title": "How Cleanup Events Fit Into the System",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-15.webp",
-          "alt": "How Cleanup Events Fit Into the System"
+          "body": "Cleanup events follow the same validation and publishing process. They also require:\n- Environmental data tracking\n- Community engagement reporting\n- Partnership alignment",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-15.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- What the Master Event Calendar is\n- How it powers the entire organization\n- How the Monthly Event Link File is generated\n- Why validation is essential\n- How cleanup events fit into the system",
+      "quizSource": "##QUIZ## Quiz:\nWhich teams use the Monthly Event Link File and why?\n---"
     },
     {
       "id": "m4",
-      "title": "Module 4 — Event Data Flow: From Idea to Public Launch",
-      "slides": [
+      "title": "Event Data Flow: From Idea to Public Launch",
+      "lessons": [
         {
-          "id": "s16",
-          "type": "image",
+          "id": "m4l1",
           "title": "How Event Details Move Through the Lanes",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-16.webp",
-          "alt": "How Event Details Move Through the Lanes"
+          "body": "Flow:\n1. Programs create and validate\n2. Events operationalize\n3. Publishing posts\n4. PR promotes\n5. BD builds partnerships\n6. Fundraising writes grants and donor materials",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-16.webp"
         },
         {
-          "id": "s17",
-          "type": "image",
+          "id": "m4l2",
           "title": "How Business Development & Fundraising Plug In",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-17.webp",
-          "alt": "How Business Development & Fundraising Plug In"
+          "body": "BD uses validated event details to:\n- Pitch partners\n- Recruit vendors\n- Secure sponsorships\n\nFundraising uses validated event details to:\n- Write grants\n- Report outcomes\n- Engage donors",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-17.webp"
         },
         {
-          "id": "s18",
-          "type": "image",
-          "title": "How Eventbrite, TinyURLs & QR Codes Are Created",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-18.webp",
-          "alt": "How Eventbrite, TinyURLs & QR Codes Are Created"
+          "id": "m4l3",
+          "title": "How Eventbrite, tinyURLs & QR Codes Are Created",
+          "body": "Publishing creates:\n- Eventbrite listings\n- TinyURLs\n- QR codes\n- Website pages\nAll based on validated program information.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-18.webp"
         },
         {
-          "id": "s19",
-          "type": "image",
+          "id": "m4l4",
           "title": "How Website Pages Are Updated",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-19.webp",
-          "alt": "How Website Pages Are Updated"
+          "body": "Publishing updates:\n- Program pages\n- Event pages\n- Fellowship pages\n- Youth workforce pages",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-19.webp"
         },
         {
-          "id": "s20",
-          "type": "image",
+          "id": "m4l5",
           "title": "How the Program Team Lead Validates Everything",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-20.webp",
-          "alt": "How the Program Team Lead Validates Everything"
+          "body": "The Program Lead ensures:\n- Accuracy\n- Alignment\n- Clarity\n- Consistency\n- Mission fit\nNothing moves forward without validation.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-20.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- How event details move from Programs → Events → Publishing → PR\n- How Business Development and Fundraising plug in\n- How Eventbrite, tinyURLs, and QR codes are created\n- How website pages are updated\n- How the Program Team Lead validates everything\nDiagram:\nA visual flowchart showing the six‑lane system.\nActivity:\nWalk through a sample event from start to finish."
     },
     {
       "id": "m5",
-      "title": "Module 5 — Public-Facing Accuracy & Community Trust",
-      "slides": [
+      "title": "Public‑Facing Accuracy & Community Trust",
+      "lessons": [
         {
-          "id": "s21",
-          "type": "image",
+          "id": "m5l1",
           "title": "Why Accuracy Matters",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-21.webp",
-          "alt": "Why Accuracy Matters"
+          "body": "Accurate information builds:\n- Community trust\n- Donor confidence\n- Partner reliability\n- Organizational credibility",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-21.webp"
         },
         {
-          "id": "s22",
-          "type": "image",
+          "id": "m5l2",
           "title": "How Errors Affect Donors, Partners & Community",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-22.webp",
-          "alt": "How Errors Affect Donors, Partners & Community"
+          "body": "Errors can cause:\n- Confusion\n- Loss of trust\n- Missed opportunities\n- Grant misalignment\n- Poor attendance",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-22.webp"
         },
         {
-          "id": "s23",
-          "type": "image",
+          "id": "m5l3",
           "title": "How Publishing & PR Ensure Alignment",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-23.webp",
-          "alt": "How Publishing & PR Ensure Alignment"
+          "body": "Publishing ensures accuracy. PR ensures messaging. Together they maintain public\ntrust.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-23.webp"
         },
         {
-          "id": "s24",
-          "type": "image",
+          "id": "m5l4",
           "title": "How BD & Fundraising Rely on Validated Data",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-24.webp",
-          "alt": "How BD & Fundraising Rely on Validated Data"
+          "body": "BD needs accurate information to pitch partners. Fundraising needs accurate\ninformation to write grants.",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-24.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- Why accuracy matters\n- How errors affect donors, partners, and community trust\n- How Publishing and PR ensure alignment\n- How Business Development and Fundraising rely on validated data",
+      "quizSource": "##QUIZ## Quiz:\nIdentify which lane must be consulted before public messaging goes out."
     },
     {
       "id": "m6",
-      "title": "Module 6 — Environmental Cleanup Events",
-      "slides": [
+      "title": "Environmental Cleanup Events",
+      "lessons": [
         {
-          "id": "s25",
-          "type": "image",
+          "id": "m6l1",
           "title": "How Cleanup Events Move Through the System",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-25.webp",
-          "alt": "How Cleanup Events Move Through the System"
+          "body": "Cleanup events follow the same six‑lane flow:\n- Programs validate\n- Events coordinate\n- Publishing posts\n- PR promotes\n- BD builds partnerships\n- Fundraising reports impact",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-25.webp"
         },
         {
-          "id": "s26",
-          "type": "image",
+          "id": "m6l2",
           "title": "Special Responsibilities for Events, PR & Programs",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-26.webp",
-          "alt": "Special Responsibilities for Events, PR & Programs"
+          "body": "Events: logistics, supplies, safety PR: community outreach Programs: curriculum\nalignment",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-26.webp"
         },
         {
-          "id": "s27",
-          "type": "image",
-          "title": "How Cleanup Events Support Funding & Partnerships",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-27.webp",
-          "alt": "How Cleanup Events Support Funding & Partnerships"
+          "id": "m6l3",
+          "title": "How Cleanup Events Support Fundraising & Partnerships",
+          "body": "Cleanup events generate:\n- Environmental data\n- Community engagement metrics\n- Partnership opportunities\n- Grant alignment",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-27.webp"
         },
         {
-          "id": "s28",
-          "type": "image",
+          "id": "m6l4",
           "title": "How Data Is Captured & Reported",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-28.webp",
-          "alt": "How Data Is Captured & Reported"
+          "body": "Data includes:\n- Attendance\n- Trash collected\n- Volunteer hours\n- Environmental impact\n- Community engagement",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-28.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- How cleanup events move through the six‑lane system\n- Special responsibilities for Events, PR, and Programs\n- How cleanup events support fundraising and partnerships\n- How data is captured and reported\nActivity:\nReview a cleanup event and identify each lane’s role."
     },
     {
       "id": "m7",
-      "title": "Module 7 — Collaboration & Communication",
-      "slides": [
+      "title": "Collaboration & Communication",
+      "lessons": [
         {
-          "id": "s29",
-          "type": "image",
+          "id": "m7l1",
           "title": "How to Communicate Across Lanes",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-29.webp",
-          "alt": "How to Communicate Across Lanes"
+          "body": "Use:\n- Slack\n- Asana\n- Google Drive\n- Master Event Calendar",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-29.webp"
         },
         {
-          "id": "s30",
-          "type": "image",
+          "id": "m7l2",
           "title": "How to Escalate Issues",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-30.webp",
-          "alt": "How to Escalate Issues"
+          "body": "Escalate to:\n- Program Lead (validation issues)\n- Events Lead (logistics issues)\n- Publishing Lead (accuracy issues)\n- PR Lead (messaging issues)",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-30.webp"
         },
         {
-          "id": "s31",
-          "type": "image",
+          "id": "m7l3",
           "title": "How to Request Updates or Corrections",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-31.webp",
-          "alt": "How to Request Updates or Corrections"
+          "body": "Always request corrections through:\n- Program Lead → Publishing → PR",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-31.webp"
         },
         {
-          "id": "s32",
-          "type": "image",
+          "id": "m7l4",
           "title": "How to Use Slack, Asana & Google Drive Effectively",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-32.webp",
-          "alt": "How to Use Slack, Asana & Google Drive Effectively"
+          "body": "Slack: communication Asana: tasks Drive: documents Calendar: events",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-32.webp"
         }
-      ]
+      ],
+      "overview": "Lessons:\n- How to communicate across lanes\n- How to escalate issues\n\n- How to request updates or corrections\n- How to use Slack, Asana, and Google Drive effectively",
+      "quizSource": "##QUIZ## Quiz:\nScenario‑based questions about cross‑team communication."
     },
     {
       "id": "m8",
-      "title": "Module 8 — Final Assessment & Certification",
-      "slides": [
+      "title": "Final Assessment & Certification",
+      "lessons": [
         {
-          "id": "s33",
-          "type": "image",
+          "id": "m8l1",
           "title": "Final Review",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-33.webp",
-          "alt": "Final Review"
+          "body": "Review:\n- Six lanes\n- Data flow\n- Validation\n- Publishing\n- PR\n- BD\n- Fundraising\n- Cleanup events\n- Collaboration",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-33.webp"
         },
         {
-          "id": "s34",
-          "type": "image",
+          "id": "m8l2",
           "title": "Final Quiz",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-34.webp",
-          "alt": "Final Quiz"
+          "body": "20 questions covering:\n- Roles\n- Responsibilities\n- Data flow\n- Validation\n- Public accuracy\n- Partnerships\n- Fundraising",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-34.webp"
         },
         {
-          "id": "s35",
-          "type": "image",
+          "id": "m8l3",
           "title": "Certification",
-          "src": "/courses/operational-ecosystem-foundations/slides/slide-35.webp",
-          "alt": "Certification"
+          "body": "Upon passing: Operational Ecosystem Foundations Certified",
+          "slide": "/courses/operational-ecosystem-foundations/slides/slide-35.webp"
         }
-      ]
+      ],
+      "quizSource": "##QUIZ## Final Quiz:\n20 questions covering the full ecosystem.\nCertificate:\nOperational Ecosystem Foundations Certified\n--Why This Course Works\nThis course:\n- Shows every teammate the big picture\n- Reduces errors and miscommunication\n- Creates shared language and expectations\n- Makes onboarding smoother\n- Reinforces your systems‑based leadership style\n- Ensures every lane knows how to support the others\nIt becomes the central training that ties all our SOPs together.\n---"
     }
-  ]
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "draft": true,
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "How many lanes are in the ASCENDtials operational system?",
+        "options": [
+          "Five",
+          "Eight",
+          "Six",
+          "Four"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which lane is the Data Owner & Validator?",
+        "options": [
+          "Event Coordinator",
+          "Program Team Lead",
+          "Fundraising",
+          "PR Assistant"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Who validates information before it moves to any other lane?",
+        "options": [
+          "The Event Coordinator",
+          "The PR Assistant",
+          "The Program Lead",
+          "Business Development"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "The Event Coordinator is responsible for:",
+        "options": [
+          "Social media posts",
+          "Execution and logistics, such as scheduling, vendors, and permitting",
+          "Donor engagement",
+          "Writing grants"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which lane makes sure validated information is displayed correctly on the website, Eventbrite, TinyURLs, and QR codes?",
+        "options": [
+          "Publishing",
+          "Programs",
+          "PR",
+          "Fundraising"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "PR communicates with the public through:",
+        "options": [
+          "Budgets",
+          "Social media, newsletters, press releases, and community outreach",
+          "Vendor contracts",
+          "Permits"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "PR uses:",
+        "options": [
+          "Unconfirmed details",
+          "Draft ideas",
+          "Only validated and published information",
+          "Unverified partner information"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Business Development uses validated information to:",
+        "options": [
+          "Issue permits",
+          "Write press releases",
+          "Build partnerships, create sponsorships, and recruit vendors",
+          "Validate curriculum"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Fundraising uses validated data to:",
+        "options": [
+          "Design QR codes",
+          "Schedule staff",
+          "Write grants, engage donors, and report outcomes",
+          "Set up booths"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "The single source of truth for all ASCENDtials events is:",
+        "options": [
+          "Eventbrite",
+          "Slack",
+          "Instagram",
+          "The Master Event Calendar"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Who creates the Monthly Event Link File?",
+        "options": [
+          "Fundraising",
+          "Publishing",
+          "Events",
+          "PR"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "If the Program Lead has not validated the information:",
+        "options": [
+          "Fundraising publishes it",
+          "Everyone proceeds as planned",
+          "Only PR may post",
+          "Publishing cannot post and PR cannot promote"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is the correct order of the event data flow?",
+        "options": [
+          "Events → PR → Programs → Publishing",
+          "Programs → Events → Publishing → PR",
+          "Publishing → Programs → PR → Events",
+          "PR → Publishing → Events → Programs"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Cleanup events follow:",
+        "options": [
+          "No process",
+          "Only the Events process",
+          "The same validation and publishing process",
+          "Only PR's process"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Data captured from cleanup events includes:",
+        "options": [
+          "Ad spending",
+          "Vendor fees",
+          "Attendance, trash collected, and volunteer hours",
+          "Payroll"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Errors in public information can cause:",
+        "options": [
+          "Loss of trust and poor attendance",
+          "Better grant alignment",
+          "Stronger donor confidence",
+          "No effect"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Corrections should be requested through:",
+        "options": [
+          "Program Lead → Publishing → PR",
+          "Events → Business Development",
+          "Directly on social media",
+          "PR → Fundraising"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Validation issues are escalated to:",
+        "options": [
+          "The PR Lead",
+          "The Publishing Lead",
+          "The Events Lead",
+          "The Program Lead"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Asana is used for:",
+        "options": [
+          "Tasks",
+          "Documents",
+          "Team chat",
+          "The events calendar"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "After passing the course, teammates are:",
+        "options": [
+          "Volunteer Certified",
+          "Operational Ecosystem Foundations Certified",
+          "Vendor Certified",
+          "Grant Assistant Certified"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
 }

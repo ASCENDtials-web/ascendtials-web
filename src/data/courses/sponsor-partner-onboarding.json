@@ -1,0 +1,172 @@
+{
+  "id": "sponsor-partner-onboarding",
+  "title": "Sponsor & Partner Onboarding",
+  "description": "A brief orientation to ASCENDtials/MDBA collaboration for sponsors and partners.",
+  "audience": "Sponsors and partners",
+  "track": "Sponsors & Partners",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "SPONSOR__PARTNER_ONBOARDING_COURSE.pdf",
+  "overview": "SPONSOR & PARTNER ONBOARDING\nCOURSE\nA Brief Orientation to ASCENDtials/MDBA Collaboration",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome & Mission",
+      "lessons": [],
+      "overview": "Alignment\nOverview\nASCENDtials and MDBA partner with organizations, businesses, and community leaders who\nshare our commitment to:\n\n- Environmental stewardship\n- Cultural education\n- Community empowerment\n- Youth development\n- Food access\n- Economic opportunity\n\nWhat Sponsors & Partners Gain\n\n- Visibility at community events\n- Access to diverse audiences\n- Opportunities to support youth and families\n- Alignment with a mission‑driven nonprofit\n- Participation in monthly markets, star parties, and community offerings\n\nWhat We Ask of You\n\n- Shared values\n- Clear communication\n- Timely coordination\n- Commitment to community impact"
+    },
+    {
+      "id": "m2",
+      "title": "Understanding Our",
+      "lessons": [],
+      "overview": "Programs & Events\nOverview\nASCENDtials/MDBA hosts a range of programs where sponsors and partners can engage:\n\n1. Community Markets\n\n- Vendor engagement\n- Youth entrepreneurship\n- Food access\n- Cultural programming\n\n2. Night Sky Star Parties & Camps\n- Environmental education\n- Kemetic sky study\n- Family engagement\n\n3. Youth Programs\n- Mini Earthkeepers\n- Service‑learning\n- Leadership development\n\n4. Community Offerings\n- Clothing/book/plant swaps\n- Workshops\n- Cultural events\n\nYour Role\n\n- Provide support (financial, in‑kind, or programmatic)\n- Participate in events\n- Share resources or expertise\n- Amplify community impact"
+    },
+    {
+      "id": "m3",
+      "title": "Partnership Expectations & Communication",
+      "lessons": [],
+      "overview": "Overview\nStrong partnerships rely on clarity, consistency, and shared accountability.\n\nCommunication Standards\n\n- Respond within 48 hours\n- Use the designated point of contact\n- Confirm participation at least 7 days before events\n- Share promotional materials early\n\nWhat You Can Expect From Us\n\n- Clear timelines\n- Event details\n- Marketing support\n- On‑site coordination\n- Post‑event reporting (if applicable)\n\nWhat We Expect From You\n\n- Accurate branding materials\n- Timely deliverables\n- Clear expectations\n- Respect for community guidelines"
+    },
+    {
+      "id": "m4",
+      "title": "Sponsorship Levels & Benefits",
+      "lessons": [],
+      "overview": "Overview\nSponsorships help sustain ASCENDtials/MDBA programs and expand community impact.\n\nSponsorship Types\n1. Event Sponsorship\n\n- Logo placement\n- Booth space\n- Social media recognition\n2. Program Sponsorship\n- Support for youth programs\n- Naming opportunities\n- Quarterly impact reports\n3. In‑Kind Sponsorship\n\n- Supplies\n- Equipment\n- Services\n- Food donations\n\nPartner Benefits\n\n- Visibility\n- Community goodwill\n- Tax‑deductible contributions\n- Alignment with environmental and cultural education"
+    },
+    {
+      "id": "m5",
+      "title": "Event Participation & On‑Site Expectations",
+      "lessons": [],
+      "overview": "Overview\nWhether you’re sponsoring or partnering at a market, star party, or community event, these\nexpectations ensure smooth operations.\n\nArrival & Setup\n- Arrive 1 hour before event start\n- Check in with the ASCENDtials/MDBA team\n- Follow site layout instructions\n\nDuring the Event\n- Engage respectfully with community members\n- Follow safety guidelines\n\n- Maintain a clean, welcoming space\n- Use approved branding only\n\nBreakdown\n- Pack up only after event concludes\n- Leave no trace\n- Check out with the team lead"
+    },
+    {
+      "id": "m6",
+      "title": "Branding, Marketing & Storytelling",
+      "lessons": [],
+      "overview": "Overview\nWe amplify our partners and sponsors through shared storytelling.\n\nWhat We Provide\n\n- Social media highlights\n- Newsletter features\n- Website placement\n- Event signage\n\nWhat We Need From You\n\n- High‑resolution logo\n- Approved brand language\n- Any required disclaimers\n- Social media handles\n\nCo‑Branding Guidelines\n\n- Use approved ASCENDtials/MDBA logos\n- Do not alter colors or proportions\n- Tag us in posts\n- Share event photos when possible"
+    },
+    {
+      "id": "m7",
+      "title": "Compliance, Agreements & Next Steps",
+      "lessons": [],
+      "overview": "Overview\nTo finalize your partnership or sponsorship, we complete a brief compliance process.\n\nRequired Steps\n\n- Sign the Sponsorship or Partnership Agreement\n- Provide W‑9 (if applicable)\n- Submit logo and brand assets\n- Confirm event or program participation\n- Provide point‑of‑contact information\n\nOptional Add‑Ons\n\n- Multi‑event sponsorship\n- Annual partnership\n- Youth program support\n- In‑kind donation agreements\n\nFinal Step\nYou will receive:\n\n- A welcome email\n- Your partnership packet\n- Event calendar\n- Contact information for your ASCENDtials/MDBA liaison\n\nCOURSE COMPLETE\nThank you for partnering with ASCENDtials/MDBA to uplift our\ncommunities.\n\nthe sponsor/partner onboarding content you provided. It follows the same structure and tone as\nyour other modules so your full course stays consistent.\n\n🌟 SPONSOR & PARTNER ONBOARDING\n— LMS QUIZ"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "What core values must sponsors and partners share with ASCENDtials/MDBA?",
+        "options": [
+          "Sales growth and branding",
+          "Environmental stewardship, cultural education, community empowerment, youth development",
+          "Only food access",
+          "Only economic opportunity"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What do sponsors and partners gain by working with ASCENDtials/MDBA?",
+        "options": [
+          "Free vendor booths",
+          "Visibility, access to diverse audiences, and mission‑aligned engagement",
+          "Guaranteed sales",
+          "Exclusive marketing rights"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which programs offer engagement opportunities for sponsors and partners?",
+        "options": [
+          "Only markets",
+          "Only youth programs",
+          "Markets, star parties, youth programs, and community offerings",
+          "Only workshops"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is one key expectation for communication?",
+        "options": [
+          "Respond within 48 hours",
+          "Respond within 2 weeks",
+          "Only respond if attending",
+          "No communication required"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What can sponsors and partners expect from ASCENDtials/MDBA?",
+        "options": [
+          "Free advertising",
+          "Clear timelines, event details, marketing support, and on‑site coordination",
+          "Unlimited booth space",
+          "Guaranteed funding"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which sponsorship type includes logo placement and booth space?",
+        "options": [
+          "In‑kind sponsorship",
+          "Program sponsorship",
+          "Event sponsorship",
+          "Volunteer sponsorship"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is required during event arrival and setup?",
+        "options": [
+          "Arrive whenever convenient",
+          "Arrive 1 hour early and check in with the team",
+          "Skip check‑in",
+          "Set up after the event starts"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What branding materials must sponsors and partners provide?",
+        "options": [
+          "Only their website",
+          "High‑resolution logo, approved brand language, disclaimers, and social media handles",
+          "Only their social media",
+          "No branding materials"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What co‑branding guideline must partners follow?",
+        "options": [
+          "Alter ASCENDtials/MDBA logos as needed",
+          "Use approved logos without changing colors or proportions",
+          "Use any logo they prefer",
+          "Skip tagging ASCENDtials/MDBA"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "What is required to finalize a partnership or sponsorship?",
+        "options": [
+          "Only attending an event",
+          "Signing the agreement, providing W‑9 (if needed), submitting brand assets, confirming participation",
+          "Only sending a logo",
+          "Only providing a point of contact"
+        ],
+        "answerIndex": 1
+      }
+    ]
+  }
+}

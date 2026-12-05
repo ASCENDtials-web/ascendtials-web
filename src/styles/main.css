@@ -12,3 +12,23 @@
 @import "./components/flyers.css";
 @import "./components/calendar.css";
 @import "./components/course.css";
+@import "./components/course-library.css";
+@import "./components/certificate.css";
+
+/* Local fallbacks sized to match the web fonts (measured in Chrome), so text barely moves when they load. */
+@font-face {
+  font-family: "Cormorant Fallback";
+  src: local("Georgia");
+  size-adjust: 76.6%;
+  ascent-override: 120%;
+  descent-override: 38%;
+  line-gap-override: 0%;
+}
+@font-face {
+  font-family: "Source Sans Fallback";
+  src: local("Arial"), local("Helvetica Neue"), local("Arimo"), local("Liberation Sans");
+  size-adjust: 93%;
+  ascent-override: 110%;
+  descent-override: 43%;
+  line-gap-override: 0%;
+}

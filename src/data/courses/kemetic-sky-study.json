@@ -1,0 +1,282 @@
+{
+  "id": "kemetic-sky-study",
+  "title": "21-Day Kemetic Sky Study",
+  "description": "For Night Sky Star Party participants and Night Sky Camp self-study. A 21-day course in three 7-day phases: Orientation to the Sky & Kemetic Cosmology; Constellations, Bright Stars & Seasonal Markers; and Moon Cycles, Ritual Timing & Monthly Sky Practice.",
+  "audience": "Night Sky Star Party participants and Night Sky Camp self-study",
+  "track": "Learning",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "estimatedTime": "21 days",
+  "certificate": "Completion certificate (optional)",
+  "price": "$21",
+  "passingScore": 80,
+  "status": "Ready (draft quizzes)",
+  "sourceDocument": "21_day_course.pdf",
+  "overview": "21‑DAY KEMETIC SKY STUDY COURSE\nFor Night Sky Star Party Participants & Night Sky Camp Self‑Study\nThis course is divided into three 7‑day phases:\n1. Phase 1 — Orientation to the Sky & Kemetic Cosmology\n2. Phase 2 — Constellations, Bright Stars & Seasonal Markers\n3. Phase 3 — Moon Cycles, Ritual Timing & Monthly Sky Practice\n\nEXPANDED DAILY LESSONS &\nACTIVITIES\npractices.",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Phase 1 — Orientation to the Sky & Kemetic Cosmology (Days 1–7)",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "The Kemetic Sky Story",
+          "body": "- Learn the mythic structure: Nut (sky), Geb (earth), Shu (air)\n- Understand the sky as a living body\n- Reflection: What does “the sky as a mother” mean to you?"
+        },
+        {
+          "id": "m1l2",
+          "title": "Maat & Cosmic Order",
+          "body": "- Learn how Maat governs cycles, seasons, and celestial order\n- Activity: Identify where the Sun rises and sets from your home"
+        },
+        {
+          "id": "m1l3",
+          "title": "The Ecliptic",
+          "body": "- Learn the Sun’s path\n- Sketch the arc of the Sun at noon"
+        },
+        {
+          "id": "m1l4",
+          "title": "Your Sky Journal",
+          "body": "- Begin a nightly log\n- Record: time, direction, brightness, feelings"
+        },
+        {
+          "id": "m1l5",
+          "title": "Circumpolar Stars",
+          "body": "- Learn the “imperishable stars” (never setting)\n- Identify the Big Dipper or Cassiopeia depending on season"
+        },
+        {
+          "id": "m1l6",
+          "title": "Orientation Practice",
+          "body": "- Learn to find North using stars\n- Practice without a compass"
+        },
+        {
+          "id": "m1l7",
+          "title": "First Observation Night",
+          "body": "- 20‑minute outdoor session\n- Sketch what you see\n- Note: star density, clarity, movement"
+        }
+      ],
+      "overview": "Foundations of Kemetic Sky Knowledge"
+    },
+    {
+      "id": "m2",
+      "title": "Phase 2 — Constellations, Bright Stars & Seasonal Markers (Days 8–14)",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Orion (Sah)",
+          "body": "- Learn Kemetic associations with Osiris\n- Identify the belt stars"
+        },
+        {
+          "id": "m2l2",
+          "title": "Sirius (Sopdet)",
+          "body": "- Learn its role in the Nile flood calendar\n- Find Sirius using Orion’s belt"
+        },
+        {
+          "id": "m2l3",
+          "title": "Star Hopping",
+          "body": "- Learn to move from one star to another\n- Practice: Orion → Sirius → Procyon"
+        },
+        {
+          "id": "m2l4",
+          "title": "Seasonal Constellations",
+          "body": "- Identify what’s visible this month\n- Learn why constellations shift"
+        },
+        {
+          "id": "m2l5",
+          "title": "Heliacal Rising",
+          "body": "- Understand why ancient Kemet watched for first morning appearances\n- Reflection: What signals “new beginnings” for you?"
+        },
+        {
+          "id": "m2l6",
+          "title": "Star Colors",
+          "body": "- Learn blue = hot, red = cool\n- Identify Betelgeuse, Rigel, Vega"
+        },
+        {
+          "id": "m2l7",
+          "title": "Sketching the Sky",
+          "body": "- Draw your first constellation map\n- Label directions and star brightness"
+        }
+      ],
+      "overview": "Constellations, Bright Stars & Seasonal Markers"
+    },
+    {
+      "id": "m3",
+      "title": "Phase 3 — Moon Cycles, Ritual Timing & Monthly Sky Practice (Days 15–21)",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Moon Phases",
+          "body": "- Learn the 8 phases\n- Identify tonight’s phase"
+        },
+        {
+          "id": "m3l2",
+          "title": "Lunar Tracking",
+          "body": "- Track the Moon’s position over 3 nights\n- Note: altitude, direction, brightness"
+        },
+        {
+          "id": "m3l3",
+          "title": "Kemetic Lunar Festivals",
+          "body": "- Learn about the Festival of Djehuty, New Moon offerings, etc.\n- Reflection: What does renewal mean to you?"
+        },
+        {
+          "id": "m3l4",
+          "title": "Planet Visibility",
+          "body": "- Learn how to identify Venus (evening star), Jupiter (bright), Mars (red)"
+        },
+        {
+          "id": "m3l5",
+          "title": "Retrograde Motion",
+          "body": "- Understand why planets appear to move backward\n- Watch a short animation (optional)"
+        },
+        {
+          "id": "m3l6",
+          "title": "Build Your Monthly Sky Ritual",
+          "body": "- Choose: sunrise greeting, moon journaling, star meditation\n- Create a 10‑minute practice"
+        },
+        {
+          "id": "m3l7",
+          "title": "Create Your Kemetic Sky Map",
+          "body": "- Combine: stars, Moon, planets, directions\n- Bring this to the next Night Sky Star Party\n\n🌟 WHAT PARTICIPANTS RECEIVE\n\n- A 21‑day self‑study guide\n- A Kemetic Sky Journal template\n- A Monthly Sky Map worksheet\n- A Night Sky Star Party invitation\n- A Certificate of Completion (optional)"
+        }
+      ],
+      "overview": "Moon Cycles, Ritual Timing & Monthly Practice"
+    }
+  ],
+  "finalQuiz": {
+    "id": "final",
+    "draft": true,
+    "questions": [
+      {
+        "type": "multiple_choice",
+        "prompt": "In the Kemetic sky story, Nut represents:",
+        "options": [
+          "The sun",
+          "The sky",
+          "The air",
+          "The earth"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which pairing is correct?",
+        "options": [
+          "Nut – air",
+          "Geb – earth",
+          "Geb – sky",
+          "Shu – earth"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "The ecliptic is:",
+        "options": [
+          "A bright star",
+          "The Sun's path across the sky",
+          "A Moon phase",
+          "A constellation"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Circumpolar stars are known as the:",
+        "options": [
+          "Morning stars",
+          "Wandering stars",
+          "Falling stars",
+          "Imperishable stars"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Orion (Sah) is associated with:",
+        "options": [
+          "Osiris",
+          "Nut",
+          "Djehuty",
+          "Shu"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Sirius (Sopdet) was important in ancient Kemet because of its role in:",
+        "options": [
+          "Mountain navigation",
+          "Planting rice",
+          "The Nile flood calendar",
+          "Winter festivals"
+        ],
+        "answerIndex": 2
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "To find Sirius, you can follow:",
+        "options": [
+          "The Big Dipper's handle",
+          "The Moon",
+          "Cassiopeia",
+          "Orion's belt"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A blue star is:",
+        "options": [
+          "Cooler than a red star",
+          "Hotter than a red star",
+          "Not a star",
+          "The same temperature as a red star"
+        ],
+        "answerIndex": 1
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "How many Moon phases does the course teach?",
+        "options": [
+          "4",
+          "2",
+          "12",
+          "8"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "A heliacal rising is:",
+        "options": [
+          "A planet moving backward",
+          "A full Moon",
+          "An eclipse",
+          "A star's first appearance in the morning sky before sunrise"
+        ],
+        "answerIndex": 3
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Retrograde motion is when planets:",
+        "options": [
+          "Appear to move backward",
+          "Change color",
+          "Disappear completely",
+          "Stop moving"
+        ],
+        "answerIndex": 0
+      },
+      {
+        "type": "multiple_choice",
+        "prompt": "Which planet is known as the \"evening star\"?",
+        "options": [
+          "Saturn",
+          "Mars",
+          "Jupiter",
+          "Venus"
+        ],
+        "answerIndex": 3
+      }
+    ]
+  }
+}

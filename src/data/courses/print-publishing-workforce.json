@@ -1,0 +1,1532 @@
+{
+  "id": "print-publishing-workforce",
+  "title": "Print & Publishing House Workforce Development Program",
+  "description": "ASCENDtials Print & Publishing House Workforce Development Program. Two workshops per week (Tuesdays and Thursdays), 2 hours each, over 12 weeks.",
+  "audience": "Youth and workforce participants in the Print & Publishing House",
+  "track": "Workforce",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "workforce-development-onboarding",
+  "estimatedTime": "12 weeks (Tue & Thu, 2 hours each)",
+  "passingScore": 80,
+  "status": "Ready (draft quizzes)",
+  "sourceDocument": "ASCENDtials_Workforce_Development_Program___Artist_Syllabus_Publishing_Printing__Seasonal_Cycles.pdf",
+  "overview": "",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Foundations: Publishing, Cycles & Community Storytelling",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Lesson Content",
+          "body": "- Introduction to ASCENDtials’ mission, values, and cultural purpose\n- Overview of ASCENDtials’ Print & Publishing House\n- Why publishing matters in BIPOC communities\n- Understanding cultural cycles and seasonal rhythms\n- Introduction to print production: drafting, editing, layout, printing\n- Responsible storytelling: accuracy, cultural respect, community voice\n- How publishing supports empowerment and visibility\n- Hands‑on: Explore sample curriculum pages and community publications"
+        }
+      ],
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary purpose of ASCENDtials’ publishing house?",
+            "options": [
+              "Sell commercial products",
+              "Empower community storytelling and produce curriculum",
+              "Replace digital media",
+              "Promote only ASCENDtials events"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What guides ASCENDtials’ content themes?",
+            "options": [
+              "Random trends",
+              "Seasonal cycles and cultural rhythms",
+              "Social media algorithms",
+              "Staff preferences"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Responsible storytelling means:",
+            "options": [
+              "Posting frequently",
+              "Sharing narratives with cultural respect",
+              "Using trending hashtags",
+              "Avoiding community input"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A basic publishing workflow includes:",
+            "options": [
+              "Print → Draft → Edit",
+              "Draft → Edit → Layout → Print",
+              "Layout → Print → Draft",
+              "Edit → Print → Draft"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why are cultural cycles important?",
+            "options": [
+              "They determine printing costs",
+              "They guide timing and themes",
+              "They replace editing",
+              "They reduce workload"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is one role of the printshop?",
+            "options": [
+              "Selling merchandise",
+              "Producing curriculum and community publications",
+              "Managing events",
+              "Tracking volunteer hours"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Publishing supports community empowerment by:",
+            "options": [
+              "Limiting access",
+              "Amplifying community voices",
+              "Reducing collaboration",
+              "Avoiding cultural themes"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why must youth learn publishing?",
+            "options": [
+              "To compete with others",
+              "To build self‑sufficiency and leadership",
+              "To avoid collaboration",
+              "To replace digital media"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the first step in responsible publishing?",
+            "options": [
+              "Printing immediately",
+              "Understanding the community you serve",
+              "Designing graphics",
+              "Posting online"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Cultural storytelling must be:",
+            "options": [
+              "Trend‑based",
+              "Respectful and accurate",
+              "Minimal",
+              "Avoided  ---"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Mapping BIPOC Event Ecosystems & Seasonal Calendars",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Lesson Content",
+          "body": "- What is a community ecosystem?\n- Mapping BIPOC organizations, events, and cultural hubs\n- Understanding community calendars and seasonal cycles\n- Why overlapping events reduce impact\n- How synchronized publishing strengthens community visibility\n- Tools for coordination: shared calendars, communication chains\n- Hands‑on: Build a community ecosystem map"
+        }
+      ],
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Why map BIPOC organizations?",
+            "options": [
+              "To compete with them",
+              "To understand community rhythms",
+              "To replace their events",
+              "To avoid collaboration"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What reduces event impact?",
+            "options": [
+              "Shared promotion",
+              "Overlapping events",
+              "Seasonal themes",
+              "Early planning"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What tool supports synchronization?",
+            "options": [
+              "Random posting",
+              "Shared calendars",
+              "Private notes",
+              "Flyers only"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal calendars help with:",
+            "options": [
+              "Avoiding printing",
+              "Timing publications",
+              "Reducing collaboration",
+              "Eliminating events"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why avoid overlap?",
+            "options": [
+              "To reduce attendance",
+              "To maximize visibility",
+              "To limit partners",
+              "To shorten events"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A community rhythm is:",
+            "options": [
+              "A music playlist",
+              "Patterns of cultural events",
+              "A marketing slogan",
+              "A printing technique"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Ecosystem maps show:",
+            "options": [
+              "Competitors",
+              "Organizations and their events",
+              "Printing errors",
+              "Social media trends"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal alignment supports:",
+            "options": [
+              "Cultural respect",
+              "Faster printing",
+              "Avoiding collaboration",
+              "Reducing content"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who benefits from synchronized publishing?",
+            "options": [
+              "Only ASCENDtials",
+              "The entire BIPOC community",
+              "Only youth",
+              "Only sponsors"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Overlap reduces:",
+            "options": [
+              "Visibility",
+              "Collaboration",
+              "Stewardship",
+              "Seasonal themes  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Seasonal Themes in Publishing (Spring/Summer)",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "Lesson Content",
+          "body": "- Seasonal cycles as cultural teachers\n- Spring themes: renewal, growth, planting, emergence\n- Summer themes: water, land, abundance, ancestors\n- How seasonal themes shape tone, color, and storytelling\n- Designing seasonal curriculum pages and publications\n- Cultural symbolism and respectful use\n- Hands‑on: Create a seasonal theme mood board"
+        }
+      ],
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Spring themes include:",
+            "options": [
+              "Dormancy",
+              "Renewal and growth",
+              "Harvest",
+              "Rest"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Summer themes include:",
+            "options": [
+              "Ice",
+              "Water and land",
+              "Snow",
+              "Dormancy"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal themes help:",
+            "options": [
+              "Align content with cultural rhythms",
+              "Replace editing",
+              "Reduce printing",
+              "Avoid collaboration"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A seasonal palette is:",
+            "options": [
+              "A random color set",
+              "Colors inspired by nature cycles",
+              "A digital filter",
+              "A printing error"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal themes must be:",
+            "options": [
+              "Trend‑based",
+              "Respectful",
+              "Random",
+              "Avoided"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal storytelling includes:",
+            "options": [
+              "Cultural symbols",
+              "Random images",
+              "Only text",
+              "No visuals"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why include ancestors?",
+            "options": [
+              "For decoration",
+              "To honor cultural continuity",
+              "To replace content",
+              "To shorten publications"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal themes support:",
+            "options": [
+              "Cultural alignment",
+              "Faster printing",
+              "Avoiding collaboration",
+              "Reducing content"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal publications must:",
+            "options": [
+              "Ignore cycles",
+              "Reflect nature rhythms",
+              "Avoid cultural themes",
+              "Use random colors"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal cycles teach:",
+            "options": [
+              "Timing and meaning",
+              "Printing errors",
+              "Marketing trends",
+              "Social media algorithms  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Land & Water Stewardship in Print Media",
+      "lessons": [
+        {
+          "id": "m4l1",
+          "title": "Lesson Content",
+          "body": "- Environmental justice and cultural ecology\n- Land as a teacher: grounding, cycles, responsibility\n- Water as a teacher: flow, renewal, connection\n- Integrating stewardship into curriculum and publications\n- Designing nature‑centered content\n- Respectful representation of natural elements\n- Hands‑on: Draft a stewardship‑themed page or flyer"
+        }
+      ],
+      "quiz": {
+        "id": "q4",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Stewardship means:",
+            "options": [
+              "Ignoring nature",
+              "Caring for land and water",
+              "Avoiding environmental topics",
+              "Reducing content"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why include stewardship?",
+            "options": [
+              "It reinforces environmental values",
+              "It replaces editing",
+              "It shortens publications",
+              "It avoids collaboration"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Environmental justice is:",
+            "options": [
+              "A printing technique",
+              "Fair treatment in environmental decisions",
+              "A marketing slogan",
+              "A seasonal theme"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Land teaches:",
+            "options": [
+              "Random trends",
+              "Cycles and grounding",
+              "Printing errors",
+              "Social media strategy"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Water teaches:",
+            "options": [
+              "Dormancy",
+              "Flow and renewal",
+              "Competition",
+              "Avoidance"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Stewardship content must be:",
+            "options": [
+              "Trend‑based",
+              "Respectful",
+              "Avoided",
+              "Minimal"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Ecological storytelling includes:",
+            "options": [
+              "Nature‑rooted narratives",
+              "Random images",
+              "Only text",
+              "No visuals"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Ecology supports:",
+            "options": [
+              "Cultural education",
+              "Printing errors",
+              "Avoiding collaboration",
+              "Reducing content"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Stewardship publications are:",
+            "options": [
+              "Nature‑centered",
+              "Trend‑based",
+              "Random",
+              "Avoided"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Stewardship supports:",
+            "options": [
+              "Cultural resilience",
+              "Competition",
+              "Avoidance",
+              "Trend‑following  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Self‑Sufficiency in Publishing & Production",
+      "lessons": [
+        {
+          "id": "m5l1",
+          "title": "Lesson Content",
+          "body": "- Independent publishing workflow\n- Editing fundamentals: clarity, accuracy, cultural respect\n- Layout fundamentals: spacing, hierarchy, readability\n- Production calendars and planning\n- Youth leadership in printshop operations\n- Building confidence in creative decision‑making\n- Hands‑on: Create a mini production calendar"
+        }
+      ],
+      "quiz": {
+        "id": "q5",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Self‑sufficiency means:",
+            "options": [
+              "Relying on others",
+              "Producing content independently",
+              "Avoiding collaboration",
+              "Reducing content"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A production calendar is:",
+            "options": [
+              "A random schedule",
+              "A timeline for publishing tasks",
+              "A marketing plan",
+              "A printing error log"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Layout involves:",
+            "options": [
+              "Arranging text and images",
+              "Only printing",
+              "Only editing",
+              "Avoiding visuals"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Editing ensures:",
+            "options": [
+              "Accuracy",
+              "Randomness",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Youth leadership includes:",
+            "options": [
+              "Taking initiative",
+              "Avoiding tasks",
+              "Reducing content",
+              "Ignoring collaboration"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A print workflow is:",
+            "options": [
+              "Draft → Edit → Layout → Print",
+              "Print → Draft → Edit",
+              "Layout → Print → Draft",
+              "Edit → Print → Draft"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Production requires:",
+            "options": [
+              "Planning",
+              "Avoidance",
+              "Randomness",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Self‑sufficient publishers are:",
+            "options": [
+              "Confident",
+              "Avoidant",
+              "Random",
+              "Trend‑based"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Printshop roles include:",
+            "options": [
+              "Producing curriculum",
+              "Selling merchandise",
+              "Tracking volunteers",
+              "Managing events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Self‑sufficiency builds:",
+            "options": [
+              "Leadership",
+              "Competition",
+              "Avoidance",
+              "Trend‑following  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Community Collaboration & Shared Visibility",
+      "lessons": [
+        {
+          "id": "m6l1",
+          "title": "Lesson Content",
+          "body": "- What collaboration looks like in publishing\n- Featuring partners respectfully in printed materials\n- Shared storytelling: co‑authored narratives\n- Co‑promotion strategies that uplift everyone\n- Collective visibility vs. competition\n- Hands‑on: Draft a partner feature page"
+        }
+      ],
+      "quiz": {
+        "id": "q6",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Collaboration means:",
+            "options": [
+              "Working together",
+              "Competing",
+              "Avoiding others",
+              "Reducing content"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Shared visibility helps:",
+            "options": [
+              "Grow everyone’s audience",
+              "Reduce collaboration",
+              "Avoid community",
+              "Shorten events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Featuring partners requires:",
+            "options": [
+              "Respect",
+              "Avoidance",
+              "Randomness",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Co‑promotion means:",
+            "options": [
+              "Promoting each other’s events",
+              "Avoiding collaboration",
+              "Reducing content",
+              "Ignoring partners"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Collaboration supports:",
+            "options": [
+              "Collective empowerment",
+              "Competition",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Shared storytelling includes:",
+            "options": [
+              "Partner voices",
+              "Random images",
+              "Only text",
+              "No visuals"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Collaboration must be:",
+            "options": [
+              "Respectful",
+              "Avoidant",
+              "Random",
+              "Trend‑based"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Partner features highlight:",
+            "options": [
+              "Community contributions",
+              "Printing errors",
+              "Random trends",
+              "Avoidance"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why uplift partners?",
+            "options": [
+              "To honor community relationships",
+              "To compete",
+              "To reduce visibility",
+              "To avoid collaboration"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Collaboration builds:",
+            "options": [
+              "Community strength",
+              "Competition",
+              "Avoidance",
+              "Trend‑following  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Respectful Event Synchronization in Publishing",
+      "lessons": [
+        {
+          "id": "m7l1",
+          "title": "Lesson Content",
+          "body": "- Why event synchronization matters\n- Avoiding overlap to maximize community impact\n- Shared calendars as coordination tools\n- Communication chains for partner alignment\n- Designing coordinated promotional materials\n- Hands‑on: Build a synchronized event calendar"
+        }
+      ],
+      "quiz": {
+        "id": "q7",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Event synchronization means:",
+            "options": [
+              "Coordinating events",
+              "Overlapping events",
+              "Avoiding calendars",
+              "Reducing content"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why avoid overlap?",
+            "options": [
+              "To maximize attendance",
+              "To reduce visibility",
+              "To avoid collaboration",
+              "To shorten events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Shared calendars help:",
+            "options": [
+              "Keep partners aligned",
+              "Reduce collaboration",
+              "Avoid planning",
+              "Shorten events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Communication chains support:",
+            "options": [
+              "Coordination",
+              "Avoidance",
+              "Randomness",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Coordinated publications are:",
+            "options": [
+              "Aligned with partner events",
+              "Random",
+              "Avoidant",
+              "Trend‑based"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Synchronization supports:",
+            "options": [
+              "Community respect",
+              "Competition",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Overlap reduces:",
+            "options": [
+              "Visibility",
+              "Stewardship",
+              "Collaboration",
+              "Seasonal themes"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Synchronization requires:",
+            "options": [
+              "Planning",
+              "Avoidance",
+              "Randomness",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Respectful coordination honors:",
+            "options": [
+              "Community rhythms",
+              "Competition",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Synchronization benefits:",
+            "options": [
+              "The entire community",
+              "Only ASCENDtials",
+              "Only youth",
+              "Only sponsors  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "title": "Storytelling for Community Empowerment",
+      "lessons": [
+        {
+          "id": "m8l1",
+          "title": "Lesson Content",
+          "body": "- Narrative building fundamentals\n- Cultural storytelling: honoring ancestors, land, and community\n- Empowering voices through print\n- Designing educational publications\n- Mobilizing communities through storytelling\n- Hands‑on: Draft a one‑page community story"
+        }
+      ],
+      "quiz": {
+        "id": "q8",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Storytelling empowers by:",
+            "options": [
+              "Sharing community voices",
+              "Reducing content",
+              "Avoiding collaboration",
+              "Shortening events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Cultural storytelling must be:",
+            "options": [
+              "Respectful",
+              "Random",
+              "Avoidant",
+              "Trend‑based"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Narratives teach:",
+            "options": [
+              "Values and history",
+              "Printing errors",
+              "Random trends",
+              "Avoidance"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Empowerment means:",
+            "options": [
+              "Strengthening identity",
+              "Competition",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Publications mobilize by:",
+            "options": [
+              "Inspiring action",
+              "Reducing content",
+              "Avoiding collaboration",
+              "Shortening events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A narrative arc is:",
+            "options": [
+              "Story structure",
+              "A printing error",
+              "A random trend",
+              "A seasonal theme"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Storytelling supports:",
+            "options": [
+              "Cultural continuity",
+              "Competition",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Empowering content includes:",
+            "options": [
+              "Community voices",
+              "Random images",
+              "Only text",
+              "No visuals"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Why tell stories?",
+            "options": [
+              "To preserve culture",
+              "To compete",
+              "To reduce visibility",
+              "To avoid collaboration"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Storytelling must honor:",
+            "options": [
+              "Ancestors",
+              "Competition",
+              "Avoidance",
+              "Trend‑following  ---"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "title": "Visual Design & Cultural Aesthetics in Print",
+      "lessons": [
+        {
+          "id": "m9l1",
+          "title": "Lesson Content",
+          "body": "- Cultural color theory\n- Symbols and respectful use\n- Seasonal aesthetics in design\n- Layout design for curriculum and publications\n- Visual storytelling through images and symbols\n- Hands‑on: Create a culturally aligned layout mockup"
+        }
+      ],
+      "quiz": {
+        "id": "q9",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Cultural aesthetics include:",
+            "options": [
+              "Colors and symbols",
+              "Printing errors",
+              "Random trends",
+              "Avoidance"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Layout design means:",
+            "options": [
+              "Organizing text and images",
+              "Only printing",
+              "Only editing",
+              "Avoiding visuals"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal aesthetics reflect:",
+            "options": [
+              "Nature cycles",
+              "Random trends",
+              "Avoidance",
+              "Competition"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Symbols must be used:",
+            "options": [
+              "Respectfully",
+              "Randomly",
+              "Avoidantly",
+              "Trend‑based"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Using a symbol without knowing its meaning can:",
+            "options": [
+              "Strengthen communication",
+              "Cause misunderstanding or disrespect",
+              "Improve team morale",
+              "Make your work look more creative"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Before using a cultural symbol, the most respectful step is to:",
+            "options": [
+              "Assume it’s universally accepted",
+              "Use it because it looks appealing",
+              "Learn its meaning and significance",
+              "Change it to fit your personal style"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Symbols in professional settings should be used to:",
+            "options": [
+              "Confuse the audience",
+              "Support clarity and shared meaning",
+              "Replace all written communication",
+              "Express personal trends"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Misusing symbols can lead to:",
+            "options": [
+              "Stronger relationships",
+              "Cultural harm or offense",
+              "Increased trust",
+              "Better branding"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Respectful symbol use demonstrates:",
+            "options": [
+              "Cultural awareness",
+              "Indifference",
+              "Avoidance",
+              "Trend‑following"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A symbol’s meaning is shaped by:",
+            "options": [
+              "Personal preference",
+              "Cultural and historical context",
+              "Fashion trends",
+              "Random interpretation"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "title": "Publishing Analytics & Impact Tracking",
+      "lessons": [
+        {
+          "id": "m10l1",
+          "title": "Lesson Content",
+          "body": "- What analytics mean in publishing\n- Distribution tracking: where materials go\n- Readership analysis: who engages\n- Engagement metrics: what resonates\n- Evaluating impact across seasonal cycles\n- Improving future publications based on data\n- Hands‑on: Analyze a sample publication’s impact"
+        }
+      ],
+      "quiz": {
+        "id": "q10",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Analytics in publishing help you:",
+            "options": [
+              "Skip editing",
+              "Avoid partners",
+              "Print faster",
+              "Understand a publication's reach and impact"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Distribution tracking shows:",
+            "options": [
+              "Where materials go",
+              "Printing costs only",
+              "Staff hours",
+              "Font choices"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Readership analysis looks at:",
+            "options": [
+              "Printer speed",
+              "Color codes",
+              "Who engages with a publication",
+              "How much paper is used"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Engagement metrics show:",
+            "options": [
+              "What resonates with readers",
+              "Meeting times",
+              "Ink levels",
+              "File sizes"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Impact should be evaluated across:",
+            "options": [
+              "A single day only",
+              "Random dates",
+              "Seasonal cycles",
+              "Never"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Data from past publications is used to:",
+            "options": [
+              "Skip planning",
+              "Stop printing",
+              "Replace storytelling",
+              "Improve future publications"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is an engagement metric?",
+            "options": [
+              "The font size",
+              "How many people responded or attended because of a publication",
+              "The printer model",
+              "The paper weight"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Tracking distribution helps the team:",
+            "options": [
+              "Avoid collaboration",
+              "Print more copies regardless of need",
+              "Reach the right community spaces",
+              "Reduce visibility"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The hands-on activity for this module is:",
+            "options": [
+              "Presenting a final publication",
+              "Drafting a partner feature page",
+              "Building a mood board",
+              "Analyzing a sample publication's impact"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Analytics should support:",
+            "options": [
+              "Community impact",
+              "Competition",
+              "Trend-following",
+              "Random posting"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "title": "Community Publishing Project Development",
+      "lessons": [
+        {
+          "id": "m11l1",
+          "title": "Lesson Content",
+          "body": "- Planning a collaborative publication\n- Drafting layouts and content\n- Creating timelines and production plans\n- Partner coordination and shared visibility\n- Seasonal alignment in final publications\n- Hands‑on: Begin drafting final project publication"
+        }
+      ],
+      "quiz": {
+        "id": "q11",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "A collaborative publication is:",
+            "options": [
+              "Planned and produced with partners",
+              "Copied from other organizations",
+              "Made alone without input",
+              "Posted only online"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A production plan includes:",
+            "options": [
+              "Only the final print date",
+              "Timelines and tasks",
+              "Random deadlines",
+              "No deadlines"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Drafting layouts happens:",
+            "options": [
+              "After printing",
+              "Never",
+              "Only after distribution",
+              "Before final production"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Partner coordination supports:",
+            "options": [
+              "Shared visibility",
+              "Overlapping events",
+              "Avoidance",
+              "Competition"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Final publications should be aligned with:",
+            "options": [
+              "Random trends",
+              "Social media algorithms",
+              "Printing costs only",
+              "Seasonal cycles"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A project timeline helps the team:",
+            "options": [
+              "Meet deadlines and coordinate tasks",
+              "Skip editing",
+              "Avoid partners",
+              "Print randomly"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Shared visibility in a collaborative publication means:",
+            "options": [
+              "Leaving out partner names",
+              "Featuring partners respectfully",
+              "Competing with partners",
+              "Promoting only ASCENDtials"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The hands-on activity for this module is:",
+            "options": [
+              "Beginning to draft the final project publication",
+              "Analyzing a sample publication",
+              "Building a community ecosystem map",
+              "Creating a seasonal mood board"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Before drafting content, the team should:",
+            "options": [
+              "Plan the publication with partners",
+              "Distribute flyers",
+              "Print copies",
+              "Present the final project"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Seasonal alignment in a final publication means:",
+            "options": [
+              "Publishing at any time",
+              "Themes, timing, and visuals reflect the season",
+              "Using random colors",
+              "Ignoring cycles"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "title": "Final Project & Presentation",
+      "lessons": [
+        {
+          "id": "m12l1",
+          "title": "Lesson Content",
+          "body": "- Final publication creation\n- Seasonal‑cycle alignment review\n- Presentation skills: clarity, confidence, cultural respect\n- Reflection on learning and community impact\n- Next steps in publishing and printshop leadership\n- Hands‑on: Present final publication"
+        }
+      ],
+      "quiz": {
+        "id": "q12",
+        "draft": true,
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "The final project is:",
+            "options": [
+              "Creating a final publication",
+              "A written exam only",
+              "A vendor application",
+              "A single social media post"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A seasonal-cycle alignment review checks that:",
+            "options": [
+              "Tickets are sold",
+              "Staff schedules are full",
+              "The publication matches the season's themes and timing",
+              "The printer settings are correct"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A strong presentation is:",
+            "options": [
+              "Read without looking up",
+              "Clear, confident, and culturally respectful",
+              "Based on trends",
+              "Long and unplanned"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Reflection at the end of the program focuses on:",
+            "options": [
+              "Follower counts",
+              "Learning and community impact",
+              "Competition",
+              "Printing costs"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Next steps after the program include:",
+            "options": [
+              "Working alone only",
+              "Publishing and printshop leadership",
+              "Avoiding collaboration",
+              "Stopping publishing"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Cultural respect in a presentation means:",
+            "options": [
+              "Using symbols you don't understand",
+              "Leaving partners out",
+              "Copying others' work",
+              "Representing community voices and symbols accurately"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The hands-on activity for this module is:",
+            "options": [
+              "Presenting the final publication",
+              "Creating a mini production calendar",
+              "Mapping BIPOC organizations",
+              "Drafting a stewardship flyer"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Before presenting, you should:",
+            "options": [
+              "Review the publication for accuracy and seasonal alignment",
+              "Print without checking",
+              "Avoid feedback",
+              "Skip editing"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Clarity in a presentation means:",
+            "options": [
+              "Using as much jargon as possible",
+              "Reading every word from a page",
+              "Explaining your work simply and directly",
+              "Skipping the purpose"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Completing the final project shows:",
+            "options": [
+              "Readiness to lead publishing projects",
+              "Trend-following",
+              "Avoidance",
+              "Competition"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    }
+  ]
+}

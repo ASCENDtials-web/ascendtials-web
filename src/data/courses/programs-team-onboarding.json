@@ -1,0 +1,808 @@
+{
+  "id": "programs-team-onboarding",
+  "title": "Programs Team Onboarding",
+  "description": "The full onboarding course for ASCENDtials/MDBA Programs Team members.",
+  "audience": "Programs Team",
+  "track": "Programs",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "operational-ecosystem-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "PROGRAMS_TEAM_ONBOARDING_COURSE.pdf",
+  "overview": "PROGRAMS TEAM ONBOARDING\nCOURSE\nFull LMS Course for ASCENDtials/MDBA Programs Team Members",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome to the Programs",
+      "lessons": [],
+      "overview": "Team\nOverview\nThe Programs Team is the operational engine behind ASCENDtials/MDBA’s community\nofferings, markets, youth programs, learning sessions, and monthly programming.\nYou ensure that every program is organized, scheduled, documented, and aligned with\nour mission.\n\nWhat You’ll Learn\n- Your role on the Programs Team\n- How programs connect to ASCENDtials/MDBA’s mission\n- How your work supports BD, Data, Publishing, and Community Teams\n\nYour Core Responsibilities\n\n- Manage the Programs Calendar\n- Organize monthly themes\n- Coordinate learning sessions\n- Maintain event links\n- Submit monthly summaries\n- Provide impact stories\n- Maintain the content master for grants\n- Support cross‑team communication\n- Ensure programs run smoothly",
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary purpose of the Programs Team?",
+            "options": [
+              "Manage finances",
+              "Ensure all programs are organized, scheduled, documented, and aligned",
+              "Recruit volunteers",
+              "Run BD partnerships"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is a program supported by the Programs Team?",
+            "options": [
+              "Payroll",
+              "Night Sky Star Parties",
+              "Vendor contracting",
+              "Legal compliance"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The Programs Team supports which internal teams?",
+            "options": [
+              "Only BD",
+              "BD, Data, Publishing, Community, Web",
+              "Only Community Team",
+              "Only Data Team"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What is a core responsibility of the Programs Team?",
+            "options": [
+              "Writing grants",
+              "Managing the Programs Calendar",
+              "Approving budgets",
+              "Hiring staff"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team work must always be:",
+            "options": [
+              "Flexible and undocumented",
+              "Organized, aligned, and timely",
+              "Optional",
+              "Done only at events"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Understanding the Programs Team Role",
+      "lessons": [],
+      "overview": "Your Purpose\nThe Programs Team ensures that all ASCENDtials/MDBA programs are:\n\n- Organized\n- Scheduled\n- Documented\n- Communicated\n- Evaluated\n\nPrograms You Support\n\n- Community Markets\n- Night Sky Star Parties\n- Night Sky Camps\n- Mini Earthkeepers\n- Youth Vendor Program\n- Learning Sessions\n- Community Offerings (clothing/book/plant swaps)\n- Cultural & Kemetic Education Sessions\n\nYour Role Includes\n\n- Planning\n- Coordination\n- Documentation\n- Communication\n- Reporting\n- Quality control",
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is NOT a Programs Team responsibility?",
+            "options": [
+              "Program documentation",
+              "Program scheduling",
+              "Program evaluation",
+              "Payroll processing"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team ensures programs are:",
+            "options": [
+              "Random and spontaneous",
+              "Organized, communicated, and evaluated",
+              "Only for youth",
+              "Only for volunteers"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which program is part of your portfolio?",
+            "options": [
+              "Mini Earthkeepers",
+              "Corporate retreats",
+              "Payroll audits",
+              "Legal reviews"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team work supports:",
+            "options": [
+              "Only the CEO",
+              "All internal teams",
+              "Only volunteers",
+              "Only BD"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team documentation helps with:",
+            "options": [
+              "Grant reporting",
+              "Social media only",
+              "Vendor payments",
+              "None of the above"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Calendar Management & Program Scheduling",
+      "lessons": [],
+      "overview": "Overview\nThe Programs Calendar is the master schedule for all ASCENDtials/MDBA activities.\n\nIt must be accurate, updated, and aligned with all teams.\n\nYour Calendar Responsibilities\n\n- Add all program activities\n- Update dates, times, and locations\n- Add learning sessions\n- Add market dates\n- Add star parties & camps\n- Add community offerings\n- Add youth program activities\n- Add deadlines for summaries & reporting\n- Add BD partnership events\n- Add grant‑related program milestones\n\nCalendar Rules\n\n- No event is official until it appears on the calendar\n- All updates must be made within 24 hours\n- Conflicts must be resolved immediately\n- Calendar must be reviewed weekly\n\nCross‑Team Coordination\nYou coordinate with:\n\n- BD Team (partnership events)\n- Data Team (reporting deadlines)\n- Publishing Team (newsletter deadlines)\n- Community Team (event staffing)\n- Web Team (event pages)",
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the Programs Calendar?",
+            "options": [
+              "A marketing tool",
+              "The master schedule for all programs",
+              "A volunteer sign‑in sheet",
+              "A BD-only document"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "When must calendar updates be made?",
+            "options": [
+              "Within 24 hours",
+              "Once a month",
+              "Only when reminded",
+              "Only for major events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which team relies on the calendar?",
+            "options": [
+              "Only Programs",
+              "BD, Data, Publishing, Community, Web",
+              "Only Data",
+              "Only Community"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "No event is official until:",
+            "options": [
+              "It is posted on Instagram",
+              "It appears on the Programs Calendar",
+              "Someone mentions it in a meeting",
+              "A volunteer signs up"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Calendar conflicts must be:",
+            "options": [
+              "Ignored",
+              "Resolved immediately",
+              "Handled monthly",
+              "Sent to BD only"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Monthly Themes & Program",
+      "lessons": [],
+      "overview": "Alignment\nOverview\nEach month has a theme that guides programming, learning sessions, newsletters, and\ncommunity offerings.\n\nYour Responsibilities\n\n- Select or confirm the monthly theme\n- Align all programs with the theme\n- Communicate the theme to all teams\n- Ensure learning sessions match the theme\n- Ensure newsletter content reflects the theme\n- Ensure markets and offerings incorporate the theme\n\nExamples of Monthly Themes\n\n- Environmental Justice\n- Kemetic Cosmology\n- Food Sovereignty\n- Youth Leadership\n- Community Healing\n- Cultural Heritage",
+      "quiz": {
+        "id": "q4",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Monthly themes guide:",
+            "options": [
+              "Only newsletters",
+              "All programs, learning sessions, and communications",
+              "Only markets",
+              "Only youth programs"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Who communicates the monthly theme to all teams?",
+            "options": [
+              "BD",
+              "Programs Team",
+              "Volunteers",
+              "Web Team"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Themes must align with:",
+            "options": [
+              "Random trends",
+              "ASCENDtials/MDBA mission",
+              "Partner preferences only",
+              "Social media algorithms"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Learning sessions must:",
+            "options": [
+              "Ignore themes",
+              "Align with the monthly theme",
+              "Be optional",
+              "Be unplanned"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Themes help ensure:",
+            "options": [
+              "Program chaos",
+              "Cohesive programming",
+              "Fewer events",
+              "No communication"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Learning Sessions & LMS",
+      "lessons": [],
+      "overview": "Coordination\nOverview\nLearning sessions are a core part of ASCENDtials/MDBA programming.\nYou work with the LMS Coordinator to ensure sessions are scheduled, delegated, and\ndocumented.\n\nYour Responsibilities\n\n- Assign facilitators\n- Confirm session topics\n- Ensure alignment with monthly theme\n- Add sessions to the calendar\n- Provide session descriptions\n- Ensure LMS Coordinator uploads materials\n- Track attendance\n- Collect feedback\n\nDelegation Workflow\n1. Identify session topic\n2. Assign facilitator\n3. Provide outline\n\n4. Add to calendar\n5. Notify LMS Coordinator\n6. Confirm materials uploaded\n7. Track attendance\n8. Submit summary",
+      "quiz": {
+        "id": "q5",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Who does the Programs Team coordinate with for learning sessions?",
+            "options": [
+              "Finance Team",
+              "LMS Coordinator",
+              "Vendors",
+              "Volunteers only"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Learning session delegation includes:",
+            "options": [
+              "Assigning facilitators",
+              "Approving payroll",
+              "Managing vendor contracts",
+              "Writing grants"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Learning sessions must be added to:",
+            "options": [
+              "Instagram",
+              "The Programs Calendar",
+              "The payroll system",
+              "The BD pipeline"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Session materials must be uploaded by:",
+            "options": [
+              "Programs Team",
+              "LMS Coordinator",
+              "BD Team",
+              "Community Team"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Attendance must be:",
+            "options": [
+              "Optional to track",
+              "Tracked and submitted",
+              "Ignored",
+              "Only tracked for youth"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Event Links Management",
+      "lessons": [],
+      "overview": "Overview\nEvent links are essential for:\n\n- Registration\n- Attendance\n- Tracking\n- Reporting\n- Communication\n\nYour Responsibilities\n\n- Maintain the Monthly Event Links Document\n- Update links for all programs\n- Ensure links match the calendar\n- Share links with Publishing for newsletters\n- Share links with BD for partners\n- Share links with Community Team for volunteers\n\nEvent Links Include\n\n- Markets\n- Star Parties\n- Camps\n- Learning Sessions\n- Youth Programs\n- Community Offerings",
+      "quiz": {
+        "id": "q6",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Event links must match:",
+            "options": [
+              "Instagram posts",
+              "The Programs Calendar",
+              "Vendor preferences",
+              "Random dates"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Event links are shared with:",
+            "options": [
+              "Publishing Team",
+              "BD Team",
+              "Community Team",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Event links include:",
+            "options": [
+              "Payroll forms",
+              "Registration links for all programs",
+              "Vendor contracts",
+              "Internal memos"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "The Monthly Event Links Document must be:",
+            "options": [
+              "Updated weekly",
+              "Updated monthly",
+              "Updated yearly",
+              "Never updated"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Event links support:",
+            "options": [
+              "Attendance tracking",
+              "Reporting",
+              "Communications",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Monthly Program",
+      "lessons": [],
+      "overview": "Summaries\nOverview\n\nEvery month, the Programs Team submits a Program Summary used for:\n\n- Newsletters\n- Grant reporting\n- BD partner updates\n- Internal alignment\n\nYour Summary Must Include\n\n- What programs ran\n- Attendance numbers\n- Highlights\n- Challenges\n- Photos\n- Impact stories\n- Recommendations\n\nSubmission Deadline\n- Due by the last business day of each month\n- Submitted to: Data Team + Publishing Team",
+      "quiz": {
+        "id": "q7",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Monthly summaries must include:",
+            "options": [
+              "Only attendance",
+              "Programs, highlights, challenges, photos, impact",
+              "Only photos",
+              "Only quotes"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Monthly summaries are submitted to:",
+            "options": [
+              "Only BD",
+              "Data Team + Publishing Team",
+              "Only Community Team",
+              "Only Web Team"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Monthly summaries support:",
+            "options": [
+              "Grant reporting",
+              "Newsletters",
+              "BD updates",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Summaries are due:",
+            "options": [
+              "Anytime",
+              "Last business day of each month",
+              "Only quarterly",
+              "Only when asked"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Photos should be:",
+            "options": [
+              "Optional",
+              "Included whenever possible",
+              "Avoided",
+              "Only used for youth programs"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m8",
+      "title": "Impact Stories & Newsletter",
+      "lessons": [],
+      "overview": "Contributions\nOverview\nImpact stories help ASCENDtials/MDBA:\n\n- Demonstrate value\n- Engage the community\n- Support grants\n- Support BD partnerships\n\nYour Responsibilities\n\n- Collect stories from programs\n- Gather quotes from participants\n- Gather photos\n- Write 2–3 short stories per month\n- Submit to Publishing Team\n- Ensure alignment with monthly theme\n\nImpact Story Format\n\n- 2–4 sentences\n- Highlight transformation\n- Include a quote if possible\n- Include a photo if available",
+      "quiz": {
+        "id": "q8",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Impact stories help with:",
+            "options": [
+              "Grant reporting",
+              "Newsletters",
+              "BD proposals",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Impact stories should be:",
+            "options": [
+              "Long essays",
+              "2–4 sentences",
+              "Only photos",
+              "Only quotes"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Impact stories must align with:",
+            "options": [
+              "Random trends",
+              "Monthly theme",
+              "Vendor requests",
+              "Social media algorithms"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Impact stories must be submitted to:",
+            "options": [
+              "Finance Team",
+              "Publishing Team",
+              "Vendors",
+              "Volunteers"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Impact stories should include:",
+            "options": [
+              "A quote or photo when possible",
+              "Only numbers",
+              "Only challenges",
+              "Only attendance"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m9",
+      "title": "Content Master for Grants",
+      "lessons": [],
+      "overview": "Overview\nThe Programs Team maintains the Content Master, which is used for:\n\n- Grant applications\n- Grant reporting\n- BD proposals\n- Program descriptions\n- Website updates\n\nYour Responsibilities\n\n- Keep program descriptions updated\n- Keep impact data updated\n- Keep attendance data updated\n- Keep outcomes updated\n- Keep photos organized\n- Keep testimonials organized\n\nContent Master Sections\n\n- Program descriptions\n- Outcomes\n- Metrics\n- Testimonials\n- Photos\n- Stories\n- Calendars\n- Themes",
+      "quiz": {
+        "id": "q9",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "The Content Master is used for:",
+            "options": [
+              "Payroll",
+              "Grants, BD proposals, program descriptions",
+              "Vendor contracts",
+              "Social media ads"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team must keep the Content Master:",
+            "options": [
+              "Updated",
+              "Archived",
+              "Hidden",
+              "Unused"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Content Master includes:",
+            "options": [
+              "Program descriptions, outcomes, metrics, stories",
+              "Only photos",
+              "Only attendance",
+              "Only youth data"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Content Master supports:",
+            "options": [
+              "Grant writing",
+              "Reporting",
+              "BD partnerships",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Testimonials must be:",
+            "options": [
+              "Avoided",
+              "Collected and stored",
+              "Deleted",
+              "Only verbal"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m10",
+      "title": "Program Organization, Priorities & Cross‑Team Coordination",
+      "lessons": [],
+      "overview": "Overview\nThe Programs Team ensures that all programs are organized, prioritized, and aligned with\norganizational goals.\n\nYour Responsibilities\n\n- Maintain program priorities\n- Ensure programs align with mission\n- Coordinate with BD on partner programs\n- Coordinate with Data Team on reporting\n- Coordinate with Publishing on communications\n- Coordinate with Community Team on staffing\n- Coordinate with Web Team on event pages\n\nWeekly Tasks\n\n- Review calendar\n- Update event links\n- Confirm learning sessions\n- Check in with facilitators\n- Submit updates to Publishing\n- Submit updates to Data Team",
+      "quiz": {
+        "id": "q10",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team must coordinate with:",
+            "options": [
+              "BD",
+              "Data",
+              "Publishing",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Weekly tasks include:",
+            "options": [
+              "Reviewing calendar",
+              "Updating event links",
+              "Checking in with facilitators",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs must align with:",
+            "options": [
+              "Mission",
+              "Monthly theme",
+              "Organizational priorities",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team ensures programs are:",
+            "options": [
+              "Random",
+              "Organized and prioritized",
+              "Optional",
+              "Unscheduled"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Cross‑team communication must be:",
+            "options": [
+              "Clear and timely",
+              "Optional",
+              "Only verbal",
+              "Only monthly"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m11",
+      "title": "Quality Control & Program",
+      "lessons": [],
+      "overview": "Excellence\nOverview\nThe Programs Team ensures that programs are delivered with excellence.\n\nQuality Standards\n- Accurate scheduling\n- Clear communication\n- Prepared facilitators\n\n- Updated materials\n- Clean documentation\n- Timely reporting\n\nYour Responsibilities\n\n- Review program flow\n- Identify gaps\n- Recommend improvements\n- Ensure accessibility\n- Ensure cultural alignment",
+      "quiz": {
+        "id": "q11",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Quality control ensures:",
+            "options": [
+              "Programs run smoothly",
+              "Documentation is accurate",
+              "Facilitators are prepared",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team must:",
+            "options": [
+              "Identify gaps",
+              "Recommend improvements",
+              "Ensure accessibility",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Program materials must be:",
+            "options": [
+              "Outdated",
+              "Updated and accurate",
+              "Optional",
+              "Unorganized"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Program excellence includes:",
+            "options": [
+              "Clear communication",
+              "Timely reporting",
+              "Prepared facilitators",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team ensures:",
+            "options": [
+              "Cultural alignment",
+              "Mission alignment",
+              "Community alignment",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "m12",
+      "title": "Final Review & Activation",
+      "lessons": [],
+      "overview": "Overview\nTo complete onboarding, you must demonstrate understanding of:\n\n- Calendar management\n- Theme alignment\n- Learning session delegation\n- Event links management\n- Monthly summaries\n- Impact stories\n- Content master\n- Cross‑team coordination\n\nFinal Steps\n\n- Complete final quiz\n- Attend Programs Team orientation\n- Review monthly calendar\n- Review event links\n- Review content master\n- Meet with LMS Coordinator\n- Meet with Data Team\n\n12 modules.\nThese are clean, professional, and ready to paste directly into LifterLMS.\nI structured them to test competency, not memorization — so your Programs Team members\ndemonstrate they understand the workflow, not just the words.\n\nPROGRAMS TEAM LMS COURSE — FULL",
+      "quiz": {
+        "id": "q12",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Before activation, Programs Team members must:",
+            "options": [
+              "Complete the final quiz",
+              "Review the calendar",
+              "Meet with LMS & Data Teams",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team must understand:",
+            "options": [
+              "Calendar management",
+              "Event links",
+              "Content master",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Activation requires:",
+            "options": [
+              "No preparation",
+              "Reviewing monthly programming",
+              "Ignoring deadlines",
+              "Only attending meetings"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Programs Team must demonstrate:",
+            "options": [
+              "Understanding of workflows",
+              "Understanding of responsibilities",
+              "Understanding of cross‑team coordination",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "After activation, Programs Team members are:",
+            "options": [
+              "Ready to manage programs",
+              "Ready to support cross‑team workflows",
+              "Ready to maintain documentation",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+{
+  "_completionEmail": "TODO(staff): the address that receives \"Report completion\" emails, for updating the Course Tracker. While it is empty, the email opens with no recipient and the learner types one in.",
+  "completionEmail": ""
+}

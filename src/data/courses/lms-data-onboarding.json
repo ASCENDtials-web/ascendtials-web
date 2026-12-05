@@ -1,0 +1,324 @@
+{
+  "id": "lms-data-onboarding",
+  "title": "Data Onboarding: LMS Data & Analytics",
+  "description": "Seven modules on LMS data and analytics: learner activity, progress and completion, quiz and assessment data, engagement and drop-off, reporting and dashboards, and using data for continuous improvement.",
+  "audience": "Data & Systems Team",
+  "track": "Data & Systems",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "data-systems-foundations",
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "DATA_ONBOARDING_LMS_COURSE.pdf",
+  "overview": "DATA ONBOARDING LMS COURSE\n7 Modules + Quizzes (Copy/Paste Format)",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Introduction to LMS Data & Analytics",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Understand what LMS data is and why it matters\n- Identify the core data categories used in Ascendtials programs\n- Recognize how data supports program improvement and compliance\nModule Content\n- LMS data includes: learner activity, progress, completions, quiz scores, attendance, and\nengagement\n- Data helps evaluate program effectiveness, identify gaps, and support grant reporting\n- Ascendtials uses LMS analytics to track:\n- Youth program participation\n- Vendor training progress\n- Community team onboarding\n- Market operations training",
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is the primary purpose of LMS data?",
+            "options": [
+              "Entertainment",
+              "Program evaluation and improvement",
+              "Marketing",
+              "Payroll"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which of the following is NOT an LMS data type?",
+            "options": [
+              "Learner progress",
+              "Quiz scores",
+              "Instructor salaries",
+              "Completion rates"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "LMS data helps Ascendtials:",
+            "options": [
+              "Track learner outcomes",
+              "Improve programs",
+              "Report to funders",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Understanding Learner Activity Data",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Identify key activity metrics\n- Understand how login patterns and time‑on‑task reflect engagement\n- Recognize early warning signs of learner disengagement\nModule Content\n- Activity metrics include: logins, time spent, module views, and click‑through patterns\n- High logins + low progress = disengagement risk\n- Time‑on‑task helps identify content difficulty",
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which metric best indicates learner engagement?",
+            "options": [
+              "Number of emails sent",
+              "Time spent in modules",
+              "Instructor hours",
+              "Website traffic"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A learner with high logins but low progress likely needs:",
+            "options": [
+              "More advanced content",
+              "Support or intervention",
+              "A new account",
+              "A marketing email"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Time‑on‑task helps identify:",
+            "options": [
+              "Staff performance",
+              "Module difficulty",
+              "Budget needs",
+              "Social media trends  ---"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Tracking Progress & Completion",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Understand how progress is calculated\n- Identify completion thresholds\n- Use completion data to evaluate learner success\nModule Content\n- Progress = % of module content completed\n- Completion = learner has met all required steps\n- Low completion rates indicate:\n- unclear instructions\n- content difficulty\n- technical barriers",
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Completion rate measures:",
+            "options": [
+              "Logins",
+              "How many learners finished a module",
+              "Instructor attendance",
+              "Number of quizzes created"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Low completion rates may indicate:",
+            "options": [
+              "Strong engagement",
+              "Clear content",
+              "Confusing instructions",
+              "High satisfaction"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Progress percentage shows:",
+            "options": [
+              "How much content a learner has completed",
+              "How many staff are online",
+              "Budget allocation",
+              "Instructor workload"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m4",
+      "title": "Quiz & Assessment Data",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Understand how quiz scores reflect learning\n- Identify patterns in assessment performance\n- Use quiz data to refine content\nModule Content\n- Quiz data includes: scores, attempts, pass/fail, question‑level performance\n- Low scores across many learners = content or instruction issue\n- High attempts = unclear questions or difficult content",
+      "quiz": {
+        "id": "q4",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Quiz data helps identify:",
+            "options": [
+              "Instructor salaries",
+              "Learner understanding",
+              "Website performance",
+              "Marketing needs"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Multiple failed attempts may indicate:",
+            "options": [
+              "Clear content",
+              "Confusing questions",
+              "High satisfaction",
+              "Strong engagement"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Question‑level data helps identify:",
+            "options": [
+              "Which questions are too easy or too hard",
+              "Staff attendance",
+              "Budget gaps",
+              "Volunteer hours"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m5",
+      "title": "Engagement & Drop‑Off Analysis",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Identify where learners disengage\n- Understand drop‑off points\n- Use engagement data to improve module flow\n\nModule Content\n- Drop‑off = where learners stop progressing\n- Causes: unclear instructions, long videos, technical issues\n- Engagement strategies: shorter content, clearer steps, interactive elements",
+      "quiz": {
+        "id": "q5",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "A drop‑off point is:",
+            "options": [
+              "A completed module",
+              "Where learners stop progressing",
+              "A quiz score",
+              "A login error"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Drop‑off analysis helps identify:",
+            "options": [
+              "Staff performance",
+              "Content barriers",
+              "Budget needs",
+              "Volunteer hours"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "One way to improve engagement is:",
+            "options": [
+              "Longer videos",
+              "Clearer instructions",
+              "More login steps",
+              "Removing quizzes"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m6",
+      "title": "Reporting & Dashboards",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Understand LMS dashboard tools\n- Learn how to read charts, tables, and reports\n- Identify key metrics for Ascendtials programs\nModule Content\n- Dashboards show: completions, progress, quiz scores, engagement\n- Reports support: grant reporting, program evaluation, compliance\n- Key metrics: completion rate, time‑on‑task, quiz performance",
+      "quiz": {
+        "id": "q6",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Dashboards help visualize:",
+            "options": [
+              "Staff payroll",
+              "Learner progress and performance",
+              "Website design",
+              "Social media likes"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Reports are used for:",
+            "options": [
+              "Grant reporting",
+              "Program evaluation",
+              "Compliance",
+              "All of the above"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A key metric in dashboards is:",
+            "options": [
+              "Instructor birthdays",
+              "Completion rate",
+              "Website color scheme",
+              "Number of volunteers"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "m7",
+      "title": "Using Data for Continuous Improvement",
+      "lessons": [],
+      "overview": "Learning Objectives\n- Apply data insights to improve programs\n- Identify trends and patterns\n- Make data‑driven decisions\nModule Content\n- Data should be reviewed regularly\n- Trends show long‑term learner growth\n- Data‑driven decisions include:\n- adjusting content\n- improving instructions\n- adding support resources\n---",
+      "quiz": {
+        "id": "q7",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "LMS data should be reviewed:",
+            "options": [
+              "Once a year",
+              "Only when there is a problem",
+              "Regularly",
+              "Never"
+            ],
+            "answerIndex": 2
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "A data‑driven decision is:",
+            "options": [
+              "Guessing what learners need",
+              "Adjusting modules based on analytics",
+              "Ignoring feedback",
+              "Adding random content"
+            ],
+            "answerIndex": 1
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Long‑term learner growth is best measured by:",
+            "options": [
+              "Login errors",
+              "Progress across multiple modules",
+              "Instructor attendance",
+              "Social media likes  ---"
+            ],
+            "answerIndex": 1
+          }
+        ]
+      }
+    }
+  ]
+}

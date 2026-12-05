@@ -1,0 +1,423 @@
+{
+  "id": "participant-onboarding",
+  "title": "Participant Onboarding",
+  "description": "For all volunteer memberships: single, family, group, and company.",
+  "audience": "Participants and volunteer memberships (single, family, group, company)",
+  "track": "Participants",
+  "visibility": "public",
+  "requiredForAllTeam": false,
+  "passingScore": 80,
+  "status": "Ready",
+  "sourceDocument": "ASCENDtials_Participant_Onboarding___LifterLMS_Course_Structure__.pdf",
+  "overview": "ASCENDtials Participant Onboarding — LifterLMS Course Structure- for all volunteer\nmemberships - single, family, group, company",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome to ASCENDtials",
+      "lessons": [
+        {
+          "id": "m1l1",
+          "title": "Who We Are",
+          "body": "ASCENDtials is a nonprofit dedicated to environmental justice, cultural education, youth\nempowerment, and community wellness.\nParticipants join a community committed to learning, healing, and stewardship.Programs\ninclude:\nYouth workshops\nEnvironmental stewardship\nCommunity markets\nCultural education\nWellness practices"
+        },
+        {
+          "id": "m1l2",
+          "title": "What to Expect",
+          "body": "Participants can expect:\nA welcoming, inclusive environment\nHands‑on learning\nCultural and environmental education\nOpportunities to contribute to community wellness\nClear communication from ASCENDtials staff"
+        },
+        {
+          "id": "m1l3",
+          "title": "Community Values",
+          "body": "ASCENDtials is guided by:Respect\nCultural sensitivity\nCommunity care\nSafety\nLearning and growth"
+        }
+      ],
+      "quiz": {
+        "id": "q1",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "Which area does ASCENDtials focus on?",
+            "options": [
+              "Environmental justice",
+              "Real estate",
+              "Automotive repair",
+              "Finance"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "What can participants expect?",
+            "options": [
+              "Inclusive environment",
+              "Competitive environment",
+              "Silent environment",
+              "Unsupervised environment"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is a community value?",
+            "options": [
+              "Respect",
+              "Profit",
+              "Competition",
+              "Exclusion"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "ASCENDtials programs include:",
+            "options": [
+              "Youth workshops",
+              "Stock trading",
+              "Car shows",
+              "Corporate sales"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "ASCENDtials promotes:",
+            "options": [
+              "Learning and growth",
+              "Isolation",
+              "Disruption",
+              "Harassment"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants join a community focused on:",
+            "options": [
+              "Healing and stewardship",
+              "Political campaigning",
+              "Corporate training",
+              "Private consulting"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is NOT an ASCENDtials program?",
+            "options": [
+              "Community markets",
+              "Environmental stewardship",
+              "Youth workshops",
+              "Car racing"
+            ],
+            "answerIndex": 3
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "ASCENDtials values:",
+            "options": [
+              "Cultural sensitivity",
+              "Discrimination",
+              "Harassment",
+              "Exclusion"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants should expect:",
+            "options": [
+              "Hands-on learning",
+              "No interaction",
+              "No guidance",
+              "No structure"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "ASCENDtials mission includes:",
+            "options": [
+              "Youth empowerment",
+              "Stock investment",
+              "Real estate flipping",
+              "Tech recruiting"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m2",
+      "title": "Safety, Conduct & Participation Requirements",
+      "lessons": [
+        {
+          "id": "m2l1",
+          "title": "Safety Guidelines",
+          "body": "Participants must:\nFollow staff instructions\nUse equipment safely\nStay in designated areas\nReport injuries or concerns\nFollow environmental safety protocols"
+        },
+        {
+          "id": "m2l2",
+          "title": "Code of Conduct",
+          "body": "Participants must:\nTreat others with respect\nUse inclusive language\nAvoid disruptive behavior\nHonor cultural practices\nProhibited behaviors:\nHarassment\nDiscrimination\nViolence\nSubstance use\nUnsafe actions"
+        },
+        {
+          "id": "m2l3",
+          "title": "Attendance & Forms",
+          "body": "Participants must:\nArrive on time\nSign in\nParticipate actively\nNotify staff if unable to attend\nComplete required forms (registration, waiver, photo release)"
+        }
+      ],
+      "quiz": {
+        "id": "q2",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is a safety requirement?",
+            "options": [
+              "Follow staff instructions",
+              "Ignore staff",
+              "Leave early without notice",
+              "Use equipment unsafely"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants must:",
+            "options": [
+              "Use equipment safely",
+              "Run around freely",
+              "Ignore boundaries",
+              "Skip instructions"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which behavior is prohibited?",
+            "options": [
+              "Harassment",
+              "Respect",
+              "Kindness",
+              "Cooperation"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants should:",
+            "options": [
+              "Report injuries",
+              "Hide injuries",
+              "Ignore injuries",
+              "Leave without telling staff"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is part of the code of conduct?",
+            "options": [
+              "Inclusive language",
+              "Disruptive behavior",
+              "Harassment",
+              "Violence"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants must complete:",
+            "options": [
+              "Registration forms",
+              "Loan applications",
+              "Tax forms",
+              "Employment forms"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Attendance requires:",
+            "options": [
+              "Signing in",
+              "Leaving early",
+              "Skipping sessions",
+              "Ignoring communication"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is unsafe behavior?",
+            "options": [
+              "Ignoring instructions",
+              "Following guidelines",
+              "Reporting concerns",
+              "Staying in designated areas"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants must notify staff:",
+            "options": [
+              "If they cannot attend",
+              "Only after the event",
+              "Only if they feel like it",
+              "Never"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is a required form?",
+            "options": [
+              "Liability waiver",
+              "Driver’s license application",
+              "Passport form",
+              "Insurance claim"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    },
+    {
+      "id": "m3",
+      "title": "Engagement, Communication & Next Steps",
+      "lessons": [
+        {
+          "id": "m3l1",
+          "title": "How Programs Work",
+          "body": "Typical structure:\nWelcome\nOverview\nHands‑on activity\nReflection\nClosing\nParticipants should bring:\nWater\nComfortable clothing\nNotebook (optional)"
+        },
+        {
+          "id": "m3l2",
+          "title": "Communication Expectations",
+          "body": "ASCENDtials communicates via:\nEmail\nText reminders (opt‑in)\nEvent pages\nSocial media\nParticipants must:\n\nCheck messages\nRespond when needed\nNotify staff of changes"
+        },
+        {
+          "id": "m3l3",
+          "title": "Feedback & Engagement",
+          "body": "Participants may complete:\nSurveys\nReflections\nEvaluations\nFeedback helps ASCENDtials improve programs."
+        }
+      ],
+      "quiz": {
+        "id": "q3",
+        "questions": [
+          {
+            "type": "multiple_choice",
+            "prompt": "What is part of program structure?",
+            "options": [
+              "Hands-on activity",
+              "Silent observation only",
+              "No interaction",
+              "Unsupervised time"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants should bring:",
+            "options": [
+              "Water",
+              "Formal business attire",
+              "Heavy tools",
+              "Nothing"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "ASCENDtials communicates through:",
+            "options": [
+              "Email",
+              "Carrier pigeons",
+              "Radio ads only",
+              "Billboards only"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants must:",
+            "options": [
+              "Check messages",
+              "Ignore messages",
+              "Block communication",
+              "Avoid updates"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Feedback helps ASCENDtials:",
+            "options": [
+              "Improve programs",
+              "Reduce programs",
+              "Eliminate communication",
+              "Stop events"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Which is part of program flow?",
+            "options": [
+              "Reflection",
+              "Unstructured free time",
+              "No guidance",
+              "Random activities"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants should notify staff:",
+            "options": [
+              "If availability changes",
+              "Only after missing events",
+              "Only if reminded",
+              "Never"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Communication may include:",
+            "options": [
+              "Text reminders",
+              "Smoke signals",
+              "Encrypted radio",
+              "Telegrams"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Feedback may include:",
+            "options": [
+              "Surveys",
+              "Financial audits",
+              "Legal reviews",
+              "Tax filings"
+            ],
+            "answerIndex": 0
+          },
+          {
+            "type": "multiple_choice",
+            "prompt": "Participants engage by:",
+            "options": [
+              "Participating actively",
+              "Remaining silent",
+              "Avoiding activities",
+              "Skipping events"
+            ],
+            "answerIndex": 0
+          }
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,53 @@
+{
+  "id": "grant-research-intake",
+  "title": "Grant Assistant Foundations: Research, Intake & Pre-Application Setup",
+  "description": "Working draft for Grant Assistants: grant research, eligibility review, application folder setup, Programs coordination, and workflow standards.",
+  "audience": "Grant Team",
+  "track": "Grants",
+  "visibility": "team",
+  "requiredForAllTeam": false,
+  "secondaryCourse": "grant-assistant-foundations",
+  "passingScore": 80,
+  "status": "Needs content",
+  "sourceDocument": "LIFTERLMS_COURSE_MODULE-__Grant_Assistant_Foundations_.pdf",
+  "overview": "LIFTERLMS MODULE — WORKING DRAFT\nCourse Title:\nGrant Assistant Foundations: Research, Intake & Pre‑Application Setup",
+  "modules": [
+    {
+      "id": "m1",
+      "title": "Welcome & Orientation",
+      "lessons": [],
+      "overview": "Lessons:\n- Introduction to Your Role\n- Overview of the Grant Pipeline\n- How Your Work Supports the Team\nDownload:\n- Orientation Packet"
+    },
+    {
+      "id": "m2",
+      "title": "Grant Research",
+      "lessons": [],
+      "overview": "Lessons:\n- How to Search for Opportunities\n- Eligibility Review\n- Using the Grant Tracker",
+      "quizSource": "##QUIZ## Quiz:\n- 10‑question eligibility + research quiz\nDownload:\n- Grant Research SOP"
+    },
+    {
+      "id": "m3",
+      "title": "Application Setup",
+      "lessons": [],
+      "overview": "Lessons:\n- Folder Setup Walkthrough\n- Pre‑Application Checklist\n- Document Formatting Standards\nDownload:\n- Folder Setup SOP\n- Pre‑Application Checklist\n- Formatting SOP"
+    },
+    {
+      "id": "m4",
+      "title": "Programs Coordination",
+      "lessons": [],
+      "overview": "Lessons:\n- Requesting Program Materials\n- Organizing Incoming Documents\n- Maintaining Communication\nDownload:\n- Programs Request Workflow\n- Data Intake SOP"
+    },
+    {
+      "id": "m5",
+      "title": "Workflow Excellence",
+      "lessons": [],
+      "overview": "Lessons:\n- File Naming Conventions\n- Meeting Expectations\n- Quality Standards\nDownload:\n- File Naming SOP\n- Communication SOP"
+    },
+    {
+      "id": "m6",
+      "title": "Completion & Certification",
+      "lessons": [],
+      "overview": "Lessons:\n- Final Review\n- Submission of Deliverables\n\n- Reflection Survey\nCompletion Requirement:\n- Upload 2 fully set‑up grant folders\n- Pass all quizzes\n- Attend required meetings\n---"
+    }
+  ]
+}

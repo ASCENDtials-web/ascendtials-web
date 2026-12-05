@@ -20,11 +20,17 @@ if (document.querySelector('a[data-lightbox]')) {
   import('./lightbox.js').then(({ initLightbox }) => initLightbox());
 }
 
-const player = document.querySelector('[data-course-player]');
-if (player) {
-  import('./course.js').then(({ mountCoursePlayer }) => mountCoursePlayer(player));
+const library = document.querySelector('[data-course-library]');
+if (library) {
+  import('./course-library.js').then(({ mountCourseLibrary }) => mountCourseLibrary(library));
 }
 
-if (document.querySelector('[data-course-progress]')) {
-  import('./course.js').then(({ mountProgressBadges }) => mountProgressBadges());
+const player = document.querySelector('[data-course-player]');
+if (player) {
+  import('./course-player.js').then(({ mountCoursePlayer }) => mountCoursePlayer(player));
+}
+
+const certificate = document.querySelector('[data-certificate-page]');
+if (certificate) {
+  import('./course-certificate.js').then(({ mountCertificate }) => mountCertificate(certificate));
 }

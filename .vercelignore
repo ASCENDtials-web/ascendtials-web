@@ -1,0 +1,7 @@
+# Files the Vercel build does not need (keeps uploads small)
+ascendtials-assets/
+dist/
+node_modules/
+.claude/
+.idea/
+.DS_Store
