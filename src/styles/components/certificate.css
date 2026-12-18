@@ -81,3 +81,13 @@
     -webkit-print-color-adjust: exact;
   }
 }
+
+/* Report completion result (src/js/course-completion.js). */
+.completion__status { margin: 0; padding: var(--space-2xs) var(--space-s); border-left: 5px solid var(--color-line); border-radius: var(--radius-s); background: var(--surface); }
+.completion__status--success { border-left-color: var(--color-forest); }
+.completion__status--error { border-left-color: var(--color-coral-700); }
+.completion__status[hidden] { display: none; }
+.cert-tools .completion__status { max-width: 34rem; }
+.button[aria-disabled="true"] { opacity: 0.6; cursor: progress; }
+/* Spam-bot honeypot: off screen, never shown to people. */
+.completion__trap { position: absolute; left: -10000px; width: 1px; height: 1px; overflow: hidden; }
