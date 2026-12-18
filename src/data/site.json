@@ -1,4 +1,6 @@
 {
-  "_completionEmail": "TODO(staff): the address that receives \"Report completion\" emails, for updating the Course Tracker. While it is empty, the email opens with no recipient and the learner types one in.",
-  "completionEmail": ""
+  "_completionEmail": "TODO(staff): the address that receives \"Report completion\" emails, for updating the Course Tracker. While it is empty, the email opens with no recipient and the learner types one in. Used only when completionEndpoint is empty or a report can't be sent.",
+  "completionEmail": "",
+  "_completionEndpoint": "TODO(staff): the Apps Script web app URL (ends in /exec) that saves reports to the Course Tracker's \"Web Completions\" tab. See apps-script/README.md. While it is empty, \"Report completion\" opens an email instead.",
+  "completionEndpoint": ""
 }

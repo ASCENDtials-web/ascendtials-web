@@ -6,7 +6,7 @@
  */
 import { loadProgress } from './course-progress.js';
 import {
-  loadCourse, isStaff, formatDate, getLearnerName, setLearnerName, completionMailto,
+  loadCourse, isStaff, formatDate, getLearnerName, setLearnerName, getLearnerEmail, validEmail, wireReport,
 } from './course-completion.js';
 
 export async function mountCertificate(root) {
@@ -45,11 +45,34 @@ export async function mountCertificate(root) {
   cert.hidden = false;
   if (complete) report.hidden = false;
 
+  // Report completion: sent to the Course Tracker when the learner's email is
+  // remembered from the course page's completion box, otherwise an email.
+  const reportStatus = Object.assign(document.createElement('p'), { className: 'completion__status', hidden: true });
+  reportStatus.setAttribute('role', 'status');
+  report.closest('p').after(reportStatus);
+  const updateReport = wireReport(report, reportStatus, course, progress, {
+    getLearner: () => ({ name: input.value.trim(), email: getLearnerEmail(), website: '' }),
+    check: ({ name, email }) => {
+      if (!name) {
+        error.textContent = 'Type your name to report your completion.';
+        error.hidden = false;
+        input.setAttribute('aria-invalid', 'true');
+        input.focus();
+        return false;
+      }
+      if (!validEmail(email)) {
+        location.href = report.href; // no email to send from: open the email instead
+        return false;
+      }
+      return true;
+    },
+  });
+
   const update = () => {
     const name = input.value.trim();
     nameEl.textContent = name || 'Your name';
     nameEl.classList.toggle('is-placeholder', !name);
-    report.href = completionMailto(course, progress, name);
+    updateReport();
   };
   input.value = getLearnerName();
   update();

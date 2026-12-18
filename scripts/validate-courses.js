@@ -8,7 +8,11 @@
  * Errors: a missing required field, a bad visibility/status value, a
  * multiple_choice or true_false question whose answerIndex is out of range, a
  * duplicate module/lesson id, a slide or PDF path missing from public/, or a
- * catalog entry that doesn't match its course file.
+ * catalog entry that doesn't match its course file, or a completionEndpoint in
+ * src/data/site.json that isn't an https:// URL.
+ *
+ * Warnings (the build continues): completionEndpoint is empty, so "Report
+ * completion" falls back to an email (see apps-script/README.md).
  */
 import { readFileSync, readdirSync, existsSync } from 'node:fs';
 import { join, basename, dirname } from 'node:path';
@@ -18,6 +22,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const COURSES_DIR = join(root, 'src/data/courses');
 const CATALOG = join(root, 'src/data/catalog.json');
 const PUBLIC = join(root, 'public');
+const SITE = join(root, 'src/data/site.json');
 
 const REQUIRED = ['id', 'title', 'description', 'audience', 'track', 'visibility', 'requiredForAllTeam', 'passingScore', 'status', 'overview', 'modules'];
 const VISIBILITY = ['public', 'team'];
@@ -25,7 +30,9 @@ const STATUS = ['Ready', 'Ready (draft quizzes)', 'Needs content'];
 const QUESTION_TYPES = ['multiple_choice', 'true_false', 'short_answer'];
 
 const errors = [];
+const warnings = [];
 const fail = (where, msg) => errors.push(`${where}: ${msg}`);
+const warn = (where, msg) => warnings.push(`${where}: ${msg}`);
 const isText = (v) => typeof v === 'string' && v.trim() !== '';
 
 function readJson(file) {
@@ -150,6 +157,19 @@ for (const entry of catalog) {
   if (entry.secondaryCourse && !courses.has(entry.secondaryCourse)) fail(where, `secondaryCourse "${entry.secondaryCourse}" is not a course`);
 }
 for (const id of courses.keys()) if (!seen.has(id)) fail(`${id}.json`, 'missing from catalog.json');
+
+// site.json: where "Report completion" sends reports.
+const site = readJson(SITE);
+if (site) {
+  const endpoint = site.completionEndpoint;
+  if (endpoint == null || endpoint === '') {
+    warn('site.json', 'completionEndpoint is empty, so "Report completion" opens an email instead of saving to the Course Tracker (see apps-script/README.md)');
+  } else if (typeof endpoint !== 'string' || !/^https:\/\/\S+$/.test(endpoint)) {
+    fail('site.json', `completionEndpoint must be an https:// URL (got ${JSON.stringify(endpoint)})`);
+  }
+}
+
+if (warnings.length) console.warn(`[courses] ${warnings.length} warning(s):\n  - ${warnings.join('\n  - ')}`);
 
 if (errors.length) {
   console.error(`[courses] ${errors.length} problem(s):\n  - ${errors.join('\n  - ')}`);

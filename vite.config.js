@@ -141,6 +141,6 @@ export default defineConfig({
   build: {
     outDir: 'dist',
     emptyOutDir: true,
-    rollupOptions: { input: findPages() },
+    rollupOptions: { input: { ...findPages(), '404': resolve(root, '404.html') } },
   },
 });

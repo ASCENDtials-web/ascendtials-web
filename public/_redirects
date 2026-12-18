@@ -1,0 +1,5 @@
+# Cloudflare Pages redirects. Mirrors "redirects" in vercel.json; keep the two in step.
+# (Vercel ignores this file. On Pages, /courses/<slug> itself redirects to
+# /courses/<slug>/, so the destination keeps the slash to save a hop.)
+/curriculum-courses/:slug   /courses/:slug/   308
+/curriculum-courses/:slug/  /courses/:slug/   308
