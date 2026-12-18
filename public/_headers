@@ -13,7 +13,12 @@
 /logos/*
   Cache-Control: public, max-age=604800
 
-/courses/*
+# Course slides and PDFs only. Course pages (/courses/<slug>/ and their
+# certificate pages) keep the host's default: no long browser cache.
+/courses/:slug/slides/*
+  Cache-Control: public, max-age=604800
+
+/courses/:slug/*.pdf
   Cache-Control: public, max-age=604800
 
 /*

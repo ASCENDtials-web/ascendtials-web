@@ -14,7 +14,15 @@
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
     },
     {
-      "source": "/(images|flyers|logos|courses)/(.*)",
+      "source": "/(images|flyers|logos)/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    },
+    {
+      "source": "/courses/:slug/slides/(.*)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
+    },
+    {
+      "source": "/courses/:slug/(.*)\\.pdf",
       "headers": [{ "key": "Cache-Control", "value": "public, max-age=604800" }]
     },
     {
